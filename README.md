@@ -10,6 +10,7 @@ Portfólio de Eric Oliveira, publicado em https://efsosud-rgb.github.io
   arquitetura abrem em blocos expansíveis.
 - `curriculo.html` — currículo de uma página, com estilo de impressão A4 ("Salvar em PDF").
 - `imagens/og-efsosud.jpg` — cartão social 1200×630 usado no `og:image`.
+- `perfil/README.md` — texto pronto para o repositório de perfil do GitHub (github.com/efsosud-rgb).
 - `despesas/` — cópia local do app Controle de Despesas, publicado em
   https://efsosud-rgb.github.io/controle-despesas/.
 
