@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eric Oliveira · Currículo</title>
+<meta name="description" content="Currículo de Eric Oliveira, desenvolvedor full stack sênior: sistemas em produção, stack e trajetória.">
+<link rel="canonical" href="https://efsosud-rgb.github.io/curriculo.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Ctext x='14' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23ffffff'%3EE%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23E95228'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root {
+  --ink: #121417; --muted: #5b6067; --line: #e2e4e8; --bg: #fff;
+  --accent: #E95228; --accent-soft: #fdeee9; --accent-text: #B93F1C;
+  --display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #f4f5f7; color: var(--ink);
+  font: 400 16px/1.5 var(--body);
+}
+a { color: var(--accent-text); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.toolbar {
+  max-width: 860px; margin: 0 auto; padding: 18px 24px 0;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+}
+.toolbar a, .toolbar button {
+  font: 600 14.5px/1 var(--body); padding: 10px 16px; border-radius: 10px;
+  border: 1px solid var(--line); background: #fff; color: var(--ink);
+  text-decoration: none; cursor: pointer;
+}
+.toolbar .primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+.toolbar .spacer { flex: 1; }
+.toolbar .tip { font-size: 13.5px; color: var(--muted); }
+
+.page {
+  max-width: 860px; margin: 16px auto 48px; background: var(--bg);
+  padding: 46px 52px 52px; border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(18, 20, 23, .07);
+}
+
+header.cv { display: flex; flex-wrap: wrap; gap: 18px 32px; justify-content: space-between; align-items: flex-start; padding-bottom: 20px; border-bottom: 2px solid var(--ink); }
+header.cv h1 { font: 800 30px/1.1 var(--display); letter-spacing: -.02em; margin: 0 0 6px; }
+header.cv .role { font: 600 15.5px/1.4 var(--body); color: var(--accent-text); margin: 0; }
+header.cv .where { color: var(--muted); font-size: 14.5px; margin: 4px 0 0; }
+header.cv .find { font-size: 14.5px; line-height: 1.9; text-align: right; }
+header.cv .find b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 4px; }
+header.cv .find a { color: var(--ink); text-decoration: none; }
+header.cv .find a:hover { color: var(--accent-text); }
+
+section { padding-top: 22px; }
+h2 {
+  font: 500 11.5px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+}
+p { margin: 0 0 10px; }
+.lead { font-size: 16.5px; line-height: 1.55; }
+ul { margin: 0; padding-left: 18px; }
+li { margin-bottom: 6px; }
+li::marker { color: var(--accent); }
+
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }
+.skills div { min-width: 0; }
+.skills b { display: block; font: 700 14px/1.4 var(--body); margin-bottom: 2px; }
+.skills span { color: var(--muted); font-size: 14.5px; line-height: 1.45; }
+
+.job { display: grid; grid-template-columns: 122px minmax(0, 1fr); gap: 4px 18px; padding: 11px 0; border-top: 1px solid var(--line); }
+.job:first-of-type { border-top: 0; padding-top: 0; }
+.job .when { font: 500 12.5px/1.5 var(--mono); color: var(--muted); padding-top: 2px; }
+.job h3 { font: 700 16px/1.35 var(--display); margin: 0; }
+.job .org { font-size: 14px; color: var(--accent-text); font-weight: 600; }
+.job p { font-size: 14.8px; color: var(--muted); margin: 4px 0 0; }
+
+.proj { padding: 11px 0; border-top: 1px solid var(--line); }
+.proj:first-of-type { border-top: 0; padding-top: 0; }
+.proj h3 { font: 700 15.5px/1.35 var(--display); margin: 0 0 2px; }
+.proj h3 span { font: 500 11.5px/1 var(--mono); color: var(--accent-text); background: var(--accent-soft); padding: 3px 6px; border-radius: 5px; margin-left: 8px; letter-spacing: .04em; vertical-align: 1px; }
+.proj p { font-size: 14.8px; color: var(--muted); margin: 0; }
+.proj .stack { display: block; margin-top: 4px; font: 500 12.5px/1.5 var(--mono); color: var(--ink); }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 28px; }
+.two div { font-size: 14.8px; }
+.two b { display: block; font-family: var(--body); }
+.two span { color: var(--muted); }
+
+footer.cv { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+@media (max-width: 700px) {
+  .page { padding: 30px 22px 34px; margin: 12px 12px 32px; border-radius: 0; }
+  header.cv .find { text-align: left; }
+  .skills, .two { grid-template-columns: 1fr; }
+  .job { grid-template-columns: 1fr; gap: 2px; }
+}
+
+@page { size: A4; margin: 14mm 13mm; }
+@media print {
+  html, body { background: #fff; }
+  body { font-size: 9.9pt; line-height: 1.42; color: #000; }
+  .toolbar, .no-print { display: none !important; }
+  .page { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+  a { color: #000; text-decoration: none; }
+  header.cv { padding-bottom: 10px; border-bottom-width: 1.5px; }
+  header.cv h1 { font-size: 22pt; }
+  header.cv .role { font-size: 11pt; color: #B93F1C; }
+  header.cv .find { font-size: 9.4pt; line-height: 1.6; }
+  section { padding-top: 11px; page-break-inside: avoid; }
+  h2 { margin-bottom: 7px; padding-bottom: 4px; font-size: 8pt; }
+  .lead { font-size: 10pt; }
+  .skills { gap: 6px 20px; }
+  .skills b { font-size: 9.4pt; }
+  .skills span { font-size: 9.2pt; }
+  .job, .proj { padding: 6px 0; page-break-inside: avoid; }
+  .job h3, .proj h3 { font-size: 10.4pt; }
+  .job p, .proj p, .two div { font-size: 9.4pt; }
+  .proj .stack { font-size: 8.4pt; }
+  .proj h3 span { background: none; padding: 0; color: #B93F1C; }
+  footer.cv { margin-top: 12px; padding-top: 8px; font-size: 8pt; }
+  .page, section, .job, .proj { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <a class="primary" href="#" onclick="window.print();return false;">Salvar em PDF</a>
+  <a href="./">Voltar ao portfólio</a>
+  <span class="spacer"></span>
+  <span class="tip">No diálogo de impressão, escolha "Salvar como PDF".</span>
+</div>
+
+<main class="page">
+
+  <header class="cv">
+    <div>
+      <h1>Eric Fabiano da Silva Oliveira</h1>
+      <p class="role">Desenvolvedor Full Stack Sênior · Engenharia de Software e de IA</p>
+      <p class="where">Rio de Janeiro, RJ · CLT ou PJ · disponível para mudança de cidade</p>
+    </div>
+    <div class="find">
+      <b>Contato</b>
+      <a href="mailto:efsosud@hotmail.com">efsosud@hotmail.com</a><br>
+      <a href="https://www.linkedin.com/in/eric-oliveira-0602b396/">linkedin.com/in/eric-oliveira-0602b396</a><br>
+      <a href="https://github.com/efsosud-rgb">github.com/efsosud-rgb</a><br>
+      <a href="https://efsosud-rgb.github.io">efsosud-rgb.github.io</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Resumo</h2>
+    <p class="lead">Desenvolvedor full stack sênior na Wings Company, onde construo o ERP/CRM multi-tenant que a empresa
+    usa todos os dias. Especifico, arquiteto e valido; a implementação é feita com agentes de IA sob minha direção, com
+    testes automatizados, revisão independente e publicação em etapas. Venho de 17 anos de liderança comercial, então
+    começo pelo problema do negócio — não pela linguagem.</p>
+    <p>Projetos em produção: Wings System (ERP/CRM), Moleka PDV, TF Pipas, Controle de Despesas (PWA) e trabalhos
+    para Mário Gás, Amarjon Biojoias, Lion Eletroposto e Still Fit.</p>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <div class="skills">
+      <div><b>Linguagens e base</b><span>TypeScript, JavaScript, Python, SQL, HTML e CSS; monorepo com pnpm; Git</span></div>
+      <div><b>Front-end</b><span>React, Vite, Tailwind, Preact e htm (PWA), Three.js, acessibilidade e responsivo</span></div>
+      <div><b>Back-end e dados</b><span>Node.js, Fastify, FastAPI, SQLAlchemy, PostgreSQL 17, SQLite, Bun; modelagem dimensional (fatos e dimensões)</span></div>
+      <div><b>IA aplicada</b><span>Agentes com ferramentas, Claude Code, OpenRouter, RAG, transcrição com Whisper, voz e mídia geradas por IA, n8n</span></div>
+      <div><b>Infra e qualidade</b><span>Docker, Coolify, VPS Linux, Cloudflare R2, CI no GitHub Actions, testes unitários e de ponta a ponta, staging e produção em etapas, backups com restauração testada</span></div>
+      <div><b>Integrações e segurança</b><span>Meta Marketing API e Graph API, Google Ads API, WhatsApp Cloud API, GTM e GA4, OCPP; RBAC, Argon2id, LGPD e trilha de auditoria</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projetos em produção</h2>
+
+    <div class="proj">
+      <h3>Wings System <span>NO AR DESDE SET/2026</span></h3>
+      <p>ERP/CRM multi-tenant da Wings Company, desenhado para virar SaaS para franqueadoras: CRM de vendas, atendente
+      de IA no WhatsApp, agente de tráfego pago, studio de mídia e Drive, sete níveis de permissão e auditoria imutável.</p>
+      <span class="stack">TypeScript · Node.js · React · PostgreSQL 17 · Docker · Coolify · Cloudflare R2 · GitHub Actions</span>
+    </div>
+
+    <div class="proj">
+      <h3>Moleka PDV <span>EM USO NA LOJA</span></h3>
+      <p>Frente de loja e gestão da sorveteria: caixa com várias formas de pagamento, cupom na impressora térmica,
+      estoque com entrada por XML da nota, fluxo de caixa e DRE. Instalador Windows gerado e testado no CI.</p>
+      <span class="stack">Python · FastAPI · SQLAlchemy · SQLite · pywebview · 238 testes</span>
+    </div>
+
+    <div class="proj">
+      <h3>TF Pipas <span>EM USO NA LOJA</span></h3>
+      <p>Gestão completa da loja de pipas rodando no computador da loja, sem internet: caixa com atacado, produção
+      sugerida pelo ritmo de venda, financeiro e DRE, com cópia de segurança diária.</p>
+      <span class="stack">TypeScript · Bun · React 19 · SQLite · Vite · WebGL · 95 testes + ponta a ponta</span>
+    </div>
+
+    <div class="proj">
+      <h3>Controle de Despesas <span>APP PÚBLICO</span></h3>
+      <p>PWA de contas da família que instala na tela inicial do celular e funciona sem internet, com os dados só no
+      aparelho: despesas recorrentes e parceladas, renda por pessoa e saldo previsto do mês.</p>
+      <span class="stack">Preact · htm · Service Worker · localStorage · 47 testes</span>
+    </div>
+
+    <div class="proj">
+      <h3>Agente de Tráfego Pago <span>MÓDULO DO WINGS SYSTEM</span></h3>
+      <p>Lê as contas da Meta e do Google todo dia, calcula a exposição contra o teto, alerta sobre criativo cansado e
+      propõe ajuste de verba com simulação. Nenhum centavo muda sem aprovação humana registrada.</p>
+      <span class="stack">TypeScript · Meta Marketing API · Google Ads API · 450+ testes</span>
+    </div>
+
+    <div class="proj">
+      <h3>Still Fit · maquete 3D e CGI <span>CLIENTE</span></h3>
+      <p>Academia de Xerém em 3D para a formatação da franquia: visita virtual em primeira pessoa e vídeo CGI do salão,
+      com o interior modelado por código e renderizado em paralelo no CI.</p>
+      <span class="stack">Three.js · Python · Blender (bpy) · Cycles · FFmpeg · GitHub Actions</span>
+    </div>
+
+    <div class="proj">
+      <h3>Projetos para clientes <span>2026</span></h3>
+      <p>Mário Gás: ERP com CRM e chatbot de IA. Amarjon Biojoias: dashboards com modelagem dimensional. Lion
+      Eletroposto: servidor OCPP e painel de recarga de veículos elétricos.</p>
+      <span class="stack">TypeScript · React · Fastify · PostgreSQL · OpenRouter · OCPP · WebSocket · Docker</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência</h2>
+    <div class="job">
+      <span class="when">2026 – atual</span>
+      <div>
+        <h3>Desenvolvedor Full Stack Sênior e Arquiteto de IA</h3>
+        <span class="org">Wings Company · também Diretor Comercial Executivo</span>
+        <p>Wings System em produção, integrações oficiais da Meta e do Google, agentes de IA com travas de aprovação
+        humana e o método de entrega com revisão independente e segunda opinião. Projetos para clientes da franqueadora.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">2025 – 2026</span>
+      <div>
+        <h3>Diretor Comercial</h3>
+        <span class="org">MedBox Distribuidora de Medicamentos e Produtos Hospitalares</span>
+        <p>Primeiros sistemas agênticos: ERP comercial em Apps Script com publicação automatizada (carga de cerca de
+        25 s para 11 s), inteligência de compras em Python e o MedBox Licitações Online.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">2025</span>
+      <div>
+        <h3>Diretor Executivo</h3>
+        <span class="org">Rede Apaixonados por Quatro Patas</span>
+        <p>Reestruturação comercial baseada em dados, com dashboards em tempo real.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">2023 – 2024</span>
+      <div>
+        <h3>Gerente Comercial</h3>
+        <span class="org">Alfavet Distribuidora</span>
+        <p>Automação das rotinas comerciais e dos indicadores de vendas.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">2022</span>
+      <div>
+        <h3>Consultor Empresarial</h3>
+        <span class="org">Pet Nobre Distribuidora</span>
+        <p>Reestruturação comercial e implantação de CRM.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">2008 – 2022</span>
+      <div>
+        <h3>Gerente Comercial</h3>
+        <span class="org">Seropec Distribuidora</span>
+        <p>Liderança de equipes de vendas, com faturamento de R$ 18 milhões por mês.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação e idiomas</h2>
+    <div class="two">
+      <div><b>Pós-graduação em Engenharia de Software</b><span>Anhanguera · previsão 10/2027</span></div>
+      <div><b>Pós-graduação em Gestão Comercial e Vendas</b><span>Anhanguera · previsão 05/2027</span></div>
+      <div><b>Marketing Digital</b><span>UNOPAR · previsão 12/2026</span></div>
+      <div><b>Gestão Comercial</b><span>Estácio de Sá · concluído em 01/2021</span></div>
+      <div><b>Português</b><span>nativo</span></div>
+      <div><b>Inglês</b><span>básico, com leitura técnica fluente</span></div>
+    </div>
+  </section>
+
+  <footer class="cv">
+    <span>Eric Fabiano da Silva Oliveira · Desenvolvedor Full Stack Sênior</span>
+    <span>Atualizado em novembro de 2026</span>
+  </footer>
+
+</main>
+
+</body>
+</html>

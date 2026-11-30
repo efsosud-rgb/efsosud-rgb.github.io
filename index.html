@@ -4,24 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Eric Oliveira · Desenvolvedor Full Stack</title>
-<meta name="description" content="Portfólio de Eric Oliveira: decisões de arquitetura, método e sistemas construídos com agentes de IA, como o Wings System, ERP/CRM multi-tenant em produção, os sistemas de loja Moleka PDV e TF Pipas, em uso, e projetos para Mário Gás, Amarjon Biojoias, Lion Eletroposto e Still Fit.">
+<meta name="description" content="Portfólio de Eric Oliveira: sistemas em uso — o ERP/CRM Wings System, os PDVs Moleka e TF Pipas, o app Controle de Despesas e projetos para Mário Gás, Amarjon Biojoias, Lion Eletroposto e Still Fit — com telas, resultados e a stack de cada projeto.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://efsosud-rgb.github.io/">
 <meta property="og:title" content="Eric Oliveira · Desenvolvedor Full Stack">
-<meta property="og:description" content="Arquitetura e decisões de projeto em sistemas construídos com agentes de IA.">
-<meta property="og:image" content="https://efsosud-rgb.github.io/imagens/wings-system-negociacoes.png">
+<meta property="og:description" content="Sistemas em uso, com telas, resultados e a stack de cada projeto. Engenharia e decisões a um clique.">
+<meta property="og:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eric Oliveira, desenvolvedor full stack sênior — sistemas em uso, com telas do Moleka PDV e do TF Pipas">
+<meta name="twitter:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://efsosud-rgb.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Eric Fabiano da Silva Oliveira",
+  "alternateName": "Eric Oliveira",
+  "jobTitle": "Desenvolvedor Full Stack Sênior",
+  "description": "Desenvolvedor full stack sênior: ERP/CRM multi-tenant, PDVs, PWA e agentes de IA em produção.",
+  "url": "https://efsosud-rgb.github.io/",
+  "image": "https://efsosud-rgb.github.io/imagens/og-efsosud.jpg",
+  "email": "mailto:efsosud@hotmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+  "worksFor": { "@type": "Organization", "name": "Wings Company" },
+  "sameAs": [
+    "https://www.linkedin.com/in/eric-oliveira-0602b396",
+    "https://github.com/efsosud-rgb"
+  ],
+  "knowsAbout": ["TypeScript", "React", "Node.js", "Python", "FastAPI", "PostgreSQL", "Docker", "Engenharia de IA", "agentes de IA"]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Ctext x='14' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23ffffff'%3EE%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23E95228'/%3E%3C/svg%3E">
 <style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
 <style>
-/* Layout: dossiê de projetos. Cada projeto é uma ficha técnica com campos fixos
-   (problema, o que faz, meu papel, ferramentas) e um diagrama do mecanismo real.
-   As telas da seção "Telas" são reproduções em HTML com dados fictícios, menos a do Wings System
+/* Layout: vitrine de projetos. Cada projeto abre com a tela e o resultado; a ficha técnica
+   (problema, construção, qualidade), os diagramas e as telas extras abrem em blocos expansíveis.
+   As telas são reproduções em HTML com dados fictícios, menos a do Wings System
    (real, borrada) e as do Moleka PDV e do TF Pipas (reais, numa loja de demonstração com dados fictícios). */
 :root {
   --bg: #F4F5F6;
@@ -411,18 +435,84 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
   .adr .spec { grid-template-columns: 1fr; gap: 4px; }
 }
 </style>
+<style>
+/* Vitrine: projetos primeiro, profundidade técnica sob demanda (30/11/2026) */
+.hero-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.hero-cta .hint { font-size: 14px; color: var(--muted); }
+.feature.show { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); }
+.feature.show > .shot { order: 1; }
+.feature.show > .p-body { order: 2; }
+.feature.show > details.more { order: 3; }
+.feature.show:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr); }
+.feature.show:nth-of-type(even) > .shot { order: 2; }
+.feature.show:nth-of-type(even) > .p-body { order: 1; }
+.p-body { display: flex; flex-direction: column; min-width: 0; }
+.p-lede { font-size: 17.5px; margin-bottom: 12px; }
+.wins { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.wins li { position: relative; padding-left: 19px; color: var(--muted); font-size: 15.5px; }
+.wins li::before { content: ""; position: absolute; left: 0; top: 7px; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+.p-body .dims { margin-bottom: 12px; }
+.p-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.p-actions .hint { font-size: 13.5px; color: var(--muted); }
+.p-role { font-size: 14.5px; padding-top: 10px; border-top: 1px dashed var(--line); margin-bottom: 14px; }
+.p-role b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+details > summary { cursor: pointer; list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details > summary::before { content: "+"; font: 700 14px/1 var(--mono); color: var(--accent-text); flex: none; }
+details[open] > summary::before { content: "−"; }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+details.tech, details.more { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); min-width: 0; }
+details.tech > summary, details.more > summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 9px; padding: 12px 15px; font: 700 14.5px/1.35 var(--body); color: var(--accent-text); }
+details.tech > summary small, details.more > summary small { font: 400 13px/1.35 var(--body); color: var(--muted); }
+details.tech > summary:hover, details.more > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+details.tech .tech-body { padding: 12px 15px 15px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 14px; }
+.feature > details.more { grid-column: 1 / -1; }
+details.more[open] > summary { border-bottom: 1px dashed var(--line); }
+details.more .shots { padding: 14px; gap: 16px; }
+details.fold > summary { display: inline-flex; align-items: center; gap: 8px; padding: 4px 0; font: 600 14px/1.4 var(--body); color: var(--accent-text); }
+details.fold > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+details.fold .cloud { margin-top: 10px; }
+details.ecofold { border: 1px solid var(--line); border-radius: 18px; background: var(--surface); margin-top: 20px; }
+details.ecofold > summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; padding: 18px 22px; font: 800 19px/1.3 var(--display); }
+details.ecofold > summary small { font: 400 14.5px/1.4 var(--body); color: var(--muted); }
+details.ecofold .eco { padding: 0 16px 16px; }
+details.adr { display: block; padding: 0; gap: 0; }
+details.adr > summary { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 20px 48px 20px 22px; }
+details.adr > summary::before { position: absolute; right: 20px; top: 22px; font-size: 16px; }
+details.adr > summary h3 { font-size: 19px; }
+details.adr > summary:hover h3 { color: var(--accent-text); }
+details.adr .spec { padding: 0 22px 20px; }
+.doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.door { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.door:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.door h3 { font: 800 23px/1.25 var(--display); letter-spacing: -.015em; }
+.door p { color: var(--muted); font-size: 15.5px; }
+.door ul { list-style: none; margin: 2px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.door ul li { position: relative; padding-left: 17px; font-size: 14.8px; color: var(--ink); }
+.door ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent-text); font-weight: 700; }
+.door .btn { margin-top: auto; align-self: flex-start; }
+.doors-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.doors-note a { color: var(--accent-text); font-weight: 600; }
+footer a { color: var(--accent-text); font-weight: 600; text-underline-offset: 3px; }
+@media (max-width: 760px) { .doors { grid-template-columns: 1fr; } }
+
+@media (max-width: 960px) {
+  .feature.show, .feature.show:nth-of-type(even) { grid-template-columns: 1fr; }
+  .feature.show > .shot, .feature.show:nth-of-type(even) > .shot,
+  .feature.show > .p-body, .feature.show:nth-of-type(even) > .p-body { order: 0; }
+}
+</style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="mark" href="#inicio" aria-label="Início">Eric Oliveira<span>.</span></a>
     <nav class="nav" aria-label="Seções">
-      <a href="#decisoes">Decisões</a>
-      <a href="#metodo">Método</a>
       <a href="#projetos">Projetos</a>
-      <a href="#telas">Telas</a>
-      <a href="#stack">Stack</a>
+      <a href="#stack">Competências</a>
+      <a href="#metodo">Método</a>
       <a href="#trajetoria">Trajetória</a>
+      <a href="curriculo.html">Currículo</a>
       <a class="cta" href="#contato">Contato</a>
     </nav>
   </div>
@@ -433,13 +523,14 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
     <div class="hero">
       <div>
         <h1><span class="full">Eric Fabiano da Silva Oliveira · Rio de Janeiro</span>Eric Oliveira</h1>
-        <p class="thesis">Desenvolvedor full stack. <em>Arquitetura e decisão</em> vêm antes da linguagem.</p>
-        <p class="lede">Com a IA, a linguagem de programação deixou de ser a barreira. O que faz um sistema dar certo é decidir bem: o que construir, em que ordem, com quais travas e como provar que funciona. Sou o desenvolvedor full stack sênior da Wings Company e respondo pelo Wings System, um ERP/CRM multi-tenant em produção. Eu defino a arquitetura e as regras; agentes de IA escrevem e revisam o código dentro de um método com revisão independente, segunda opinião e publicação em etapas.</p>
+        <p class="thesis">Sistemas que empresas <em>usam de verdade</em>, do caixa da loja ao ERP da franqueadora.</p>
+        <p class="lede">Sou desenvolvedor full stack sênior na Wings Company. Construo com agentes de IA sob minha arquitetura, especificação e validação — e mostro o resultado: telas reais, o que cada sistema resolve e a stack usada. Os detalhes de engenharia ficam a um clique, em cada projeto.</p>
         <div class="role">
           <span class="chip acc">Desenvolvedor Full Stack Sênior</span>
           <span class="chip">Engenharia de Software e de IA</span>
           <span class="chip">CLT ou PJ</span>
         </div>
+        <p class="hero-cta"><a class="btn primary" href="#projetos">Ver os projetos</a><a class="btn" href="curriculo.html">Currículo</a><span class="hint">telas, resultados e a stack de cada um</span></p>
       </div>
       <aside class="contact-card" aria-label="Contato rápido">
         <span class="label">Contato</span>
@@ -449,169 +540,51 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
         </div>
         <a class="btn primary" href="https://www.linkedin.com/in/eric-oliveira-0602b396/" target="_blank" rel="noopener">Perfil no LinkedIn</a>
         <a class="btn" href="https://github.com/efsosud-rgb" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="curriculo.html">Currículo</a>
       </aside>
     </div>
 
     <div class="facts" role="list">
-      <div class="fact" role="listitem"><b>10 decisões</b><span>de arquitetura registradas abaixo, cada uma com a alternativa descartada</span></div>
-      <div class="fact" role="listitem"><b>2 famílias de IA</b><span>revisam cada mudança de risco antes de ela ir ao ar</span></div>
-      <div class="fact" role="listitem"><b>17+ anos</b><span>de liderança comercial antes da tecnologia</span></div>
+      <div class="fact" role="listitem"><b>4 produtos no ar</b><span>o ERP multi-tenant, dois PDVs em loja e um app instalável</span></div>
+      <div class="fact" role="listitem"><b>830+ testes</b><span>automatizados; cada versão passa por eles antes de chegar ao usuário</span></div>
+      <div class="fact" role="listitem"><b>17+ anos</b><span>de liderança comercial antes da tecnologia: o negócio vem primeiro</span></div>
     </div>
   </div>
-
-  <section id="decisoes">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="label">Decisões de arquitetura</span>
-        <h2>O que decidimos e por quê</h2>
-        <p>Cada decisão traz o contexto, a escolha, a alternativa que ficou de fora e o preço que aceitamos pagar. São decisões reais do Wings System, tomadas por mim com o Claude, da Anthropic, como parceiro de arquitetura.</p>
-      </div>
-      <div class="adrs">
-        <article class="adr">
-          <span class="label">Decisão 01 · Plataforma</span>
-          <h3>Multi-tenant desde o primeiro dia</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>O sistema nasceu para a Wings, mas a ideia sempre foi oferecê-lo às franqueadoras clientes.</dd>
-            <dt>Decisão</dt><dd>Um banco PostgreSQL com o cliente (tenant) em cada tabela, permissões em sete níveis e uma trilha de auditoria que só cresce.</dd>
-            <dt>Descartado</dt><dd>Um banco ou uma instalação por cliente: isolamento maior, mas custo e operação multiplicados.</dd>
-            <dt>Preço</dt><dd>Toda consulta precisa filtrar o cliente, e isso vira teste. Em troca, um cliente novo entra sem servidor novo.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 02 · Canais</span>
-          <h3>WhatsApp e Instagram só pela API oficial da Meta</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>APIs não oficiais ligam em minutos, mas arriscam o número e ferem os termos da Meta.</dd>
-            <dt>Decisão</dt><dd>WhatsApp Cloud API e Instagram Graph API. Nada de raspagem nem de automação de conta pessoal.</dd>
-            <dt>Descartado</dt><dd>Manter a Evolution API e a Z-API, que usei nos primeiros protótipos.</dd>
-            <dt>Preço</dt><dd>Modelos de mensagem aprovados, janela de 24 horas e análise do app pela Meta. Demora mais para ligar e não cai depois.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 03 · Dinheiro</span>
-          <h3>Verba e anúncios só mudam com aprovação humana</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>O agente de tráfego lê as contas da Meta e do Google e pode sugerir mudança de verba.</dd>
-            <dt>Decisão</dt><dd>O agente só propõe, com simulação. Vale o menor de dois tetos, há botão de parada e aviso por WhatsApp, e a mudança só acontece com aprovação registrada num livro-razão que não se apaga.</dd>
-            <dt>Descartado</dt><dd>Automação de verba com limites.</dd>
-            <dt>Preço</dt><dd>Decisões mais lentas. Nenhum centavo muda sem uma pessoa.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 04 · IA no atendimento</span>
-          <h3>A Sofia só diz o que foi aprovado</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>Uma atendente de IA no WhatsApp pode inventar preço, prazo ou promessa, e quem escreve pode tentar dar ordens a ela.</dd>
-            <dt>Decisão</dt><dd>O modelo classifica a conversa e extrai as respostas. O texto que chega ao lead sai do roteiro ou de seis frases aprovadas, e texto de terceiros nunca vira instrução.</dd>
-            <dt>Descartado</dt><dd>Resposta livre do modelo com filtro de palavras.</dd>
-            <dt>Preço</dt><dd>A conversa fica menos solta. Nenhum compromisso é inventado.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 05 · Consentimento</span>
-          <h3>"Não me contate" bloqueia tudo</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>LGPD e a confiança de quem pediu para não receber mais mensagens.</dd>
-            <dt>Decisão</dt><dd>Depois de SAIR ou de "não me contate", nada sai por nenhum canal, nem da equipe, até uma pessoa autorizada liberar o contato, com registro.</dd>
-            <dt>Descartado</dt><dd>Bloquear só a IA e deixar a equipe responder.</dd>
-            <dt>Preço</dt><dd>Alguns contatos se perdem. Nenhuma mensagem indesejada sai.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 06 · Qualidade</span>
-          <h3>Duas famílias de IA revisam o que tem risco</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>Um modelo tende a aprovar o próprio raciocínio.</dd>
-            <dt>Decisão</dt><dd>Toda mudança passa por revisão independente, com o código quebrado de propósito para ver se os testes pegam. As que mexem com dinheiro, mensagens, IA, permissões, dados pessoais ou banco passam também pela segunda opinião de outra família de IA, no mesmo commit e com teto de custo mensal.</dd>
-            <dt>Descartado</dt><dd>Revisão feita pelo mesmo modelo que escreveu o código.</dd>
-            <dt>Preço</dt><dd>Mais tempo por mudança. As ressalvas das revisões viram tarefas na fila.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 07 · Publicação</span>
-          <h3>Staging primeiro, produção em etapas</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>Muitas mudanças acumuladas entre o desenvolvimento e a produção.</dd>
-            <dt>Decisão</dt><dd>Integração automática só no staging. A produção sobe em cinco etapas, com cópia do banco antes, janela marcada e uma palavra de confirmação dita por mim.</dd>
-            <dt>Descartado</dt><dd>Publicar tudo de uma vez.</dd>
-            <dt>Preço</dt><dd>A produção anda mais devagar, e cada etapa pode ser desfeita.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 08 · Infraestrutura</span>
-          <h3>Servidor próprio em vez de plataformas fechadas</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>Dependência de plataformas de terceiros e de uma equipe externa de software.</dd>
-            <dt>Decisão</dt><dd>VPS com Docker e Coolify, PostgreSQL próprio, arquivos no Cloudflare R2 e cópias diárias.</dd>
-            <dt>Descartado</dt><dd>SaaS e PaaS gerenciados.</dd>
-            <dt>Preço</dt><dd>Manutenção e segurança passam a ser nossas, com auditoria toda semana. Em troca, custo fixo menor e controle total.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 09 · Dados</span>
-          <h3>Número real ou "—"</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>Painel com estimativa parece bom e engana quem decide.</dd>
-            <dt>Decisão</dt><dd>Modelagem dimensional, com fatos e dimensões, e só números vindos da fonte. Sem dado, o painel mostra "—" e o motivo.</dd>
-            <dt>Descartado</dt><dd>Preencher as lacunas com médias e projeções.</dd>
-            <dt>Preço</dt><dd>Às vezes o painel fica vazio. Nunca mostra um número inventado.</dd>
-          </dl>
-        </article>
-        <article class="adr">
-          <span class="label">Decisão 10 · Privacidade</span>
-          <h3>Dado pessoal mínimo</h3>
-          <dl class="spec">
-            <dt>Contexto</dt><dd>O CRM guarda dados de pessoas, e cada dado guardado é um risco.</dd>
-            <dt>Decisão</dt><dd>CPF criptografado com revelação auditada, dados do Instagram guardados só como números e apagados em 30 dias, nada pessoal em logs.</dd>
-            <dt>Descartado</dt><dd>Guardar tudo "para o caso de precisar".</dd>
-            <dt>Preço</dt><dd>Algumas análises ficam impossíveis. O estrago de um vazamento fica muito menor.</dd>
-          </dl>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="metodo">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="label">Método</span>
-        <h2>Como uma ideia vira código no ar</h2>
-        <p>Eu decido o que entra e com quais regras. O Claude orquestra os agentes que escrevem e revisam. Nada chega à produção sem passar pelas seis portas.</p>
-      </div>
-      <ol class="fluxo">
-        <li><span class="n">PORTA 1</span><h3>Especificação</h3><p>O que e por quê, critérios de aceite e as decisões de negócio registradas antes de qualquer linha de código.</p></li>
-        <li><span class="n">PORTA 2</span><h3>Implementação</h3><p>Um agente trabalha numa cópia isolada, com banco descartável e o portão de qualidade: lint, tipos, testes e testes de ponta a ponta.</p></li>
-        <li><span class="n">PORTA 3</span><h3>Revisão independente</h3><p>Outro agente revisa o PR, quebra o código de propósito para ver se os testes pegam e confere o caderno de lições.</p></li>
-        <li><span class="n">PORTA 4</span><h3>Segunda opinião</h3><p>Nas mudanças de risco, uma IA de outra família revisa o mesmo commit. Se reprovar, a mudança volta para correção.</p></li>
-        <li><span class="n">PORTA 5</span><h3>Staging</h3><p>Só integra com CI verde e as duas aprovações, depois de uma cópia do banco. Eu testo com dado real.</p></li>
-        <li><span class="n">PORTA 6</span><h3>Produção</h3><p>Em etapas, com janela marcada, cópia antes e confirmação minha. Auditoria de segurança toda semana e revisão de arquitetura a cada quinze dias.</p></li>
-      </ol>
-    </div>
-  </section>
 
   <section id="projetos">
     <div class="wrap">
       <div class="sec-head">
         <span class="label">Projetos</span>
-        <h2>O que construo</h2>
-        <p>Sistemas construídos com agentes de IA sob minha arquitetura, especificação e validação. Os diagramas foram feitos para este portfólio e mostram como cada sistema funciona.</p>
+        <h2>O que está no ar</h2>
+        <p>Cada projeto abre com a tela e o que ele resolve. A ficha técnica — problema, construção, qualidade e mais telas — fica a um clique, para quem quiser ver por dentro.</p>
       </div>
+      <div class="notice"><span aria-hidden="true">●</span><span><b>Dados protegidos.</b> Nenhum dado real de cliente aparece aqui: a tela do Wings System é real, com os dados borrados; as do Moleka PDV e do TF Pipas são reais, numa loja de demonstração com dados fictícios; as demais são reproduções fiéis das telas em uso, refeitas em HTML com nomes, valores e conversas fictícios.</span></div>
 
-      <article class="feature">
-        <div>
+      <article class="feature show">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações · tela real</span></div>
+          <img class="real" src="imagens/wings-system-negociacoes.png" alt="Tela real do funil de negociações do Wings System, com os dados de clientes borrados" width="1916" height="944" loading="lazy">
+          <figcaption><b>Tela real.</b> O funil de negociações do Wings System em uso, com os dados de clientes borrados.</figcaption>
+        </figure>
+        <div class="p-body">
           <div class="p-head">
             <span class="label">Wings Company · 2026</span>
             <h3>Wings System, o ERP/CRM próprio</h3>
-            <div class="tags"><span class="chip">Sistemas</span><span class="chip">IA</span></div>
+            <div class="tags"><span class="chip acc">Em produção desde set/2026</span></div>
           </div>
-          <dl class="spec">
+          <p class="p-lede">A plataforma de gestão da Wings Company, no ar e desenhada para virar SaaS para franqueadoras. Substituiu a plataforma e a equipe externa de software que a empresa usava.</p>
+          <ul class="wins"><li>Um sistema só: CRM de vendas, atendimento com IA, tráfego, mídia e arquivos</li><li>Cada franqueadora entra com área isolada, usuários e permissões por perfil</li><li>Dados de cliente protegidos: CPF criptografado e trilha de auditoria que não se apaga</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>TypeScript</span><span>Node.js</span><span>React</span><span>PostgreSQL 17</span><span>Docker</span><span>Coolify</span><span>Cloudflare R2</span><span>GitHub Actions</span><span>Claude Code</span></div>
+          <p class="p-role"><b>Meu papel</b>Requisitos, arquitetura, módulos e níveis de acesso; direção da construção com Claude Code; validação com dados reais.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, construção e arquitetura em camadas</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
             <dt>Problema</dt><dd>A operação dependia de plataformas de terceiros e de uma equipe externa de software.</dd>
             <dt>O que faz</dt><dd>Plataforma de gestão multi-tenant, desenhada para virar SaaS para franqueadoras: usuários e permissões por perfil, CPF criptografado, trilha de auditoria imutável, CRM de vendas com SDR de IA no WhatsApp, agente de tráfego, estúdio de mídia e Drive. A base está no ar desde 19/09/2026.</dd>
-            <dt>Meu papel</dt><dd>Requisitos, arquitetura, módulos e níveis de acesso; direção da construção com Claude Code; validação com dados reais.</dd>
             <dt>Resultado</dt><dd>Substitui a plataforma e a equipe externa de software que a empresa usava.</dd>
           </dl>
-        </div>
-        <figure class="diagram" style="margin:0" aria-label="Arquitetura do Wings System">
+              <figure class="diagram" style="margin:0" aria-label="Arquitetura do Wings System">
           <span class="cap">Arquitetura em camadas</span>
           <div class="box acc"><b>Franqueadora (tenant)</b><small>cada cliente com sua área isolada</small></div>
           <div class="down" aria-hidden="true"></div>
@@ -631,23 +604,384 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
           <div class="down" aria-hidden="true"></div>
           <div class="infra"><span>VPS Linux</span><span>Docker</span><span>Coolify</span><span>PostgreSQL</span><span>Cloudflare R2</span><span>GitHub CI</span><span>backups diários</span></div>
         </figure>
+            </div>
+          </details>
+        </div>
+        <details class="more">
+          <summary>Ver mais 5 telas do sistema<small>CRM, Sofia, painel de vendas, usuários e studio · reproduções com dados fictícios</small></summary>
+          <div class="shots">            <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações</span></div>
+          <div class="scr">
+            <div class="ui">
+              <nav class="side" aria-hidden="true">
+                <div class="brand">Wings<span>.</span> System</div>
+                <span class="grp">CRM Vendas</span>
+                <a class="on">Negociações</a><a>Sofia · SDR IA</a><a>Caixa de WhatsApp</a><a>Painel de Vendas</a><a>Leads das Campanhas</a>
+                <span class="grp">Marketing</span>
+                <a>Agente de Tráfego</a><a>Studio de Edição</a><a>Landing pages</a>
+                <span class="grp">Gestão</span>
+                <a>Projetos</a><a>Agenda</a><a>Drive</a>
+              </nav>
+              <div class="main">
+                <div class="tb"><h4>Funil Formatação · Ana R.</h4><div class="acts"><span class="ub">Filtro: Instagram confere</span><span class="ub">Mês atual</span><span class="ub p">+ Nova negociação</span></div></div>
+                <div class="kpis">
+                  <div class="kpi"><small>Leads no mês</small><b>128</b> <em>+18%</em></div>
+                  <div class="kpi"><small>Qualificados pela Sofia</small><b>61</b> <em>48%</em></div>
+                  <div class="kpi"><small>1º contato em até 1 h</small><b>92%</b></div>
+                  <div class="kpi"><small>Reuniões marcadas</small><b>23</b></div>
+                </div>
+                <div class="kan">
+                  <div class="col"><h5>Novo contato <span>4</span></h5>
+                    <div class="kc"><b>Padaria Girassol</b><span>Niterói · 2 unidades</span><span class="v">R$ 18.000</span><span class="tag">FALE COM A WINGS</span></div>
+                    <div class="kc"><b>Pet Mania</b><span>Rio · 1 unidade</span><span class="v">R$ 15.500</span><span class="tag n">META · FORMULÁRIO</span></div>
+                    <div class="kc"><b>Café do Largo</b><span>Petrópolis</span><span class="v">R$ 12.000</span><span class="tag n">GOOGLE</span></div>
+                  </div>
+                  <div class="col"><h5>Tentando contato <span>3</span></h5>
+                    <div class="kc"><b>Lavanderia Azul</b><span>2ª tentativa · hoje 14:00</span><span class="v">R$ 14.200</span><span class="tag y">INSTAGRAM SUSPEITO</span></div>
+                    <div class="kc"><b>Ótica Horizonte</b><span>retorno pedido por áudio</span><span class="v">R$ 16.800</span></div>
+                  </div>
+                  <div class="col"><h5>Reunião agendada <span>2</span></h5>
+                    <div class="kc"><b>Escola Criar</b><span>ter 10h · Meet</span><span class="v">R$ 22.000</span><span class="tag g">INSTAGRAM CONFERE</span></div>
+                    <div class="kc"><b>Burger da Praça</b><span>qui 15h · presencial</span><span class="v">R$ 19.500</span></div>
+                  </div>
+                  <div class="col"><h5>Proposta enviada <span>1</span></h5>
+                    <div class="kc"><b>Clínica Bem Viver</b><span>proposta v2 · aguardando</span><span class="v">R$ 42.000</span><span class="tag g">70% PROBABILIDADE</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>CRM Vendas.</b> Funil por setor (Formatação e Expansão), cada vendedor vê só os próprios leads, origem e código de rastreio em cada card, e o resultado da conferência de Instagram feita pela IA.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / sofia</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Sofia · SDR IA no WhatsApp</h4><span class="tag g">● ONLINE</span></div>
+                <div class="two">
+                  <div class="pane">
+                    <div class="chatl">
+                      <div class="ci on"><span class="av">MA</span><div><b>Mariana · Padaria Girassol</b><span>Quero abrir a terceira como franquia</span></div></div>
+                      <div class="ci"><span class="av">CA</span><div><b>Carlos · Burger da Praça</b><span>Pode ser quinta à tarde?</span></div></div>
+                      <div class="ci"><span class="av">JU</span><div><b>Juliana · Escola Criar</b><span>Mandei o site, dá uma olhada</span></div></div>
+                      <div class="ci"><span class="av">RO</span><div><b>Rodrigo · fornecedor</b><span>encaminhado para pessoa</span></div></div>
+                    </div>
+                  </div>
+                  <div class="pane">
+                    <div class="thread">
+                      <div class="bub me">Oi, Mariana! Sou a Sofia, atendente virtual da Wings. Vi que você veio pela página Fale com a Wings. Hoje a padaria tem quantas unidades?<small>Sofia · 09:41</small></div>
+                      <div class="bub">Duas, em Niterói. Quero abrir a terceira como franquia.<small>Mariana · 09:42</small></div>
+                      <div class="bub me">Perfeito. Isso é Formatação de franquia. Vou te conectar com a consultora Ana. Pode ser amanhã às 10h?<small>Sofia · 09:42</small></div>
+                      <div class="bub">Pode sim!<small>Mariana · 09:43</small></div>
+                    </div>
+                    <dl class="kv">
+                      <dt>Setor</dt><dd>Formatação</dd>
+                      <dt>Origem</dt><dd>Fale com a Wings · ref J9K8WF</dd>
+                      <dt>Instagram</dt><dd>confere ✓ · 3,2 mil seguidores</dd>
+                      <dt>Dono</dt><dd>Ana R. (rodízio)</dd>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Sofia, a SDR de IA.</b> Recebe toda mensagem do WhatsApp comercial, pré-qualifica, identifica o setor e entrega ao vendedor da vez. Não atende sozinha: transfere.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / painel-de-vendas</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Painel de Vendas · outubro</h4><div class="acts"><span class="ub">Setor: todos</span><span class="ub">Exportar</span></div></div>
+                <div class="kpis">
+                  <div class="kpi"><small>Custo por lead</small><b>R$ 14,20</b> <em>−9%</em></div>
+                  <div class="kpi"><small>Lead → reunião</small><b>18%</b></div>
+                  <div class="kpi"><small>Suspeitos</small><b>7</b></div>
+                  <div class="kpi"><small>Falsos</small><b>2</b></div>
+                </div>
+                <div class="pane">
+                  <h5>Leads por origem</h5>
+                  <div class="bars">
+                    <span>Meta Ads</span><div class="b"><i style="width:100%"></i></div><span class="n">54</span>
+                    <span>Google Ads</span><div class="b"><i style="width:57%"></i></div><span class="n">31</span>
+                    <span>Landing page</span><div class="b"><i style="width:50%"></i></div><span class="n">27</span>
+                    <span>Instagram</span><div class="b"><i style="width:30%"></i></div><span class="n">16</span>
+                  </div>
+                </div>
+                <table class="tbl">
+                  <thead><tr><th>Instagram por página</th><th class="num">Leads</th><th class="num">Conferem</th><th class="num">Suspeitos</th><th class="num">Falsos</th></tr></thead>
+                  <tbody>
+                    <tr><td>Fale com a Wings</td><td class="num">27</td><td class="num">23</td><td class="num">3</td><td class="num">1</td></tr>
+                    <tr><td>LP Expansão · marca A</td><td class="num">19</td><td class="num">15</td><td class="num">3</td><td class="num">1</td></tr>
+                    <tr><td>LP Expansão · marca B</td><td class="num">11</td><td class="num">10</td><td class="num">1</td><td class="num">—</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Painel de Vendas.</b> Fatos e dimensões em modelagem dimensional: origem, campanha, página, vendedor e etapa. Só números vindos da base; sem dado, aparece "—".</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / administração / usuários</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Usuários e níveis de acesso</h4><span class="ub p">+ Convidar</span></div>
+                <table class="tbl">
+                  <thead><tr><th>Nome</th><th>Nível</th><th>Setor</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Ana Ribeiro</td><td>Vendedora</td><td>Formatação</td><td><span class="tag g">ATIVA</span></td></tr>
+                    <tr><td>Bruno Santos</td><td>Vendedor</td><td>Expansão</td><td><span class="tag g">ATIVO</span></td></tr>
+                    <tr><td>Carla Mendes</td><td>Diretoria</td><td>—</td><td><span class="tag g">ATIVA</span></td></tr>
+                    <tr><td>Diego Lima</td><td>Marketing</td><td>Marketing</td><td><span class="tag y">CONVITE ENVIADO</span></td></tr>
+                    <tr><td>Fernanda Costa</td><td>Consultora</td><td>Formatação · Jurídico</td><td><span class="tag g">ATIVA</span></td></tr>
+                  </tbody>
+                </table>
+                <div class="pane">
+                  <h5>Níveis (RBAC)</h5>
+                  <div class="cloud"><span class="hi">Admin Master</span><span>Diretoria</span><span>Gerente Comercial</span><span>Vendedor</span><span>Marketing</span><span>Formatação · 6 subníveis</span><span>RH/DP</span></div>
+                </div>
+                <div class="audit"><b>14:02</b> carla.m alterou nível de diego.l → Marketing<br><b>13:40</b> convite enviado a diego.l<br><b>11:15</b> ana.r revelou CPF de cliente (motivo: contrato)</div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Cadastro de usuários.</b> Sete níveis de acesso, CPF criptografado com revelação auditada, convite por e-mail, lockout e trilha de auditoria que não pode ser apagada.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / marketing / studio-de-edição</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Studio de Edição e Drive</h4><span class="tag n">R2 · 3 PASTAS NOVAS HOJE</span></div>
+                <div class="two">
+                  <div class="pane">
+                    <h5>Drive por cliente</h5>
+<pre class="tree" style="margin:0">Formatação/
+├─ Padaria Girassol/
+│  ├─ Marketing/  <span>14 arquivos</span>
+│  ├─ Jurídico/   <span>3 arquivos</span>
+│  └─ Financeiro/ <span>vazio</span>
+├─ Clínica Bem Viver/
+└─ Escola Criar/
+Comercial/
+└─ Propostas/</pre>
+                  </div>
+                  <div class="pane">
+                    <h5>Fila de renderização</h5>
+                    <div class="q">
+                      <div class="row2"><span>Legendas automáticas · reel_01.mp4 · Whisper</span><span class="tag g">CONCLUÍDO</span></div>
+                      <div class="row2"><span>Corte 9:16 · podcast_ep3 · FFmpeg</span><span>62%</span></div>
+                      <div class="bar2"><i style="width:62%"></i></div>
+                      <div class="row2"><span>Imagem · campanha outono · Kairogen</span><span class="tag n">NA FILA</span></div>
+                      <div class="row2"><span>Narração · vídeo onboarding · ElevenLabs</span><span class="tag n">NA FILA</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Studio e Drive.</b> Catálogo de provedores de mídia (a IA escolhe qual usar e troca quando os créditos acabam), fila de jobs no worker, Drive em Cloudflare R2 com pasta criada a cada cliente novo.</figcaption>
+        </figure></div>
+        </details>
       </article>
 
-      <article class="feature">
-        <div>
+      <article class="feature show" id="moleka-pdv">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / capa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-capa.jpg" alt="Capa do Moleka PDV com a mascote da sorveteria e a entrada do operador" width="1600" height="899" loading="lazy">
+          <figcaption><b>A capa.</b> Entrada do operador com a arte da marca, numa loja de demonstração com dados fictícios.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">Sorveteria Moleka · 2026</span>
+            <h3>Moleka PDV, a frente de loja da sorveteria</h3>
+            <div class="tags"><span class="chip acc">Em uso na loja</span></div>
+          </div>
+          <p class="p-lede">O sistema de frente de loja da sorveteria, em uso no balcão: venda, cupom na impressora térmica e gestão completa, instalável com um clique no computador da loja.</p>
+          <ul class="wins"><li>Venda com várias formas de pagamento na mesma venda e troco</li><li>Nota fiscal de compra entra por XML e refaz o custo do estoque</li><li>Fluxo de caixa, DRE e rentabilidade sem planilha</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>SQLite</span><span>pywebview / WebView2</span><span>GitHub Actions</span></div>
+          <p class="p-actions"><a class="btn small" href="https://github.com/efsosud-rgb/moleka-pdv" target="_blank" rel="noopener">Ver o código ↗</a><span class="hint">repositório público · Python + FastAPI</span></p>
+          <p class="p-role"><b>Meu papel</b>Requisitos com o dono da loja, arquitetura, direção da construção com Claude Code e validação de cada versão.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, construção e qualidade · 238 testes automatizados</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>Problema</dt><dd>A sorveteria precisava de um sistema próprio de frente de loja, com cupom na impressora e instalação de um clique no computador da loja.</dd>
+            <dt>O que faz</dt><dd>Caixa com várias formas de pagamento na mesma venda e troco; produtos com preço por tabela, por quantidade e por forma de pagamento; estoque; entrada da nota fiscal de compra pelo XML, que refaz o custo; financeiro com fluxo de caixa, DRE e rentabilidade; relatórios em Excel; cupom na impressora térmica. A capa traz a mascote da marca, animada.</dd>
+            <dt>Como é feito</dt><dd>Servidor local em Python (FastAPI, SQLAlchemy e SQLite) e interface numa janela própria do Windows (pywebview e WebView2), com instalador de um clique.</dd>
+            <dt>Qualidade</dt><dd>238 testes automatizados. A cada versão, o GitHub Actions monta o instalador e o testa num Windows de verdade antes de publicar.</dd>
+            <dt>Situação</dt><dd>Em uso na loja. Próximo passo: emissão de NFC-e.</dd>
+          </dl>
+            </div>
+          </details>
+        </div>
+        <details class="more">
+          <summary>Ver o caixa e o financeiro<small>telas reais, numa loja de demonstração com dados fictícios</small></summary>
+          <div class="shots">            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / caixa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-caixa.jpg" alt="Caixa do Moleka PDV com uma venda de quatro itens" width="1600" height="899" loading="lazy">
+          <figcaption><b>Moleka PDV · Caixa.</b> Leitor ou busca, atalhos de F2 a F12 e várias formas de pagamento na mesma venda.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / financeiro · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-financeiro.jpg" alt="Financeiro do Moleka PDV com contas a pagar e a receber" width="1600" height="899" loading="lazy">
+          <figcaption><b>Moleka PDV · Financeiro.</b> Contas a pagar e a receber, fluxo de caixa, DRE e rentabilidade.</figcaption>
+        </figure></div>
+        </details>
+      </article>
+
+      <article class="feature show" id="tf-pipas">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / capa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/tf-pipas-capa.jpg" alt="Capa do TF Pipas: foto da praia com a pipa da marca e a entrada dos usuários" width="1600" height="1000" loading="lazy">
+          <figcaption><b>A capa.</b> A pipa e o mar se mexem com o vento e com o cursor. Usuários de demonstração, com dados fictícios.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">TF Pipas · 2026</span>
+            <h3>TF Pipas, a gestão da loja de pipas</h3>
+            <div class="tags"><span class="chip acc">Em uso na loja</span><span class="chip">Sem internet</span></div>
+          </div>
+          <p class="p-lede">Gestão completa da loja de pipas num aplicativo que roda no próprio computador, sem depender de internet — do caixa ao financeiro, com cópia de segurança automática todo dia.</p>
+          <ul class="wins"><li>Caixa com desconto, preço de atacado e várias formas de pagamento</li><li>Sugestão do que produzir e do que comprar pelo ritmo de venda</li><li>Contas a pagar e a receber, fluxo de caixa e DRE com lucro líquido</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>TypeScript</span><span>Bun</span><span>SQLite</span><span>React 19</span><span>Vite</span><span>Tailwind</span><span>WebGL</span></div>
+          <p class="p-role"><b>Meu papel</b>Requisitos com a loja, arquitetura, direção da construção com Claude Code e validação.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, construção e qualidade · 95 testes + testes de ponta a ponta</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>Problema</dt><dd>A loja precisava de um sistema que rodasse no próprio computador, sem depender de internet, do caixa ao financeiro.</dd>
+            <dt>O que faz</dt><dd>Frente de caixa com várias formas de pagamento na mesma venda, desconto e preço de atacado; produtos e estoque com aviso de reposição; sugestão e registro da produção das pipas; controle de caixa; usuários com permissões; contas a pagar e a receber, fluxo de caixa dia a dia e DRE com lucro líquido; relatórios de rentabilidade, curva ABC e vendas por vendedor. A capa anima a pipa e o mar sobre a foto da praia.</dd>
+            <dt>Como é feito</dt><dd>Servidor local em TypeScript (Bun e SQLite) e interface em React 19, Vite e Tailwind, num único executável que abre como aplicativo; capa em WebGL; instalador para Windows e cópia de segurança automática todo dia.</dd>
+            <dt>Qualidade</dt><dd>95 testes automatizados do servidor e testes de ponta a ponta pela interface, num Chrome sem janela.</dd>
+            <dt>Situação</dt><dd>Em uso na loja.</dd>
+          </dl>
+            </div>
+          </details>
+        </div>
+        <details class="more">
+          <summary>Ver a frente de caixa e a produção<small>telas reais, numa loja de demonstração com dados fictícios</small></summary>
+          <div class="shots">            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / frente de caixa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/tf-pipas-pdv.jpg" alt="Frente de caixa do TF Pipas com quatro itens no carrinho" width="1600" height="1000" loading="lazy">
+          <figcaption><b>TF Pipas · Frente de caixa.</b> Venda com aviso do preço de atacado e o total vendido no dia.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / produção · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/tf-pipas-producao.jpg" alt="Tela de produção do TF Pipas com a sugestão do que produzir" width="1600" height="1000" loading="lazy">
+          <figcaption><b>TF Pipas · Produção.</b> Sugere o que produzir e o que comprar pelo ritmo de venda e pelo estoque de cada produto.</figcaption>
+        </figure></div>
+        </details>
+      </article>
+
+      <article class="feature show" id="controle-despesas">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">controle-despesas · telas reais, dados fictícios</span></div>
+          <div class="canvas"><img src="imagens/controle-despesas-telas.webp" alt="Três celulares com o Controle de Despesas: boas-vindas, saldo previsto do mês e lista de despesas" width="1600" height="892" loading="lazy"></div>
+          <figcaption><b>No celular.</b> Boas-vindas, saldo previsto do mês e despesas atrasadas, a vencer e pagas. Dados fictícios.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">App mobile · PWA · 2026</span>
+            <h3>Controle de Despesas, a conta da família no celular</h3>
+            <div class="tags"><span class="chip acc">Instalável</span><span class="chip">PWA</span><span class="chip">Sem internet</span></div>
+          </div>
+          <p class="p-lede">App de contas da família que instala na tela inicial do celular e funciona sem internet. Sem login: os dados ficam só no aparelho, com backup e restauração por arquivo.</p>
+          <ul class="wins"><li>Despesas únicas, recorrentes e parceladas, com o que está pago e o que atrasou</li><li>Renda de cada pessoa da família e saldo previsto do mês</li><li>Dinheiro em centavos inteiros: nenhuma conta de centavo errada</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Preact</span><span>htm</span><span>Service Worker</span><span>localStorage</span><span>GitHub Pages</span></div>
+          <p class="p-actions"><a class="btn small primary" href="https://efsosud-rgb.github.io/controle-despesas/" target="_blank" rel="noopener">Abrir o app ↗</a><a class="btn small" href="https://github.com/efsosud-rgb/controle-despesas" target="_blank" rel="noopener">Ver o código</a><span class="hint">no celular, escolha "Instalar app"</span></p>
+          <p class="p-role"><b>Meu papel</b>Requisitos e decisões de produto (instalável, sem login, dados só no aparelho), direção da construção com IA e validação.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>construção, dados e qualidade · 47 testes automatizados</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>O que faz</dt><dd>Despesas únicas, futuras e recorrentes (semanal, mensal, anual ou parcelada), a renda de cada pessoa da família, o que está pago, o que atrasou e o saldo previsto do mês. Instala na tela inicial do celular e funciona sem internet.</dd>
+            <dt>Como é feito</dt><dd>PWA sem etapa de build: Preact e htm, service worker e manifest. Dinheiro em centavos inteiros, datas sem fuso e recorrência calculada na hora. A logomarca do app é em 3D.</dd>
+            <dt>Dados</dt><dd>Sem login: ficam só no aparelho, num formato versionado no localStorage, com backup e restauração por arquivo.</dd>
+            <dt>Qualidade</dt><dd>47 testes automatizados. Cada envio à branch principal roda os testes e publica no GitHub Pages.</dd>
+            <dt>Situação</dt><dd>Publicado no GitHub Pages. <a href="https://efsosud-rgb.github.io/controle-despesas/">Abrir o app</a> e, no celular, escolher "Instalar app".</dd>
+          </dl>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="feature show" id="still-fit">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">still-fit / cgi · quadro do render, sem retoque</span></div>
+          <img class="real" src="imagens/still-fit-cgi.jpg" alt="Interior da academia Still Fit em CGI: esteiras, estações de musculação e iluminação de sanca" width="1280" height="720" loading="lazy">
+          <figcaption><b>O salão em CGI.</b> Quadro final do render Cycles (1280 × 720), sem retoque.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">Still Fit · cliente da Wings · 2026</span>
+            <h3>Still Fit, a academia em maquete 3D e CGI</h3>
+            <div class="tags"><span class="chip">3D</span><span class="chip">CGI</span></div>
+          </div>
+          <p class="p-lede">A academia de Xerém em 3D para a formatação da franquia: maquete interativa para visitar por dentro e por fora, e um vídeo CGI do salão modelado inteiro por código.</p>
+          <ul class="wins"><li>Visita virtual em primeira pessoa, dia e noite, teto removível</li><li>Interior modelado em Python no Blender, sem modelagem manual</li><li>Render em 20 jobs paralelos no GitHub Actions</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Three.js</span><span>Python</span><span>Blender (bpy)</span><span>Cycles</span><span>FFmpeg</span><span>GitHub Actions</span></div>
+          <p class="p-actions"><a class="btn small" href="https://github.com/efsosud-rgb/stillfit-cgi-render" target="_blank" rel="noopener">Ver o código do render ↗</a><span class="hint">repositório público · Python + Blender</span></p>
+          <p class="p-role"><b>Meu papel</b>Direção da modelagem e do render com IA, a partir das fotos e dos vídeos da academia, e validação.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>maquete, CGI e pipeline de render</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>Para quê</dt><dd>Formatação de franquia da Still Fit, academia de Xerém: mostrar a unidade em 3D, por dentro e por fora.</dd>
+            <dt>Maquete</dt><dd>Maquete 3D interativa em Three.js, reconstruída a partir de fotos e vídeos, com medidas estimadas: modo maquete com teto removível, visita virtual em primeira pessoa, dia e noite e exportação em .glb.</dd>
+            <dt>CGI</dt><dd>O interior do salão (38 × 24 m, estimado a partir de vídeos) foi modelado inteiro por código em Python no Blender, sem modelagem manual, e renderizado com Cycles em 20 jobs paralelos no GitHub Actions. O FFmpeg monta fachada, interior e cartela.</dd>
+            </dl>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="feature show">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / marketing / agente-de-trafego</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Agente de Tráfego · hoje</h4><span class="tag n">ESCRITA DESLIGADA</span></div>
+                <div class="pane">
+                  <h5>Exposição de verba: 68% do teto (R$ 1.900 de R$ 2.800)</h5>
+                  <div class="meter"><i></i></div>
+                </div>
+                <table class="tbl">
+                  <thead><tr><th>Campanha</th><th>Plataforma</th><th class="num">Verba/dia</th><th class="num">Gasto hoje</th><th class="num">CPL</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Formatação · Leads</td><td>Meta</td><td class="num">R$ 120</td><td class="num">R$ 83</td><td class="num">R$ 14,20</td><td><span class="tag g">ATIVA</span></td></tr>
+                    <tr><td>Expansão · Pizza Nostra</td><td>Meta</td><td class="num">R$ 60</td><td class="num">R$ 58</td><td class="num">R$ 9,80</td><td><span class="tag g">ATIVA</span></td></tr>
+                    <tr><td>Pesquisa · franquear</td><td>Google</td><td class="num">R$ 80</td><td class="num">R$ 41</td><td class="num">R$ 22,10</td><td><span class="tag y">APRENDENDO</span></td></tr>
+                  </tbody>
+                </table>
+                <div class="alert y"><b>Fadiga de criativo</b><span>"Leitura do negócio v2": CTR caiu 38% em 7 dias. Sugestão: trocar pelo criativo v3.</span></div>
+                <div class="alert g"><b>Pedido de verba</b><span>R$ 120 → R$ 150/dia em "Formatação · Leads". Simulação: +22% leads, teto respeitado. Aguardando aprovação do Diretor.</span></div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Agente de Tráfego Pago.</b> Lê as contas pela API, calcula a exposição contra o teto, alerta e propõe. Nenhuma verba muda sem aprovação humana, com simulação antes e livro-razão depois.</figcaption>
+        </figure>
+        <div class="p-body">
           <div class="p-head">
             <span class="label">Wings System · 2026</span>
             <h3>Agente de Tráfego Pago</h3>
-            <div class="tags"><span class="chip">IA</span><span class="chip">Marketing</span></div>
+            <div class="tags"><span class="chip">Módulo do Wings System</span></div>
           </div>
-          <dl class="spec">
+          <p class="p-lede">Cuida da verba de mídia da empresa sem agência: lê Meta Ads e Google Ads todo dia, avisa o que precisa de atenção e propõe ajustes — mas nenhum centavo muda sem aprovação humana.</p>
+          <ul class="wins"><li>Alertas de criativo cansado, ritmo de gasto e anúncio reprovado</li><li>Simulação antes de qualquer mudança de verba, com aviso no WhatsApp</li><li>Teto duplo, botão de parada e registro que não se apaga</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>TypeScript</span><span>Meta Marketing API</span><span>Google Ads API</span><span>PostgreSQL</span><span>WhatsApp</span></div>
+          <p class="p-role"><b>Meu papel</b>Regras de negócio e limites, especificação e validação contra as contas reais.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, fluxo de uma mudança de verba e travas</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
             <dt>Problema</dt><dd>Sem agência, a verba de mídia precisa de acompanhamento diário e de garantia de que nada gasta além do limite.</dd>
             <dt>O que faz</dt><dd>Lê as contas do Meta Ads e do Google Ads, calcula a exposição de orçamento contra o limite real da plataforma e emite alertas de fadiga de criativo, ritmo de gasto e anúncio reprovado. Mudança de verba só com aprovação humana, com aviso por WhatsApp e simulação antes de executar.</dd>
-            <dt>Meu papel</dt><dd>Regras de negócio e limites, especificação e validação contra as contas reais.</dd>
             <dt>Qualidade</dt><dd>Mais de 450 testes automatizados e conciliação com a API das plataformas.</dd>
           </dl>
-        </div>
-        <figure class="diagram" style="margin:0" aria-label="Fluxo do agente de tráfego">
+              <figure class="diagram" style="margin:0" aria-label="Fluxo do agente de tráfego">
           <span class="cap">Fluxo de uma mudança de verba</span>
           <div class="flow">
             <div class="box"><b>Lê as contas</b><small>Meta e Google</small></div>
@@ -664,21 +998,12 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
             <span class="chip">Teto duplo: vale o menor</span><span class="chip">Kill switch</span><span class="chip">Dead-man switch</span><span class="chip">Livro-razão append-only</span>
           </div>
         </figure>
+            </div>
+          </details>
+        </div>
       </article>
 
-      <article class="feature">
-        <div>
-          <div class="p-head">
-            <span class="label">Wings Company · 2026</span>
-            <h3>WingsBot, o ecossistema de agentes</h3>
-            <div class="tags"><span class="chip">IA</span><span class="chip">Automação</span></div>
-          </div>
-          <dl class="spec">
-            <dt>O que faz</dt><dd>Central de agentes em servidor próprio. O OpenClaw orquestra os agentes, que usam modelos acessados pelo OpenRouter; n8n e Zapier automatizam os fluxos; a Z-API conecta o WhatsApp; o Claude Code constrói e mantém o código.</dd>
-            <dt>Agentes</dt><dd>Tráfego pago, imagem e vídeo (Kairogen), voz e avatar (ElevenLabs), pesquisa (Manus) e atendimento comercial no WhatsApp.</dd>
-            <dt>Meu papel</dt><dd>Arquitetura do ecossistema, escolha das ferramentas e regras de aprovação humana.</dd>
-          </dl>
-        </div>
+      <article class="feature show">
         <figure class="diagram" style="margin:0" aria-label="Mapa do WingsBot">
           <span class="cap">Quem faz o quê</span>
           <div class="hub">
@@ -693,22 +1018,76 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
             <div class="box"><b>Wings System</b><small>dados e CRM</small></div>
           </div>
         </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">Wings Company · 2026</span>
+            <h3>WingsBot, o ecossistema de agentes</h3>
+            <div class="tags"><span class="chip">Agentes de IA</span><span class="chip">Servidor próprio</span></div>
+          </div>
+          <p class="p-lede">A central de agentes da empresa em servidor próprio: cada agente faz uma parte do trabalho — tráfego, mídia, voz, pesquisa e atendimento — com regras de aprovação humana.</p>
+          <ul class="wins"><li>Atendimento comercial no WhatsApp com triagem e roteamento</li><li>Imagem, vídeo, voz e avatar por IA para o marketing</li><li>Modelos escolhidos por custo e tarefa, com teto de gasto</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>OpenClaw</span><span>OpenRouter</span><span>n8n</span><span>Zapier</span><span>Z-API</span><span>Claude Code</span></div>
+          <p class="p-role"><b>Meu papel</b>Arquitetura do ecossistema, escolha das ferramentas e regras de aprovação humana.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>agentes, ferramentas e regras de aprovação</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>O que faz</dt><dd>Central de agentes em servidor próprio. O OpenClaw orquestra os agentes, que usam modelos acessados pelo OpenRouter; n8n e Zapier automatizam os fluxos; a Z-API conecta o WhatsApp; o Claude Code constrói e mantém o código.</dd>
+            <dt>Agentes</dt><dd>Tráfego pago, imagem e vídeo (Kairogen), voz e avatar (ElevenLabs), pesquisa (Manus) e atendimento comercial no WhatsApp.</dd>
+            </dl>
+            </div>
+          </details>
+        </div>
       </article>
 
-      <article class="feature">
-        <div>
+      <article class="feature show">
+        <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">fale.wingscompany.com.br</span></div>
+          <div class="scr">
+            <div class="lp">
+              <div>
+                <span class="tag">FALE COM A WINGS</span>
+                <h4 style="margin-top:10px">Toda expansão começa com uma <em>boa leitura</em> do negócio.</h4>
+                <p>A primeira conversa com a Wings é uma leitura honesta sobre a sua operação, seus desafios de crescimento e o caminho mais coerente para avançar com método.</p>
+                <p style="margin-top:12px"><b style="color:#E95228">O que você pode esperar da primeira conversa:</b><br>leitura honesta do momento atual · identificação dos gargalos · caminhos de expansão · o que precisa estar pronto antes do próximo passo</p>
+                <span class="cta">Falar no WhatsApp</span>
+              </div>
+              <div class="card2">
+                <b>Quero conversar com a Wings</b>
+                <div class="form">
+                  <div class="fld w">Nome completo<i></i></div>
+                  <div class="fld">WhatsApp<i></i></div>
+                  <div class="fld">E-mail<i></i></div>
+                  <div class="fld w">Nome da empresa<i></i></div>
+                  <div class="fld">Instagram da marca<i></i></div>
+                  <div class="fld">Site (opcional)<i></i></div>
+                  <div class="fld w">O que você procura?<i></i></div>
+                </div>
+                <div class="ts"><span>☐ Confirme que é humano</span><span>Cloudflare</span></div>
+                <div class="send">Enviar e falar com a Wings</div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Landing page "Fale com a Wings".</b> App estático próprio (Vite + nginx) com antirrobô Cloudflare Turnstile, GTM, formulário obrigatório com Instagram e site, e botão de WhatsApp que já leva o código do lead para a Sofia. Os leads caem direto no CRM.</figcaption>
+        </figure>
+        <div class="p-body">
           <div class="p-head">
             <span class="label">Wings Company · 2026</span>
             <h3>Tráfego pago e captação de leads</h3>
-            <div class="tags"><span class="chip">Marketing</span><span class="chip">Comercial</span></div>
+            <div class="tags"><span class="chip">Meta · Google · TikTok</span></div>
           </div>
-          <dl class="spec">
+          <p class="p-lede">Captação de leads para a formatação de franquias com rastreio de origem de ponta a ponta: do anúncio ao CRM, cada lead sabe de onde veio.</p>
+          <ul class="wins"><li>Campanhas no Meta, Google e TikTok geridas por mim, verba incluída</li><li>Landing própria com antirrobô e formulário que cai direto no CRM</li><li>Sofia pré-qualifica no WhatsApp e entrega ao vendedor da vez</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Meta Ads</span><span>Google Ads</span><span>TikTok Ads</span><span>GTM</span><span>GA4</span><span>Vite</span><span>Cloudflare Turnstile</span></div>
+          <p class="p-role"><b>Meu papel</b>Gestão direta das campanhas e da verba; especificação do rastreamento e da origem de cada lead.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>caminho do lead e rastreamento</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
             <dt>Problema</dt><dd>Gerar leads qualificados para a formatação de franquias e saber de onde vem cada um.</dd>
             <dt>O que faço</dt><dd>Crio e publico campanhas de geração de leads no Meta Ads e no Google Ads, defino a verba, acompanho os resultados e otimizo. Formulários instantâneos do Meta conectados ao CRM, landing page própria com antirrobô e código de rastreio por lead, estrutura de formulários do TikTok Ads e rastreamento no Google Tag Manager e no GA4.</dd>
-            <dt>Meu papel</dt><dd>Gestão direta das campanhas e da verba; especificação do rastreamento e da origem de cada lead.</dd>
-          </dl>
-        </div>
-        <figure class="diagram" style="margin:0" aria-label="Caminho do lead">
+            </dl>
+              <figure class="diagram" style="margin:0" aria-label="Caminho do lead">
           <span class="cap">Caminho do lead</span>
           <div class="pipe">
             <div class="box"><b>Anúncio</b><small>Meta, Google, TikTok</small></div>
@@ -720,96 +1099,9 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
           <span class="cap">Rastreamento</span>
           <div class="track"><span class="chip">GTM</span>→<span class="chip">GA4: lead imediato</span><span class="chip">início de formulário</span><span class="chip">abandono</span><span class="chip">conversões Meta e Google preservadas</span></div>
         </figure>
-      </article>
-
-      <article class="feature" id="moleka-pdv">
-        <div>
-          <div class="p-head">
-            <span class="label">Sorveteria Moleka · 2026</span>
-            <h3>Moleka PDV, a frente de loja da sorveteria</h3>
-            <div class="tags"><span class="chip acc">Em uso na loja</span><span class="chip">Sistemas</span><span class="chip">PDV</span></div>
-          </div>
-          <dl class="spec">
-            <dt>Problema</dt><dd>A sorveteria precisava de um sistema próprio de frente de loja, com cupom na impressora e instalação de um clique no computador da loja.</dd>
-            <dt>O que faz</dt><dd>Caixa com várias formas de pagamento na mesma venda e troco; produtos com preço por tabela, por quantidade e por forma de pagamento; estoque; entrada da nota fiscal de compra pelo XML, que refaz o custo; financeiro com fluxo de caixa, DRE e rentabilidade; relatórios em Excel; cupom na impressora térmica. A capa traz a mascote da marca, animada.</dd>
-            <dt>Como é feito</dt><dd>Servidor local em Python (FastAPI, SQLAlchemy e SQLite) e interface numa janela própria do Windows (pywebview e WebView2), com instalador de um clique.</dd>
-            <dt>Meu papel</dt><dd>Requisitos com o dono da loja, arquitetura, direção da construção com Claude Code e validação de cada versão.</dd>
-            <dt>Qualidade</dt><dd>238 testes automatizados. A cada versão, o GitHub Actions monta o instalador e o testa num Windows de verdade antes de publicar.</dd>
-            <dt>Situação</dt><dd>Em uso na loja. Próximo passo: emissão de NFC-e.</dd>
-          </dl>
+            </div>
+          </details>
         </div>
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / capa · tela real, dados fictícios</span></div>
-          <img class="real" src="imagens/moleka-pdv-capa.jpg" alt="Capa do Moleka PDV com a mascote da sorveteria e a entrada do operador" width="1600" height="899" loading="lazy">
-          <figcaption><b>A capa.</b> Entrada do operador com a arte da marca, numa loja de demonstração com dados fictícios.</figcaption>
-        </figure>
-      </article>
-
-      <article class="feature" id="tf-pipas">
-        <div>
-          <div class="p-head">
-            <span class="label">TF Pipas · 2026</span>
-            <h3>TF Pipas, a gestão da loja de pipas</h3>
-            <div class="tags"><span class="chip acc">Em uso na loja</span><span class="chip">Sistemas</span><span class="chip">Sem internet</span></div>
-          </div>
-          <dl class="spec">
-            <dt>Problema</dt><dd>A loja precisava de um sistema que rodasse no próprio computador, sem depender de internet, do caixa ao financeiro.</dd>
-            <dt>O que faz</dt><dd>Frente de caixa com várias formas de pagamento na mesma venda, desconto e preço de atacado; produtos e estoque com aviso de reposição; sugestão e registro da produção das pipas; controle de caixa; usuários com permissões; contas a pagar e a receber, fluxo de caixa dia a dia e DRE com lucro líquido; relatórios de rentabilidade, curva ABC e vendas por vendedor. A capa anima a pipa e o mar sobre a foto da praia.</dd>
-            <dt>Como é feito</dt><dd>Servidor local em TypeScript (Bun e SQLite) e interface em React 19, Vite e Tailwind, num único executável que abre como aplicativo; capa em WebGL; instalador para Windows e cópia de segurança automática todo dia.</dd>
-            <dt>Meu papel</dt><dd>Requisitos com a loja, arquitetura, direção da construção com Claude Code e validação.</dd>
-            <dt>Qualidade</dt><dd>95 testes automatizados do servidor e testes de ponta a ponta pela interface, num Chrome sem janela.</dd>
-            <dt>Situação</dt><dd>Em uso na loja.</dd>
-          </dl>
-        </div>
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / capa · tela real, dados fictícios</span></div>
-          <img class="real" src="imagens/tf-pipas-capa.jpg" alt="Capa do TF Pipas: foto da praia com a pipa da marca e a entrada dos usuários" width="1600" height="1000" loading="lazy">
-          <figcaption><b>A capa.</b> A pipa e o mar se mexem com o vento e com o cursor. Usuários de demonstração, com dados fictícios.</figcaption>
-        </figure>
-      </article>
-
-      <article class="feature" id="controle-despesas">
-        <div>
-          <div class="p-head">
-            <span class="label">App mobile · PWA · 2026</span>
-            <h3>Controle de Despesas, a conta da família no celular</h3>
-            <div class="tags"><span class="chip acc">Instalável</span><span class="chip">PWA</span><span class="chip">Sem internet</span></div>
-          </div>
-          <dl class="spec">
-            <dt>O que faz</dt><dd>Despesas únicas, futuras e recorrentes (semanal, mensal, anual ou parcelada), a renda de cada pessoa da família, o que está pago, o que atrasou e o saldo previsto do mês. Instala na tela inicial do celular e funciona sem internet.</dd>
-            <dt>Como é feito</dt><dd>PWA sem etapa de build: Preact e htm, service worker e manifest. Dinheiro em centavos inteiros, datas sem fuso e recorrência calculada na hora. A logomarca do app é em 3D.</dd>
-            <dt>Dados</dt><dd>Sem login: ficam só no aparelho, num formato versionado no localStorage, com backup e restauração por arquivo.</dd>
-            <dt>Meu papel</dt><dd>Requisitos e decisões de produto (instalável, sem login, dados só no aparelho), direção da construção com IA e validação.</dd>
-            <dt>Qualidade</dt><dd>47 testes automatizados. Cada envio à branch principal roda os testes e publica no GitHub Pages.</dd>
-            <dt>Situação</dt><dd>Publicado no GitHub Pages. <a href="https://efsosud-rgb.github.io/controle-despesas/">Abrir o app</a> e, no celular, escolher "Instalar app".</dd>
-          </dl>
-        </div>
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">controle-despesas · telas reais, dados fictícios</span></div>
-          <div class="canvas"><img src="imagens/controle-despesas-telas.webp" alt="Três celulares com o Controle de Despesas: boas-vindas, saldo previsto do mês e lista de despesas" width="1600" height="892" loading="lazy"></div>
-          <figcaption><b>No celular.</b> Boas-vindas, saldo previsto do mês e despesas atrasadas, a vencer e pagas. Dados fictícios.</figcaption>
-        </figure>
-      </article>
-
-      <article class="feature" id="still-fit">
-        <div>
-          <div class="p-head">
-            <span class="label">Still Fit · cliente da Wings · 2026</span>
-            <h3>Still Fit, a academia em maquete 3D e CGI</h3>
-            <div class="tags"><span class="chip">3D</span><span class="chip">CGI</span></div>
-          </div>
-          <dl class="spec">
-            <dt>Para quê</dt><dd>Formatação de franquia da Still Fit, academia de Xerém: mostrar a unidade em 3D, por dentro e por fora.</dd>
-            <dt>Maquete</dt><dd>Maquete 3D interativa em Three.js, reconstruída a partir de fotos e vídeos, com medidas estimadas: modo maquete com teto removível, visita virtual em primeira pessoa, dia e noite e exportação em .glb.</dd>
-            <dt>CGI</dt><dd>O interior do salão (38 × 24 m, estimado a partir de vídeos) foi modelado inteiro por código em Python no Blender, sem modelagem manual, e renderizado com Cycles em 20 jobs paralelos no GitHub Actions. O FFmpeg monta fachada, interior e cartela.</dd>
-            <dt>Meu papel</dt><dd>Direção da modelagem e do render com IA, a partir das fotos e dos vídeos da academia, e validação.</dd>
-          </dl>
-        </div>
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">still-fit / cgi · quadro do render, sem retoque</span></div>
-          <img class="real" src="imagens/still-fit-cgi.jpg" alt="Interior da academia Still Fit em CGI: esteiras, estações de musculação e iluminação de sanca" width="1280" height="720" loading="lazy">
-          <figcaption><b>O salão em CGI.</b> Quadro final do render Cycles (1280 × 720), sem retoque.</figcaption>
-        </figure>
       </article>
 
       <div class="sub-head" id="clientes">
@@ -887,260 +1179,13 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
           <p class="role-line"><b>Meu papel</b>regras de negócio, especificação e validação</p>
         </article>
       </div>
-    </div>
-  </section>
 
-  <section id="telas">
-    <div class="wrap">
-      <div class="sec-head">
+      <div class="sub-head" id="telas">
         <span class="label">Telas</span>
-        <h2>Por dentro dos sistemas</h2>
-        <p>A primeira tela é real, com os dados de clientes borrados. As do Moleka PDV e do TF Pipas também são reais, numa loja de demonstração com dados fictícios. As demais são reproduções fiéis das telas em uso, refeitas em HTML para este portfólio com nomes, valores e conversas fictícios.</p>
+        <h3>O quiz e o painel de lances, por dentro</h3>
+        <p>Reproduções fiéis das telas em uso, refeitas em HTML para este portfólio com dados fictícios, como as demais.</p>
       </div>
-      <div class="notice"><span aria-hidden="true">●</span><span><b>Dados protegidos.</b> Nenhum dado real de cliente aparece aqui: na tela real do Wings System ele está borrado; nas telas do Moleka PDV e do TF Pipas e nas reproduções, foi inventado.</span></div>
-
       <div class="shots">
-        <figure class="shot wide" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações · tela real</span></div>
-          <img class="real" src="imagens/wings-system-negociacoes.png" alt="Tela real do funil de negociações do Wings System, com os dados de clientes borrados" width="1916" height="944" loading="lazy">
-          <figcaption><b>Tela real.</b> O funil de negociações do Wings System em uso, com os dados de clientes borrados.</figcaption>
-        </figure>
-
-        <figure class="shot wide" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações</span></div>
-          <div class="scr">
-            <div class="ui">
-              <nav class="side" aria-hidden="true">
-                <div class="brand">Wings<span>.</span> System</div>
-                <span class="grp">CRM Vendas</span>
-                <a class="on">Negociações</a><a>Sofia · SDR IA</a><a>Caixa de WhatsApp</a><a>Painel de Vendas</a><a>Leads das Campanhas</a>
-                <span class="grp">Marketing</span>
-                <a>Agente de Tráfego</a><a>Studio de Edição</a><a>Landing pages</a>
-                <span class="grp">Gestão</span>
-                <a>Projetos</a><a>Agenda</a><a>Drive</a>
-              </nav>
-              <div class="main">
-                <div class="tb"><h4>Funil Formatação · Ana R.</h4><div class="acts"><span class="ub">Filtro: Instagram confere</span><span class="ub">Mês atual</span><span class="ub p">+ Nova negociação</span></div></div>
-                <div class="kpis">
-                  <div class="kpi"><small>Leads no mês</small><b>128</b> <em>+18%</em></div>
-                  <div class="kpi"><small>Qualificados pela Sofia</small><b>61</b> <em>48%</em></div>
-                  <div class="kpi"><small>1º contato em até 1 h</small><b>92%</b></div>
-                  <div class="kpi"><small>Reuniões marcadas</small><b>23</b></div>
-                </div>
-                <div class="kan">
-                  <div class="col"><h5>Novo contato <span>4</span></h5>
-                    <div class="kc"><b>Padaria Girassol</b><span>Niterói · 2 unidades</span><span class="v">R$ 18.000</span><span class="tag">FALE COM A WINGS</span></div>
-                    <div class="kc"><b>Pet Mania</b><span>Rio · 1 unidade</span><span class="v">R$ 15.500</span><span class="tag n">META · FORMULÁRIO</span></div>
-                    <div class="kc"><b>Café do Largo</b><span>Petrópolis</span><span class="v">R$ 12.000</span><span class="tag n">GOOGLE</span></div>
-                  </div>
-                  <div class="col"><h5>Tentando contato <span>3</span></h5>
-                    <div class="kc"><b>Lavanderia Azul</b><span>2ª tentativa · hoje 14:00</span><span class="v">R$ 14.200</span><span class="tag y">INSTAGRAM SUSPEITO</span></div>
-                    <div class="kc"><b>Ótica Horizonte</b><span>retorno pedido por áudio</span><span class="v">R$ 16.800</span></div>
-                  </div>
-                  <div class="col"><h5>Reunião agendada <span>2</span></h5>
-                    <div class="kc"><b>Escola Criar</b><span>ter 10h · Meet</span><span class="v">R$ 22.000</span><span class="tag g">INSTAGRAM CONFERE</span></div>
-                    <div class="kc"><b>Burger da Praça</b><span>qui 15h · presencial</span><span class="v">R$ 19.500</span></div>
-                  </div>
-                  <div class="col"><h5>Proposta enviada <span>1</span></h5>
-                    <div class="kc"><b>Clínica Bem Viver</b><span>proposta v2 · aguardando</span><span class="v">R$ 42.000</span><span class="tag g">70% PROBABILIDADE</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>CRM Vendas.</b> Funil por setor (Formatação e Expansão), cada vendedor vê só os próprios leads, origem e código de rastreio em cada card, e o resultado da conferência de Instagram feita pela IA.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / sofia</span></div>
-          <div class="scr">
-            <div class="ui nosb">
-              <div class="main">
-                <div class="tb"><h4>Sofia · SDR IA no WhatsApp</h4><span class="tag g">● ONLINE</span></div>
-                <div class="two">
-                  <div class="pane">
-                    <div class="chatl">
-                      <div class="ci on"><span class="av">MA</span><div><b>Mariana · Padaria Girassol</b><span>Quero abrir a terceira como franquia</span></div></div>
-                      <div class="ci"><span class="av">CA</span><div><b>Carlos · Burger da Praça</b><span>Pode ser quinta à tarde?</span></div></div>
-                      <div class="ci"><span class="av">JU</span><div><b>Juliana · Escola Criar</b><span>Mandei o site, dá uma olhada</span></div></div>
-                      <div class="ci"><span class="av">RO</span><div><b>Rodrigo · fornecedor</b><span>encaminhado para pessoa</span></div></div>
-                    </div>
-                  </div>
-                  <div class="pane">
-                    <div class="thread">
-                      <div class="bub me">Oi, Mariana! Sou a Sofia, atendente virtual da Wings. Vi que você veio pela página Fale com a Wings. Hoje a padaria tem quantas unidades?<small>Sofia · 09:41</small></div>
-                      <div class="bub">Duas, em Niterói. Quero abrir a terceira como franquia.<small>Mariana · 09:42</small></div>
-                      <div class="bub me">Perfeito. Isso é Formatação de franquia. Vou te conectar com a consultora Ana. Pode ser amanhã às 10h?<small>Sofia · 09:42</small></div>
-                      <div class="bub">Pode sim!<small>Mariana · 09:43</small></div>
-                    </div>
-                    <dl class="kv">
-                      <dt>Setor</dt><dd>Formatação</dd>
-                      <dt>Origem</dt><dd>Fale com a Wings · ref J9K8WF</dd>
-                      <dt>Instagram</dt><dd>confere ✓ · 3,2 mil seguidores</dd>
-                      <dt>Dono</dt><dd>Ana R. (rodízio)</dd>
-                    </dl>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>Sofia, a SDR de IA.</b> Recebe toda mensagem do WhatsApp comercial, pré-qualifica, identifica o setor e entrega ao vendedor da vez. Não atende sozinha: transfere.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / painel-de-vendas</span></div>
-          <div class="scr">
-            <div class="ui nosb">
-              <div class="main">
-                <div class="tb"><h4>Painel de Vendas · outubro</h4><div class="acts"><span class="ub">Setor: todos</span><span class="ub">Exportar</span></div></div>
-                <div class="kpis">
-                  <div class="kpi"><small>Custo por lead</small><b>R$ 14,20</b> <em>−9%</em></div>
-                  <div class="kpi"><small>Lead → reunião</small><b>18%</b></div>
-                  <div class="kpi"><small>Suspeitos</small><b>7</b></div>
-                  <div class="kpi"><small>Falsos</small><b>2</b></div>
-                </div>
-                <div class="pane">
-                  <h5>Leads por origem</h5>
-                  <div class="bars">
-                    <span>Meta Ads</span><div class="b"><i style="width:100%"></i></div><span class="n">54</span>
-                    <span>Google Ads</span><div class="b"><i style="width:57%"></i></div><span class="n">31</span>
-                    <span>Landing page</span><div class="b"><i style="width:50%"></i></div><span class="n">27</span>
-                    <span>Instagram</span><div class="b"><i style="width:30%"></i></div><span class="n">16</span>
-                  </div>
-                </div>
-                <table class="tbl">
-                  <thead><tr><th>Instagram por página</th><th class="num">Leads</th><th class="num">Conferem</th><th class="num">Suspeitos</th><th class="num">Falsos</th></tr></thead>
-                  <tbody>
-                    <tr><td>Fale com a Wings</td><td class="num">27</td><td class="num">23</td><td class="num">3</td><td class="num">1</td></tr>
-                    <tr><td>LP Expansão · marca A</td><td class="num">19</td><td class="num">15</td><td class="num">3</td><td class="num">1</td></tr>
-                    <tr><td>LP Expansão · marca B</td><td class="num">11</td><td class="num">10</td><td class="num">1</td><td class="num">—</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>Painel de Vendas.</b> Fatos e dimensões em modelagem dimensional: origem, campanha, página, vendedor e etapa. Só números vindos da base; sem dado, aparece "—".</figcaption>
-        </figure>
-
-        <figure class="shot wide" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">fale.wingscompany.com.br</span></div>
-          <div class="scr">
-            <div class="lp">
-              <div>
-                <span class="tag">FALE COM A WINGS</span>
-                <h4 style="margin-top:10px">Toda expansão começa com uma <em>boa leitura</em> do negócio.</h4>
-                <p>A primeira conversa com a Wings é uma leitura honesta sobre a sua operação, seus desafios de crescimento e o caminho mais coerente para avançar com método.</p>
-                <p style="margin-top:12px"><b style="color:#E95228">O que você pode esperar da primeira conversa:</b><br>leitura honesta do momento atual · identificação dos gargalos · caminhos de expansão · o que precisa estar pronto antes do próximo passo</p>
-                <span class="cta">Falar no WhatsApp</span>
-              </div>
-              <div class="card2">
-                <b>Quero conversar com a Wings</b>
-                <div class="form">
-                  <div class="fld w">Nome completo<i></i></div>
-                  <div class="fld">WhatsApp<i></i></div>
-                  <div class="fld">E-mail<i></i></div>
-                  <div class="fld w">Nome da empresa<i></i></div>
-                  <div class="fld">Instagram da marca<i></i></div>
-                  <div class="fld">Site (opcional)<i></i></div>
-                  <div class="fld w">O que você procura?<i></i></div>
-                </div>
-                <div class="ts"><span>☐ Confirme que é humano</span><span>Cloudflare</span></div>
-                <div class="send">Enviar e falar com a Wings</div>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>Landing page "Fale com a Wings".</b> App estático próprio (Vite + nginx) com antirrobô Cloudflare Turnstile, GTM, formulário obrigatório com Instagram e site, e botão de WhatsApp que já leva o código do lead para a Sofia. Os leads caem direto no CRM.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / marketing / agente-de-trafego</span></div>
-          <div class="scr">
-            <div class="ui nosb">
-              <div class="main">
-                <div class="tb"><h4>Agente de Tráfego · hoje</h4><span class="tag n">ESCRITA DESLIGADA</span></div>
-                <div class="pane">
-                  <h5>Exposição de verba: 68% do teto (R$ 1.900 de R$ 2.800)</h5>
-                  <div class="meter"><i></i></div>
-                </div>
-                <table class="tbl">
-                  <thead><tr><th>Campanha</th><th>Plataforma</th><th class="num">Verba/dia</th><th class="num">Gasto hoje</th><th class="num">CPL</th><th>Status</th></tr></thead>
-                  <tbody>
-                    <tr><td>Formatação · Leads</td><td>Meta</td><td class="num">R$ 120</td><td class="num">R$ 83</td><td class="num">R$ 14,20</td><td><span class="tag g">ATIVA</span></td></tr>
-                    <tr><td>Expansão · Pizza Nostra</td><td>Meta</td><td class="num">R$ 60</td><td class="num">R$ 58</td><td class="num">R$ 9,80</td><td><span class="tag g">ATIVA</span></td></tr>
-                    <tr><td>Pesquisa · franquear</td><td>Google</td><td class="num">R$ 80</td><td class="num">R$ 41</td><td class="num">R$ 22,10</td><td><span class="tag y">APRENDENDO</span></td></tr>
-                  </tbody>
-                </table>
-                <div class="alert y"><b>Fadiga de criativo</b><span>"Leitura do negócio v2": CTR caiu 38% em 7 dias. Sugestão: trocar pelo criativo v3.</span></div>
-                <div class="alert g"><b>Pedido de verba</b><span>R$ 120 → R$ 150/dia em "Formatação · Leads". Simulação: +22% leads, teto respeitado. Aguardando aprovação do Diretor.</span></div>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>Agente de Tráfego Pago.</b> Lê as contas pela API, calcula a exposição contra o teto, alerta e propõe. Nenhuma verba muda sem aprovação humana, com simulação antes e livro-razão depois.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / administração / usuários</span></div>
-          <div class="scr">
-            <div class="ui nosb">
-              <div class="main">
-                <div class="tb"><h4>Usuários e níveis de acesso</h4><span class="ub p">+ Convidar</span></div>
-                <table class="tbl">
-                  <thead><tr><th>Nome</th><th>Nível</th><th>Setor</th><th>Status</th></tr></thead>
-                  <tbody>
-                    <tr><td>Ana Ribeiro</td><td>Vendedora</td><td>Formatação</td><td><span class="tag g">ATIVA</span></td></tr>
-                    <tr><td>Bruno Santos</td><td>Vendedor</td><td>Expansão</td><td><span class="tag g">ATIVO</span></td></tr>
-                    <tr><td>Carla Mendes</td><td>Diretoria</td><td>—</td><td><span class="tag g">ATIVA</span></td></tr>
-                    <tr><td>Diego Lima</td><td>Marketing</td><td>Marketing</td><td><span class="tag y">CONVITE ENVIADO</span></td></tr>
-                    <tr><td>Fernanda Costa</td><td>Consultora</td><td>Formatação · Jurídico</td><td><span class="tag g">ATIVA</span></td></tr>
-                  </tbody>
-                </table>
-                <div class="pane">
-                  <h5>Níveis (RBAC)</h5>
-                  <div class="cloud"><span class="hi">Admin Master</span><span>Diretoria</span><span>Gerente Comercial</span><span>Vendedor</span><span>Marketing</span><span>Formatação · 6 subníveis</span><span>RH/DP</span></div>
-                </div>
-                <div class="audit"><b>14:02</b> carla.m alterou nível de diego.l → Marketing<br><b>13:40</b> convite enviado a diego.l<br><b>11:15</b> ana.r revelou CPF de cliente (motivo: contrato)</div>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>Cadastro de usuários.</b> Sete níveis de acesso, CPF criptografado com revelação auditada, convite por e-mail, lockout e trilha de auditoria que não pode ser apagada.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / marketing / studio-de-edição</span></div>
-          <div class="scr">
-            <div class="ui nosb">
-              <div class="main">
-                <div class="tb"><h4>Studio de Edição e Drive</h4><span class="tag n">R2 · 3 PASTAS NOVAS HOJE</span></div>
-                <div class="two">
-                  <div class="pane">
-                    <h5>Drive por cliente</h5>
-<pre class="tree" style="margin:0">Formatação/
-├─ Padaria Girassol/
-│  ├─ Marketing/  <span>14 arquivos</span>
-│  ├─ Jurídico/   <span>3 arquivos</span>
-│  └─ Financeiro/ <span>vazio</span>
-├─ Clínica Bem Viver/
-└─ Escola Criar/
-Comercial/
-└─ Propostas/</pre>
-                  </div>
-                  <div class="pane">
-                    <h5>Fila de renderização</h5>
-                    <div class="q">
-                      <div class="row2"><span>Legendas automáticas · reel_01.mp4 · Whisper</span><span class="tag g">CONCLUÍDO</span></div>
-                      <div class="row2"><span>Corte 9:16 · podcast_ep3 · FFmpeg</span><span>62%</span></div>
-                      <div class="bar2"><i style="width:62%"></i></div>
-                      <div class="row2"><span>Imagem · campanha outono · Kairogen</span><span class="tag n">NA FILA</span></div>
-                      <div class="row2"><span>Narração · vídeo onboarding · ElevenLabs</span><span class="tag n">NA FILA</span></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <figcaption><b>Studio e Drive.</b> Catálogo de provedores de mídia (a IA escolhe qual usar e troca quando os créditos acabam), fila de jobs no worker, Drive em Cloudflare R2 com pasta criada a cada cliente novo.</figcaption>
-        </figure>
-
         <figure class="shot" style="margin:0">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wingscompany.com.br / quiz-de-franqueabilidade</span></div>
           <div class="scr">
@@ -1169,8 +1214,7 @@ Comercial/
           </div>
           <figcaption><b>Quiz de Franqueabilidade.</b> Nota de 0 a 100 em cinco dimensões, com pontos fortes e ajustes; o resultado vira lead no CRM.</figcaption>
         </figure>
-
-        <figure class="shot wide" style="margin:0">
+        <figure class="shot" style="margin:0">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">medbox / painel-de-lances / edital 0412</span></div>
           <div class="scr">
             <div class="ui nosb">
@@ -1191,31 +1235,6 @@ Comercial/
           </div>
           <figcaption><b>MedBox · Painel de Lances.</b> Cruza o edital com a base de preços e o relatório da plataforma de cotações, item a item, com margem e alerta de item sem viabilidade.</figcaption>
         </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / caixa · tela real, dados fictícios</span></div>
-          <img class="real" src="imagens/moleka-pdv-caixa.jpg" alt="Caixa do Moleka PDV com uma venda de quatro itens" width="1600" height="899" loading="lazy">
-          <figcaption><b>Moleka PDV · Caixa.</b> Leitor ou busca, atalhos de F2 a F12 e várias formas de pagamento na mesma venda.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / financeiro · tela real, dados fictícios</span></div>
-          <img class="real" src="imagens/moleka-pdv-financeiro.jpg" alt="Financeiro do Moleka PDV com contas a pagar e a receber" width="1600" height="899" loading="lazy">
-          <figcaption><b>Moleka PDV · Financeiro.</b> Contas a pagar e a receber, fluxo de caixa, DRE e rentabilidade.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / frente de caixa · tela real, dados fictícios</span></div>
-          <img class="real" src="imagens/tf-pipas-pdv.jpg" alt="Frente de caixa do TF Pipas com quatro itens no carrinho" width="1600" height="1000" loading="lazy">
-          <figcaption><b>TF Pipas · Frente de caixa.</b> Venda com aviso do preço de atacado e o total vendido no dia.</figcaption>
-        </figure>
-
-        <figure class="shot" style="margin:0">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / produção · tela real, dados fictícios</span></div>
-          <img class="real" src="imagens/tf-pipas-producao.jpg" alt="Tela de produção do TF Pipas com a sugestão do que produzir" width="1600" height="1000" loading="lazy">
-          <figcaption><b>TF Pipas · Produção.</b> Sugere o que produzir e o que comprar pelo ritmo de venda e pelo estoque de cada produto.</figcaption>
-        </figure>
-
       </div>
     </div>
   </section>
@@ -1223,52 +1242,58 @@ Comercial/
   <section id="stack">
     <div class="wrap">
       <div class="sec-head">
-        <span class="label">Stack e técnicas</span>
-        <h2>O que usamos para construir</h2>
-        <p>Linguagens, modelos, técnicas de IA, integrações e práticas de engenharia usadas nos projetos acima. Em destaque, o que está em produção hoje; tracejado, o que está em avaliação ou estudo.</p>
+        <span class="label">Competências</span>
+        <h2>Com o que eu construo</h2>
+        <p>O mesmo stack das etiquetas de cada projeto, organizado por área. Em destaque, o que está em produção hoje; a lista completa de cada área abre em "ver lista completa".</p>
       </div>
       <div class="stack">
         <div class="sg">
           <h3>Linguagens e base técnica</h3>
           <p>O Wings System é um monorepo TypeScript com API, web, worker e landing pages, publicado por Docker no Coolify. O Moleka PDV e o TF Pipas rodam no computador da loja, com servidor local em Python e em TypeScript (Bun).</p>
-          <div class="cloud">
+          <div class="cloud"><span class="hi">TypeScript / Node.js</span><span class="hi">React</span><span class="hi">Vite</span><span class="hi">PostgreSQL 17</span><span class="hi">Python</span><span class="hi">FastAPI</span><span class="hi">SQLite</span><span class="hi">HTML / CSS</span><span>Docker</span><span>CI no GitHub Actions</span></div>
+          <details class="fold"><summary>Ver lista completa (29 itens)</summary><div class="cloud">
             <span class="hi">TypeScript / Node.js</span><span class="hi">React</span><span class="hi">Vite</span><span class="hi">PostgreSQL 17</span><span class="hi">SQL</span><span class="hi">HTML / CSS</span><span class="hi">Python</span><span class="hi">FastAPI</span><span class="hi">SQLite</span><span>Bun</span><span>pywebview</span><span>Preact / htm (PWA)</span><span>Blender (bpy) + Cycles</span><span class="hi">Bash / PowerShell</span><span class="hi">Google Apps Script</span><span>JavaScript (p5.js, Three.js, GSAP)</span><span>Java</span><span>pnpm monorepo</span><span>migrações e seeds idempotentes</span><span>testes unitários e e2e (Playwright)</span><span>CI no GitHub Actions</span><span>Docker</span><span>Coolify</span><span>nginx / Traefik</span><span>Let's Encrypt</span><span>Cloudflare R2 + Turnstile</span><span>DNS Hostinger / HostGator</span><span>WordPress / Elementor</span><span>React Native / Expo</span>
-          </div>
+          </div></details>
         </div>
         <div class="sg">
           <h3>IA aplicada</h3>
           <p>Agentes com ferramentas, vários modelos escolhidos por custo e tarefa, e IA só onde ela decide melhor que uma regra.</p>
-          <div class="cloud">
+          <div class="cloud"><span class="hi">Claude (Opus, Sonnet, Fable) via Claude Code</span><span class="hi">OpenRouter (DeepSeek, GPT, Gemini, Kimi)</span><span class="hi">Agentes com ferramentas (tool use)</span><span class="hi">SDR de IA no WhatsApp (Sofia)</span><span class="hi">ASR local: Whisper + VAD (sherpa-onnx)</span><span class="hi">TTS e clonagem de voz com consentimento (ElevenLabs, Cartesia)</span><span class="hi">Geração de imagem e vídeo (Kairogen, Nano Banana, Flux, Seedance, Veo)</span><span class="hi">RAG clássico, com grafo e agêntico</span></div>
+          <details class="fold"><summary>Ver lista completa (20 itens)</summary><div class="cloud">
             <span class="hi">Claude (Opus, Sonnet, Fable) via Claude Code</span><span class="hi">OpenRouter (DeepSeek, GPT, Gemini, Kimi)</span><span class="hi">Agentes com ferramentas (tool use)</span><span class="hi">Multiagentes: 3 sessões orquestradas</span><span class="hi">SDR de IA no WhatsApp (Sofia)</span><span class="hi">Triagem e roteamento de leads (TypeSafe AI)</span><span class="hi">Enriquecimento de lead com busca na web</span><span class="hi">Verificação de Instagram por IA</span><span class="hi">ASR local: Whisper + VAD (sherpa-onnx)</span><span class="hi">Diarização de falantes</span><span class="hi">TTS e clonagem de voz com consentimento (ElevenLabs, Cartesia)</span><span class="hi">Geração de imagem e vídeo (Kairogen, Nano Banana, Flux, Seedance, Veo)</span><span class="hi">Avatar digital (HeyGen, Creative Claw)</span><span class="hi">Leitura de vídeo quadro a quadro + OCR</span><span class="hi">RAG clássico, com grafo e agêntico</span><span>Embeddings e busca semântica</span><span>Fine-tuning</span><span>Prompt engineering e avaliação de saída</span><span class="st">Voz em tempo real (Sofia por voz)</span><span class="st">Modelos locais (VoiceStudio, Ollama)</span>
-          </div>
+          </div></details>
         </div>
         <div class="sg">
           <h3>MLOps e governança de IA</h3>
           <p>Para IA em produção com dinheiro e dado de cliente envolvidos, as travas valem mais do que o modelo.</p>
-          <div class="cloud">
+          <div class="cloud"><span class="hi">Aprovação humana (human-in-the-loop)</span><span class="hi">Kill switch e dead-man switch</span><span class="hi">Simulação antes de executar (dry-run)</span><span class="hi">Trilha de auditoria imutável</span><span class="hi">Dados pessoais apagados antes de ir à IA (LGPD)</span><span class="hi">Ambientes staging e produção</span><span class="hi">Deploy com confirmação e rollback</span><span class="hi">Backups diários locais + R2, restore testado</span></div>
+          <details class="fold"><summary>Ver lista completa (18 itens)</summary><div class="cloud">
             <span class="hi">Roteamento de modelos por custo e qualidade</span><span class="hi">Teto diário de gasto por job (ledger de custo)</span><span class="hi">Aprovação humana (human-in-the-loop)</span><span class="hi">Kill switch e dead-man switch</span><span class="hi">Simulação antes de executar (dry-run)</span><span class="hi">Livro-razão append-only</span><span class="hi">Trilha de auditoria imutável</span><span class="hi">Dados pessoais apagados antes de ir à IA (LGPD)</span><span class="hi">Segredos fora do código (Coolify / arquivos 600)</span><span class="hi">Ambientes staging e produção</span><span class="hi">Deploy com confirmação e rollback</span><span class="hi">450+ testes no agente de tráfego</span><span class="hi">Conciliação com a API das plataformas</span><span class="hi">Backups diários locais + R2, restore testado</span><span class="hi">Logs e monitoramento</span><span class="hi">Varredura de segurança (Claude Security)</span><span>Avaliação por testes de regressão</span><span>Controle de tokens e contexto</span>
-          </div>
+          </div></details>
         </div>
         <div class="sg">
           <h3>MCPs, APIs e integrações</h3>
           <p>Os agentes falam com as plataformas por API oficial e por MCP; nada de raspagem de rede social.</p>
-          <div class="cloud">
+          <div class="cloud"><span class="hi">Meta Marketing API e Graph API</span><span class="hi">Google Ads API</span><span class="hi">WhatsApp: Z-API (hoje) → Cloud API oficial (em migração)</span><span class="hi">Google Tag Manager e GA4</span><span class="hi">Cloudflare (R2, Turnstile)</span><span class="hi">OpenRouter</span><span class="hi">MCP: Zapier</span><span class="hi">Playwright MCP</span></div>
+          <details class="fold"><summary>Ver lista completa (27 itens)</summary><div class="cloud">
             <span class="hi">Meta Marketing API e Graph API</span><span class="hi">Google Ads API</span><span class="hi">WhatsApp: Z-API (hoje) → Cloud API oficial (em migração)</span><span class="hi">Google Calendar, Drive e Meet</span><span class="hi">Google Tag Manager e GA4</span><span class="hi">Cloudflare (R2, Turnstile)</span><span class="hi">SMTP Google Workspace</span><span class="hi">Instagram Business Discovery</span><span class="hi">Brave Search</span><span class="hi">OpenRouter</span><span class="hi">MCP: Supermetrics</span><span class="hi">MCP: HyperFrames (HeyGen)</span><span class="hi">MCP: Zapier</span><span class="hi">MCP: Google Workspace</span><span class="hi">MCP: Creative Claw</span><span class="hi">Playwright MCP</span><span class="hi">Firecrawl</span><span class="hi">Kairogen via MCP/OAuth</span><span>TikTok Marketing API</span><span>LinkedIn Ads</span><span>YouTube Data API</span><span>RD Station</span><span>Documenso</span><span>n8n</span><span>Zapier</span><span class="st">Conector MCP do Wings System (leitura)</span><span class="st">WhatsApp Calling API</span>
-          </div>
+          </div></details>
         </div>
         <div class="sg">
           <h3>Skills e plugins do Claude Code</h3>
           <p>Skills próprias escritas para o nosso jeito de trabalhar, mais plugins do marketplace oficial e da comunidade, instalados por agente e só quando compensam em tokens.</p>
-          <div class="cloud">
+          <div class="cloud"><span class="hi">Skills próprias: analisar-video</span><span class="hi">modelagem-dimensional</span><span class="hi">engenharia-reversa-de-sistemas</span><span class="hi">Claude Security</span><span class="hi">frontend-design e document-skills (Anthropic)</span><span class="hi">humanizer</span><span class="hi">remotion</span><span class="hi">ffmpeg-skill</span></div>
+          <details class="fold"><summary>Ver lista completa (26 itens)</summary><div class="cloud">
             <span class="hi">Skills próprias: analisar-video</span><span class="hi">avaliar-ferramenta-terceiro</span><span class="hi">modelagem-dimensional</span><span class="hi">modelagem-3d-animacao-js</span><span class="hi">engenharia-reversa-de-sistemas</span><span class="hi">Claude Security</span><span class="hi">Claude Code Setup</span><span class="hi">frontend-design e document-skills (Anthropic)</span><span class="hi">humanizer</span><span class="hi">claude-seo</span><span class="hi">ui-ux-pro-max</span><span class="hi">remotion</span><span class="hi">ffmpeg-skill</span><span class="hi">HyperFrames</span><span class="hi">Marketing Skills e Social Media Skills</span><span class="hi">Taste, Design DNA, Genjutsu</span><span class="hi">GSAP e LottieFiles motion-design</span><span class="hi">Task Observer</span><span class="hi">handoff e grill-me</span><span class="st">Ponytail e Karpathy skills</span><span class="st">Superpowers</span><span class="st">ECC (Everything Claude Code)</span><span class="st">REA (Reverse Engineer Anything)</span><span class="st">Agency Agents</span><span class="st">Harvey</span><span class="st">angr</span>
-          </div>
+          </div></details>
         </div>
         <div class="sg">
           <h3>Dados, design e método</h3>
           <p>Modelagem para análise, telas que a equipe entende e um jeito de trabalhar com os agentes que cabe no orçamento.</p>
-          <div class="cloud">
+          <div class="cloud"><span class="hi">Modelagem dimensional (Kimball): fatos e dimensões</span><span class="hi">Multi-tenant com tenant_id desde o início</span><span class="hi">RBAC com 7 níveis e subníveis</span><span class="hi">Argon2id, CSRF, lockout, CPF criptografado</span><span class="hi">Webhooks (Meta, Z-API, TikTok)</span><span class="hi">Worker de jobs (transcrição, render, enriquecimento)</span><span class="hi">Modelagem 5D: 3D, parallax, animação por rolagem, cursor e giroscópio</span><span class="hi">Handoffs entre sessões, worktrees e /compact</span></div>
+          <details class="fold"><summary>Ver lista completa (15 itens)</summary><div class="cloud">
             <span class="hi">Modelagem dimensional (Kimball): fatos e dimensões</span><span class="hi">Painéis só com dado real ("—" quando não há)</span><span class="hi">Multi-tenant com tenant_id desde o início</span><span class="hi">RBAC com 7 níveis e subníveis</span><span class="hi">Argon2id, CSRF, lockout, CPF criptografado</span><span class="hi">Webhooks (Meta, Z-API, TikTok)</span><span class="hi">Worker de jobs (transcrição, render, enriquecimento)</span><span class="hi">Modelagem 5D: 3D, parallax, animação por rolagem, cursor e giroscópio</span><span class="hi">Landing pages estáticas por host e slug</span><span class="hi">Brandbook e identidade aplicados ao sistema</span><span class="hi">Handoffs entre sessões, worktrees e /compact</span><span class="hi">Uma sessão escreve por vez; testes no modelo mais barato</span><span class="hi">Engenharia reversa clean-room (capturar → mapear → reconstruir → acelerar)</span><span>SEO técnico e copy</span><span>Modelos de mensagem do WhatsApp por marca</span>
-          </div>
+          </div></details>
         </div>
       </div>
       <div class="legend" aria-label="Legenda"><span><i class="hi"></i>em uso nos projetos</span><span><i></i>usado ou dominado</span><span><i class="st"></i>em avaliação ou estudo</span></div>
@@ -1277,17 +1302,9 @@ Comercial/
         <div class="pr"><b>Regra de ouro do dinheiro</b><span>Anúncio, verba, cartão e envio real só com ordem explícita de uma pessoa, naquele momento. O sistema propõe; a pessoa decide.</span></div>
         <div class="pr"><b>Regra de ouro do código</b><span>Nada entra em produção sem teste contra dado real, sem passar pelo staging e sem que eu veja funcionando na tela.</span></div>
       </div>
-    </div>
-  </section>
-
-  <section id="ferramentas">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="label">Ferramentas</span>
-        <h2>Ecossistema de IA</h2>
-        <p>As ferramentas que uso e indico, e o papel de cada uma.</p>
-      </div>
-      <div class="eco">
+      <details class="ecofold" id="ferramentas">
+        <summary>Ecossistema de IA e ferramentas<small>o que eu uso e indico, e o papel de cada uma</small></summary>
+        <div class="eco">
         <div class="eco-group">
           <h3>Agentes e modelos</h3>
           <ul class="tools">
@@ -1338,6 +1355,123 @@ Comercial/
           </ul>
         </div>
       </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="metodo">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Método</span>
+        <h2>Como eu trabalho</h2>
+        <p>Arquitetura e decisão vêm antes da linguagem. Eu defino o que construir e com quais travas; agentes de IA escrevem e revisam o código sob minha direção. Nada chega à produção sem passar pelas seis portas.</p>
+      </div>
+      <ol class="fluxo">
+        <li><span class="n">PORTA 1</span><h3>Especificação</h3><p>O que e por quê, critérios de aceite e as decisões de negócio registradas antes de qualquer linha de código.</p></li>
+        <li><span class="n">PORTA 2</span><h3>Implementação</h3><p>Um agente trabalha numa cópia isolada, com banco descartável e o portão de qualidade: lint, tipos, testes e testes de ponta a ponta.</p></li>
+        <li><span class="n">PORTA 3</span><h3>Revisão independente</h3><p>Outro agente revisa o PR, quebra o código de propósito para ver se os testes pegam e confere o caderno de lições.</p></li>
+        <li><span class="n">PORTA 4</span><h3>Segunda opinião</h3><p>Nas mudanças de risco, uma IA de outra família revisa o mesmo commit. Se reprovar, a mudança volta para correção.</p></li>
+        <li><span class="n">PORTA 5</span><h3>Staging</h3><p>Só integra com CI verde e as duas aprovações, depois de uma cópia do banco. Eu testo com dado real.</p></li>
+        <li><span class="n">PORTA 6</span><h3>Produção</h3><p>Em etapas, com janela marcada, cópia antes e confirmação minha. Auditoria de segurança toda semana e revisão de arquitetura a cada quinze dias.</p></li>
+      </ol>
+
+      <div class="sub-head" id="decisoes">
+        <span class="label">Decisões de arquitetura</span>
+        <h3>Dez decisões, cada uma com a alternativa descartada</h3>
+        <p>Decisões reais do Wings System, tomadas por mim com o Claude, da Anthropic, como parceiro de arquitetura. Abra cada uma para ver o contexto, a escolha, o que ficou de fora e o preço aceito.</p>
+      </div>
+      <div class="adrs">
+        <details class="adr">
+          <summary><span class="label">Decisão 01 · Plataforma</span><h3>Multi-tenant desde o primeiro dia</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>O sistema nasceu para a Wings, mas a ideia sempre foi oferecê-lo às franqueadoras clientes.</dd>
+            <dt>Decisão</dt><dd>Um banco PostgreSQL com o cliente (tenant) em cada tabela, permissões em sete níveis e uma trilha de auditoria que só cresce.</dd>
+            <dt>Descartado</dt><dd>Um banco ou uma instalação por cliente: isolamento maior, mas custo e operação multiplicados.</dd>
+            <dt>Preço</dt><dd>Toda consulta precisa filtrar o cliente, e isso vira teste. Em troca, um cliente novo entra sem servidor novo.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 02 · Canais</span><h3>WhatsApp e Instagram só pela API oficial da Meta</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>APIs não oficiais ligam em minutos, mas arriscam o número e ferem os termos da Meta.</dd>
+            <dt>Decisão</dt><dd>WhatsApp Cloud API e Instagram Graph API. Nada de raspagem nem de automação de conta pessoal.</dd>
+            <dt>Descartado</dt><dd>Manter a Evolution API e a Z-API, que usei nos primeiros protótipos.</dd>
+            <dt>Preço</dt><dd>Modelos de mensagem aprovados, janela de 24 horas e análise do app pela Meta. Demora mais para ligar e não cai depois.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 03 · Dinheiro</span><h3>Verba e anúncios só mudam com aprovação humana</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>O agente de tráfego lê as contas da Meta e do Google e pode sugerir mudança de verba.</dd>
+            <dt>Decisão</dt><dd>O agente só propõe, com simulação. Vale o menor de dois tetos, há botão de parada e aviso por WhatsApp, e a mudança só acontece com aprovação registrada num livro-razão que não se apaga.</dd>
+            <dt>Descartado</dt><dd>Automação de verba com limites.</dd>
+            <dt>Preço</dt><dd>Decisões mais lentas. Nenhum centavo muda sem uma pessoa.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 04 · IA no atendimento</span><h3>A Sofia só diz o que foi aprovado</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>Uma atendente de IA no WhatsApp pode inventar preço, prazo ou promessa, e quem escreve pode tentar dar ordens a ela.</dd>
+            <dt>Decisão</dt><dd>O modelo classifica a conversa e extrai as respostas. O texto que chega ao lead sai do roteiro ou de seis frases aprovadas, e texto de terceiros nunca vira instrução.</dd>
+            <dt>Descartado</dt><dd>Resposta livre do modelo com filtro de palavras.</dd>
+            <dt>Preço</dt><dd>A conversa fica menos solta. Nenhum compromisso é inventado.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 05 · Consentimento</span><h3>"Não me contate" bloqueia tudo</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>LGPD e a confiança de quem pediu para não receber mais mensagens.</dd>
+            <dt>Decisão</dt><dd>Depois de SAIR ou de "não me contate", nada sai por nenhum canal, nem da equipe, até uma pessoa autorizada liberar o contato, com registro.</dd>
+            <dt>Descartado</dt><dd>Bloquear só a IA e deixar a equipe responder.</dd>
+            <dt>Preço</dt><dd>Alguns contatos se perdem. Nenhuma mensagem indesejada sai.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 06 · Qualidade</span><h3>Duas famílias de IA revisam o que tem risco</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>Um modelo tende a aprovar o próprio raciocínio.</dd>
+            <dt>Decisão</dt><dd>Toda mudança passa por revisão independente, com o código quebrado de propósito para ver se os testes pegam. As que mexem com dinheiro, mensagens, IA, permissões, dados pessoais ou banco passam também pela segunda opinião de outra família de IA, no mesmo commit e com teto de custo mensal.</dd>
+            <dt>Descartado</dt><dd>Revisão feita pelo mesmo modelo que escreveu o código.</dd>
+            <dt>Preço</dt><dd>Mais tempo por mudança. As ressalvas das revisões viram tarefas na fila.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 07 · Publicação</span><h3>Staging primeiro, produção em etapas</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>Muitas mudanças acumuladas entre o desenvolvimento e a produção.</dd>
+            <dt>Decisão</dt><dd>Integração automática só no staging. A produção sobe em cinco etapas, com cópia do banco antes, janela marcada e uma palavra de confirmação dita por mim.</dd>
+            <dt>Descartado</dt><dd>Publicar tudo de uma vez.</dd>
+            <dt>Preço</dt><dd>A produção anda mais devagar, e cada etapa pode ser desfeita.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 08 · Infraestrutura</span><h3>Servidor próprio em vez de plataformas fechadas</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>Dependência de plataformas de terceiros e de uma equipe externa de software.</dd>
+            <dt>Decisão</dt><dd>VPS com Docker e Coolify, PostgreSQL próprio, arquivos no Cloudflare R2 e cópias diárias.</dd>
+            <dt>Descartado</dt><dd>SaaS e PaaS gerenciados.</dd>
+            <dt>Preço</dt><dd>Manutenção e segurança passam a ser nossas, com auditoria toda semana. Em troca, custo fixo menor e controle total.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 09 · Dados</span><h3>Número real ou "—"</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>Painel com estimativa parece bom e engana quem decide.</dd>
+            <dt>Decisão</dt><dd>Modelagem dimensional, com fatos e dimensões, e só números vindos da fonte. Sem dado, o painel mostra "—" e o motivo.</dd>
+            <dt>Descartado</dt><dd>Preencher as lacunas com médias e projeções.</dd>
+            <dt>Preço</dt><dd>Às vezes o painel fica vazio. Nunca mostra um número inventado.</dd>
+          </dl>
+        </details>
+        <details class="adr">
+          <summary><span class="label">Decisão 10 · Privacidade</span><h3>Dado pessoal mínimo</h3></summary>
+          <dl class="spec">
+            <dt>Contexto</dt><dd>O CRM guarda dados de pessoas, e cada dado guardado é um risco.</dd>
+            <dt>Decisão</dt><dd>CPF criptografado com revelação auditada, dados do Instagram guardados só como números e apagados em 30 dias, nada pessoal em logs.</dd>
+            <dt>Descartado</dt><dd>Guardar tudo "para o caso de precisar".</dd>
+            <dt>Preço</dt><dd>Algumas análises ficam impossíveis. O estrago de um vazamento fica muito menor.</dd>
+          </dl>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -1365,6 +1499,41 @@ Comercial/
     </div>
   </section>
 
+  <section id="trabalhar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Como trabalhar comigo</span>
+        <h2>Duas portas, o mesmo rigor</h2>
+        <p>Os dois caminhos terminam na mesma conversa. Escolha por onde entrar.</p>
+      </div>
+      <div class="doors">
+        <article class="door">
+          <span class="label">Para times · CLT</span>
+          <h3>Quero você no meu time</h3>
+          <p>Desenvolvedor full stack sênior para produto que já existe ou está nascendo, com quem define a arquitetura e entrega.</p>
+          <ul>
+            <li>TypeScript, React e Node — ou o que o time já usa</li>
+            <li>IA aplicada onde ela resolve, com travas e revisão</li>
+            <li>Do requisito ao deploy, com teste e publicação em etapas</li>
+          </ul>
+          <a class="btn primary" href="mailto:efsosud@hotmail.com?subject=Vaga%20%E2%80%94%20Desenvolvedor%20Full%20Stack&amp;body=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20falar%20sobre%20uma%20vaga.">Falar sobre uma vaga</a>
+        </article>
+        <article class="door">
+          <span class="label">Para empresas · PJ</span>
+          <h3>Preciso de um sistema</h3>
+          <p>PDV, ERP, CRM ou automação com IA, do primeiro requisito ao treinamento de quem vai usar todos os dias.</p>
+          <ul>
+            <li>Já em uso no balcão de uma sorveteria e de uma loja de pipas</li>
+            <li>ERP/CRM multi-tenant rodando desde setembro de 2026</li>
+            <li>Projeto fechado ou acompanhamento por mês</li>
+          </ul>
+          <a class="btn primary" href="mailto:efsosud@hotmail.com?subject=Projeto%20%E2%80%94%20sistema%20sob%20medida&amp;body=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20um%20sistema.">Falar sobre um projeto</a>
+        </article>
+      </div>
+      <p class="doors-note">Rio de Janeiro · remoto, híbrido ou presencial · português nativo, inglês básico · currículo completo em <a href="curriculo.html">curriculo.html</a>.</p>
+    </div>
+  </section>
+
   <section id="contato">
     <div class="wrap">
       <div class="contact">
@@ -1388,8 +1557,8 @@ Comercial/
 
 <div class="wrap">
   <footer>
-    <span>Eric Fabiano da Silva Oliveira</span>
-    <span>Tela real com dados borrados e reproduções com dados fictícios. O código dos sistemas fica em repositórios privados.</span>
+    <span>Eric Fabiano da Silva Oliveira · <a href="curriculo.html">Currículo</a> · Atualizado em novembro de 2026</span>
+    <span>Telas reais com dados de clientes borrados e reproduções com dados fictícios.</span>
   </footer>
 </div>
 
