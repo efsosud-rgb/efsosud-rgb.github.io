@@ -861,20 +861,21 @@ Comercial/
           <div class="p-head">
             <span class="label">TF Pipas · 2026</span>
             <h3>TF Pipas, a gestão da loja de pipas</h3>
-            <div class="tags"><span class="chip acc">Em uso na loja</span><span class="chip">Sem internet</span></div>
+            <div class="tags"><span class="chip acc">Em uso na loja</span><span class="chip">IA local</span></div>
           </div>
-          <p class="p-lede">Gestão completa da loja de pipas num aplicativo que roda no próprio computador, sem depender de internet — do caixa ao financeiro, com cópia de segurança automática todo dia.</p>
-          <ul class="wins"><li>Caixa com desconto, preço de atacado e várias formas de pagamento</li><li>Sugestão do que produzir e do que comprar pelo ritmo de venda</li><li>Contas a pagar e a receber, fluxo de caixa e DRE com lucro líquido</li></ul>
-          <div class="dims" aria-label="Stack do projeto"><span>TypeScript</span><span>Bun</span><span>SQLite</span><span>React 19</span><span>Vite</span><span>Tailwind</span><span>WebGL</span></div>
+          <p class="p-lede">O ERP da loja de pipas num computador só: frente de caixa com cupom fiscal, produção com lista de materiais e financeiro com DRE — mais um agente de IA que responde sobre a própria loja sem mandar dado para fora.</p>
+          <ul class="wins"><li>Caixa com atacado, desconto e cupom térmico de 80&nbsp;mm com QR Code</li><li>Ordem de produção com baixa de insumo e bloqueio quando falta material</li><li>IA local (Qwen via Ollama) que consulta estoque, produção e KPIs por MCP</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Laravel 13</span><span>PHP 8.3</span><span>SQLite</span><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>FastAPI</span><span>Ollama</span><span>Three.js</span></div>
+          <p class="p-actions"><a class="btn small" href="https://github.com/efsosud-rgb/tf-pipas-system" target="_blank" rel="noopener">Ver o código ↗</a><span class="hint">repositório público · Laravel + React + FastAPI</span></p>
           <p class="p-role"><b>Meu papel</b>Requisitos com a loja, arquitetura, direção da construção com Claude Code e validação.</p>
           <details class="tech">
-            <summary>Ficha técnica<small>problema, construção e qualidade · 95 testes + testes de ponta a ponta</small></summary>
+            <summary>Ficha técnica<small>problema, construção em três camadas e qualidade</small></summary>
             <div class="tech-body">
               <dl class="spec">
             <dt>Problema</dt><dd>A loja precisava de um sistema que rodasse no próprio computador, sem depender de internet, do caixa ao financeiro.</dd>
-            <dt>O que faz</dt><dd>Frente de caixa com várias formas de pagamento na mesma venda, desconto e preço de atacado; produtos e estoque com aviso de reposição; sugestão e registro da produção das pipas; controle de caixa; usuários com permissões; contas a pagar e a receber, fluxo de caixa dia a dia e DRE com lucro líquido; relatórios de rentabilidade, curva ABC e vendas por vendedor. A capa anima a pipa e o mar sobre a foto da praia.</dd>
-            <dt>Como é feito</dt><dd>Servidor local em TypeScript (Bun e SQLite) e interface em React 19, Vite e Tailwind, num único executável que abre como aplicativo; capa em WebGL; instalador para Windows e cópia de segurança automática todo dia.</dd>
-            <dt>Qualidade</dt><dd>95 testes automatizados do servidor e testes de ponta a ponta pela interface, num Chrome sem janela.</dd>
+            <dt>O que faz</dt><dd>Frente de caixa com atacado, desconto e cupom térmico de 80 mm com QR Code (emissão simulada da NFC-e); chão de fábrica com lista de materiais (BOM), baixa de insumo e bloqueio da ordem quando falta material; contas a pagar e a receber, fluxo de caixa e DRE gerencial; agentes de IA locais que consultam estoque, simulam capacidade e leem os KPIs financeiros. A capa anima a pipa em três dimensões sobre a foto da praia.</dd>
+            <dt>Como é feito</dt><dd>Três camadas: API em Laravel 13 (PHP 8.3) sobre SQLite, interface em React 19 + TypeScript + Vite + Tailwind com a pipa em Three.js, e um microsserviço em Python/FastAPI com Ollama (Qwen 3.5) e pgvector para busca semântica, expondo as ferramentas por MCP.</dd>
+            <dt>Qualidade</dt><dd>Testes automatizados no backend (PHPUnit) e no microsserviço de IA (pytest). A interface ainda não tem suíte própria — é o próximo item da fila.</dd>
             <dt>Situação</dt><dd>Em uso na loja.</dd>
           </dl>
             </div>
@@ -1364,10 +1365,10 @@ Comercial/
       <div class="stack">
         <div class="sg">
           <h3>Linguagens e base técnica</h3>
-          <p>O Wings System é um monorepo TypeScript com API, web, worker e landing pages, publicado por Docker no Coolify. O Moleka PDV e o TF Pipas rodam no computador da loja, com servidor local em Python e em TypeScript (Bun).</p>
-          <div class="cloud"><span class="hi">TypeScript / Node.js</span><span class="hi">React</span><span class="hi">Vite</span><span class="hi">PostgreSQL 17</span><span class="hi">Python</span><span class="hi">FastAPI</span><span class="hi">SQLite</span><span class="hi">HTML / CSS</span><span>Docker</span><span>CI no GitHub Actions</span></div>
-          <details class="fold"><summary>Ver lista completa (29 itens)</summary><div class="cloud">
-            <span class="hi">TypeScript / Node.js</span><span class="hi">React</span><span class="hi">Vite</span><span class="hi">PostgreSQL 17</span><span class="hi">SQL</span><span class="hi">HTML / CSS</span><span class="hi">Python</span><span class="hi">FastAPI</span><span class="hi">SQLite</span><span>Bun</span><span>pywebview</span><span>Preact / htm (PWA)</span><span>Blender (bpy) + Cycles</span><span class="hi">Bash / PowerShell</span><span class="hi">Google Apps Script</span><span>JavaScript (p5.js, Three.js, GSAP)</span><span>Java</span><span>pnpm monorepo</span><span>migrações e seeds idempotentes</span><span>testes unitários e e2e (Playwright)</span><span>CI no GitHub Actions</span><span>Docker</span><span>Coolify</span><span>nginx / Traefik</span><span>Let's Encrypt</span><span>Cloudflare R2 + Turnstile</span><span>DNS Hostinger / HostGator</span><span>WordPress / Elementor</span><span>React Native / Expo</span>
+          <p>O Wings System é um monorepo TypeScript com API, web, worker e landing pages, publicado por Docker no Coolify. O Moleka PDV e o TF Pipas rodam no computador da loja, com servidor local em Python (FastAPI) e em PHP (Laravel), cada um com sua interface web.</p>
+          <div class="cloud"><span class="hi">TypeScript / Node.js</span><span class="hi">React</span><span class="hi">Vite</span><span class="hi">PostgreSQL 17</span><span class="hi">Python</span><span class="hi">FastAPI</span><span class="hi">PHP / Laravel</span><span class="hi">SQLite</span><span class="hi">HTML / CSS</span><span>Docker</span><span>CI no GitHub Actions</span></div>
+          <details class="fold"><summary>Ver lista completa (30 itens)</summary><div class="cloud">
+            <span class="hi">TypeScript / Node.js</span><span class="hi">React</span><span class="hi">Vite</span><span class="hi">PostgreSQL 17</span><span class="hi">SQL</span><span class="hi">HTML / CSS</span><span class="hi">Python</span><span class="hi">FastAPI</span><span class="hi">PHP / Laravel</span><span class="hi">SQLite</span><span>Bun</span><span>pywebview</span><span>Preact / htm (PWA)</span><span>Blender (bpy) + Cycles</span><span class="hi">Bash / PowerShell</span><span class="hi">Google Apps Script</span><span>JavaScript (p5.js, Three.js, GSAP)</span><span>Java</span><span>pnpm monorepo</span><span>migrações e seeds idempotentes</span><span>testes unitários e e2e (Playwright)</span><span>CI no GitHub Actions</span><span>Docker</span><span>Coolify</span><span>nginx / Traefik</span><span>Let's Encrypt</span><span>Cloudflare R2 + Turnstile</span><span>DNS Hostinger / HostGator</span><span>WordPress / Elementor</span><span>React Native / Expo</span>
           </div></details>
         </div>
         <div class="sg">

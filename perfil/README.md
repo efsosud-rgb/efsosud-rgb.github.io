@@ -14,7 +14,7 @@ Sistemas que empresas usam de verdade — do caixa da loja ao ERP da franqueador
 | --- | --- | --- | --- |
 | **Wings System** | ERP/CRM multi-tenant da Wings Company, no ar desde set/2026: CRM de vendas, atendente de IA no WhatsApp, agente de tráfego, studio de mídia e Drive, permissões em sete níveis e auditoria imutável | TypeScript · Node.js · React · PostgreSQL 17 · Docker · Coolify | — |
 | **Moleka PDV** | Frente de loja e gestão da sorveteria, em uso no balcão: caixa, estoque por XML da nota, fluxo de caixa e DRE, com instalador Windows testado no CI | Python · FastAPI · SQLite · pywebview · 238 testes | [código](https://github.com/efsosud-rgb/moleka-pdv) |
-| **TF Pipas** | Gestão completa da loja de pipas no computador da loja, sem internet: caixa, produção sugerida pelo ritmo de venda, financeiro e DRE | React · Vite · 95 testes | — |
+| **TF Pipas** | ERP da loja de pipas no computador: caixa com cupom térmico e QR Code, produção com lista de materiais, financeiro com DRE e agente de IA local | Laravel 13 · PHP 8.3 · React 19 · FastAPI · Ollama | [código](https://github.com/efsosud-rgb/tf-pipas-system) |
 | **Controle de Despesas** | PWA de contas da família, instalável na tela inicial e offline, com os dados só no aparelho | Preact · htm · Service Worker · 47 testes | [app](https://efsosud-rgb.github.io/controle-despesas/) · [código](https://github.com/efsosud-rgb/controle-despesas) |
 | **Agente de Tráfego Pago** | Módulo do Wings System: lê Meta e Google todo dia, alerta e propõe ajuste de verba com simulação. Nenhum centavo muda sem aprovação humana registrada | TypeScript · Meta e Google Ads API · 450+ testes | — |
 
