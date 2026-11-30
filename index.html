@@ -9,10 +9,34 @@
 <meta property="og:url" content="https://efsosud-rgb.github.io/">
 <meta property="og:title" content="Eric Oliveira · Desenvolvedor Full Stack">
 <meta property="og:description" content="Sistemas em uso, com telas, resultados e a stack de cada projeto. Engenharia e decisões a um clique.">
-<meta property="og:image" content="https://efsosud-rgb.github.io/imagens/wings-system-negociacoes.png">
+<meta property="og:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eric Oliveira, desenvolvedor full stack sênior — sistemas em uso, com telas do Moleka PDV e do TF Pipas">
+<meta name="twitter:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://efsosud-rgb.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Eric Fabiano da Silva Oliveira",
+  "alternateName": "Eric Oliveira",
+  "jobTitle": "Desenvolvedor Full Stack Sênior",
+  "description": "Desenvolvedor full stack sênior: ERP/CRM multi-tenant, PDVs, PWA e agentes de IA em produção.",
+  "url": "https://efsosud-rgb.github.io/",
+  "image": "https://efsosud-rgb.github.io/imagens/og-efsosud.jpg",
+  "email": "mailto:efsosud@hotmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+  "worksFor": { "@type": "Organization", "name": "Wings Company" },
+  "sameAs": [
+    "https://www.linkedin.com/in/eric-oliveira-0602b396",
+    "https://github.com/efsosud-rgb"
+  ],
+  "knowsAbout": ["TypeScript", "React", "Node.js", "Python", "FastAPI", "PostgreSQL", "Docker", "Engenharia de IA", "agentes de IA"]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Ctext x='14' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23ffffff'%3EE%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23E95228'/%3E%3C/svg%3E">
 <style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -458,6 +482,20 @@ details.adr > summary::before { position: absolute; right: 20px; top: 22px; font
 details.adr > summary h3 { font-size: 19px; }
 details.adr > summary:hover h3 { color: var(--accent-text); }
 details.adr .spec { padding: 0 22px 20px; }
+.doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.door { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.door:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.door h3 { font: 800 23px/1.25 var(--display); letter-spacing: -.015em; }
+.door p { color: var(--muted); font-size: 15.5px; }
+.door ul { list-style: none; margin: 2px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.door ul li { position: relative; padding-left: 17px; font-size: 14.8px; color: var(--ink); }
+.door ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent-text); font-weight: 700; }
+.door .btn { margin-top: auto; align-self: flex-start; }
+.doors-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.doors-note a { color: var(--accent-text); font-weight: 600; }
+footer a { color: var(--accent-text); font-weight: 600; text-underline-offset: 3px; }
+@media (max-width: 760px) { .doors { grid-template-columns: 1fr; } }
+
 @media (max-width: 960px) {
   .feature.show, .feature.show:nth-of-type(even) { grid-template-columns: 1fr; }
   .feature.show > .shot, .feature.show:nth-of-type(even) > .shot,
@@ -474,6 +512,7 @@ details.adr .spec { padding: 0 22px 20px; }
       <a href="#stack">Competências</a>
       <a href="#metodo">Método</a>
       <a href="#trajetoria">Trajetória</a>
+      <a href="curriculo.html">Currículo</a>
       <a class="cta" href="#contato">Contato</a>
     </nav>
   </div>
@@ -491,7 +530,7 @@ details.adr .spec { padding: 0 22px 20px; }
           <span class="chip">Engenharia de Software e de IA</span>
           <span class="chip">CLT ou PJ</span>
         </div>
-        <p class="hero-cta"><a class="btn primary" href="#projetos">Ver os projetos</a><span class="hint">telas, resultados e a stack de cada um</span></p>
+        <p class="hero-cta"><a class="btn primary" href="#projetos">Ver os projetos</a><a class="btn" href="curriculo.html">Currículo</a><span class="hint">telas, resultados e a stack de cada um</span></p>
       </div>
       <aside class="contact-card" aria-label="Contato rápido">
         <span class="label">Contato</span>
@@ -501,6 +540,7 @@ details.adr .spec { padding: 0 22px 20px; }
         </div>
         <a class="btn primary" href="https://www.linkedin.com/in/eric-oliveira-0602b396/" target="_blank" rel="noopener">Perfil no LinkedIn</a>
         <a class="btn" href="https://github.com/efsosud-rgb" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="curriculo.html">Currículo</a>
       </aside>
     </div>
 
@@ -1457,6 +1497,41 @@ Comercial/
     </div>
   </section>
 
+  <section id="trabalhar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Como trabalhar comigo</span>
+        <h2>Duas portas, o mesmo rigor</h2>
+        <p>Os dois caminhos terminam na mesma conversa. Escolha por onde entrar.</p>
+      </div>
+      <div class="doors">
+        <article class="door">
+          <span class="label">Para times · CLT</span>
+          <h3>Quero você no meu time</h3>
+          <p>Desenvolvedor full stack sênior para produto que já existe ou está nascendo, com quem define a arquitetura e entrega.</p>
+          <ul>
+            <li>TypeScript, React e Node — ou o que o time já usa</li>
+            <li>IA aplicada onde ela resolve, com travas e revisão</li>
+            <li>Do requisito ao deploy, com teste e publicação em etapas</li>
+          </ul>
+          <a class="btn primary" href="mailto:efsosud@hotmail.com?subject=Vaga%20%E2%80%94%20Desenvolvedor%20Full%20Stack&amp;body=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20falar%20sobre%20uma%20vaga.">Falar sobre uma vaga</a>
+        </article>
+        <article class="door">
+          <span class="label">Para empresas · PJ</span>
+          <h3>Preciso de um sistema</h3>
+          <p>PDV, ERP, CRM ou automação com IA, do primeiro requisito ao treinamento de quem vai usar todos os dias.</p>
+          <ul>
+            <li>Já em uso no balcão de uma sorveteria e de uma loja de pipas</li>
+            <li>ERP/CRM multi-tenant rodando desde setembro de 2026</li>
+            <li>Projeto fechado ou acompanhamento por mês</li>
+          </ul>
+          <a class="btn primary" href="mailto:efsosud@hotmail.com?subject=Projeto%20%E2%80%94%20sistema%20sob%20medida&amp;body=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20um%20sistema.">Falar sobre um projeto</a>
+        </article>
+      </div>
+      <p class="doors-note">Rio de Janeiro · remoto, híbrido ou presencial · português nativo, inglês básico · currículo completo em <a href="curriculo.html">curriculo.html</a>.</p>
+    </div>
+  </section>
+
   <section id="contato">
     <div class="wrap">
       <div class="contact">
@@ -1480,8 +1555,8 @@ Comercial/
 
 <div class="wrap">
   <footer>
-    <span>Eric Fabiano da Silva Oliveira</span>
-    <span>Tela real com dados borrados e reproduções com dados fictícios. O código dos sistemas fica em repositórios privados.</span>
+    <span>Eric Fabiano da Silva Oliveira · <a href="curriculo.html">Currículo</a> · Atualizado em novembro de 2026</span>
+    <span>Telas reais com dados de clientes borrados e reproduções com dados fictícios.</span>
   </footer>
 </div>
 
