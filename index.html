@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Eric Oliveira · Desenvolvedor Full Stack</title>
+<title>Eric Oliveira · Desenvolvedor Full Stack Sênior e Arquiteto de IA</title>
 <meta name="description" content="Portfólio de Eric Oliveira: sistemas em uso — o ERP/CRM Wings System, os PDVs Moleka e TF Pipas, o app Controle de Despesas e projetos para Mário Gás, Amarjon Biojoias, Lion Eletroposto e Still Fit — com telas, resultados e a stack de cada projeto.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://efsosud-rgb.github.io/">
-<meta property="og:title" content="Eric Oliveira · Desenvolvedor Full Stack">
+<meta property="og:title" content="Eric Oliveira · Desenvolvedor Full Stack Sênior e Arquiteto de IA">
 <meta property="og:description" content="Sistemas em uso, com telas, resultados e a stack de cada projeto. Engenharia e decisões a um clique.">
 <meta property="og:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,8 +23,8 @@
   "@type": "Person",
   "name": "Eric Fabiano da Silva Oliveira",
   "alternateName": "Eric Oliveira",
-  "jobTitle": "Desenvolvedor Full Stack Sênior",
-  "description": "Desenvolvedor full stack sênior: ERP/CRM multi-tenant, PDVs, PWA e agentes de IA em produção.",
+  "jobTitle": "Desenvolvedor Full Stack Sênior e Arquiteto de IA",
+  "description": "Desenvolvedor full stack sênior e arquiteto de IA: ERP/CRM multi-tenant, PDVs, PWA e agentes de IA em produção.",
   "url": "https://efsosud-rgb.github.io/",
   "image": "https://efsosud-rgb.github.io/imagens/og-efsosud.jpg",
   "email": "mailto:efsosud@hotmail.com",
@@ -437,6 +437,7 @@ footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display
 </style>
 <style>
 /* Vitrine: projetos primeiro, profundidade técnica sob demanda (30/11/2026) */
+.contact-card .avatar { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; display: block; border: 2px solid var(--line); }
 .hero-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .hero-cta .hint { font-size: 14px; color: var(--muted); }
 .feature.show { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); }
@@ -482,6 +483,24 @@ details.adr > summary::before { position: absolute; right: 20px; top: 22px; font
 details.adr > summary h3 { font-size: 19px; }
 details.adr > summary:hover h3 { color: var(--accent-text); }
 details.adr .spec { padding: 0 22px 20px; }
+.in-progress { display: flex; flex-direction: column; gap: 20px; }
+.build { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+.build .shot { background: var(--bg); }
+.build .ui { min-width: 0; grid-template-columns: 108px minmax(0, 1fr); }
+.build .ui.nosb { grid-template-columns: 1fr; }
+.build .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.build .b-body { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.build h3 { font: 800 21px/1.25 var(--display); letter-spacing: -.015em; }
+.build p { color: var(--muted); font-size: 15.3px; }
+.b-status { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 14.5px; }
+.b-status b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+.vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.vitem { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.vitem .ph { height: 46px; background: linear-gradient(135deg, var(--surface-2), var(--line)); }
+.vitem b { display: block; font-size: 10.5px; padding: 5px 6px 0; }
+.vitem span { display: block; font-size: 10.5px; padding: 0 6px 6px; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .build { grid-template-columns: 1fr; padding: 16px; } }
+
 .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .door { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .door:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
@@ -527,12 +546,13 @@ footer a { color: var(--accent-text); font-weight: 600; text-underline-offset: 3
         <p class="lede">Sou desenvolvedor full stack sênior na Wings Company. Construo com agentes de IA sob minha arquitetura, especificação e validação — e mostro o resultado: telas reais, o que cada sistema resolve e a stack usada. Os detalhes de engenharia ficam a um clique, em cada projeto.</p>
         <div class="role">
           <span class="chip acc">Desenvolvedor Full Stack Sênior</span>
-          <span class="chip">Engenharia de Software e de IA</span>
+          <span class="chip acc">Arquiteto de IA</span>
           <span class="chip">CLT ou PJ</span>
         </div>
         <p class="hero-cta"><a class="btn primary" href="#projetos">Ver os projetos</a><a class="btn" href="curriculo.html">Currículo</a><span class="hint">telas, resultados e a stack de cada um</span></p>
       </div>
       <aside class="contact-card" aria-label="Contato rápido">
+        <img class="avatar" src="imagens/eric-oliveira.jpg" alt="Retrato de Eric Oliveira" width="480" height="480" loading="eager">
         <span class="label">Contato</span>
         <div class="contact-row">
           <span class="val" id="mail-a">efsosud@hotmail.com</span>
@@ -545,8 +565,8 @@ footer a { color: var(--accent-text); font-weight: 600; text-underline-offset: 3
     </div>
 
     <div class="facts" role="list">
-      <div class="fact" role="listitem"><b>4 produtos no ar</b><span>o ERP multi-tenant, dois PDVs em loja e um app instalável</span></div>
-      <div class="fact" role="listitem"><b>830+ testes</b><span>automatizados; cada versão passa por eles antes de chegar ao usuário</span></div>
+      <div class="fact" role="listitem"><b>6.770 testes</b><span>automatizados somando os projetos, contados em nov/2026; cada versão passa por eles antes de chegar ao usuário</span></div>
+      <div class="fact" role="listitem"><b>16 decisões</b><span>de arquitetura registradas no Wings System, cada uma com a alternativa descartada</span></div>
       <div class="fact" role="listitem"><b>17+ anos</b><span>de liderança comercial antes da tecnologia: o negócio vem primeiro</span></div>
     </div>
   </div>
@@ -1137,7 +1157,7 @@ Comercial/
       </div>
 
       <div class="sub-head">
-        <span class="label">Wings Company e MedBox</span>
+        <span class="label">Wings Company, MedBox e projetos próprios</span>
         <h3>Outras entregas</h3>
       </div>
       <div class="grid">
@@ -1177,6 +1197,101 @@ Comercial/
           <h3>Precificação e licitações</h3>
           <p>Mapas de preços e painéis de lances para editais de OSS de saúde em São Paulo e Niterói; busca de equivalentes na base da empresa, em que o preço vem sempre da base e nunca da IA; ERP comercial em Google Sheets/Apps Script com deploy automatizado e testes, que reduz o tempo de carga de cerca de 25 s para 11 s.</p>
           <p class="role-line"><b>Meu papel</b>regras de negócio, especificação e validação</p>
+        </article>
+        <article class="card">
+          <span class="label">Projeto próprio · 2026</span>
+          <h3>ARES · arquitetura de um control plane local de IA</h3>
+          <p>Documento de arquitetura (v0.1) para coordenar tarefas de engenharia, executores, modelos, permissões e checkpoints numa máquina local. Em vez de instalar doze plataformas concorrentes, compara 12 repositórios de IA e recomenda cinco capacidades: segurança e sandbox, registro de skills, roteamento de modelos, memória de experiência e motor de eventos.</p>
+          <div class="dims" aria-label="Tecnologias"><span>Python</span><span>GraphQL</span><span>SQLite FTS5</span><span>llama.cpp</span><span>OpenCode</span></div>
+          <p class="role-line"><b>Situação</b>arquitetura proposta, ainda não implementada</p>
+        </article>
+      </div>
+
+      <div class="sub-head" id="em-construcao">
+        <span class="label">Em construção · 2026</span>
+        <h3>Duas coisas que estou construindo agora</h3>
+        <p>Ainda não estão no ar, então não entram na lista de sistemas em uso. As telas abaixo são demonstrações feitas em HTML para este portfólio — não são capturas de sistema rodando.</p>
+      </div>
+
+      <div class="in-progress">
+        <article class="build">
+          <figure class="shot" style="margin:0">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">z-e-english / aula · demonstração</span></div>
+            <div class="scr">
+              <div class="ui">
+                <nav class="side" aria-hidden="true">
+                  <div class="brand">Z&amp;E<span>.</span> English</div>
+                  <span class="grp">Minha trilha</span>
+                  <a class="on">Aulas</a><a>Prática livre</a><a>Revisão</a><a>Progresso</a>
+                  <span class="grp">Semana</span>
+                  <a>4 aulas</a><a>18 min por dia</a>
+                </nav>
+                <div class="main">
+                  <div class="tb"><h4>Aula 12 · Present perfect</h4><span class="tag y">EM ANDAMENTO</span></div>
+                  <div class="kpis">
+                    <div class="kpi"><small>Aulas concluídas</small><b>11</b></div>
+                    <div class="kpi"><small>Sequência</small><b>6 dias</b></div>
+                    <div class="kpi"><small>Precisão</small><b>78%</b></div>
+                  </div>
+                  <div class="pane">
+                    <h5>Sua frase</h5>
+                    <div class="thread"><div class="bub me">I have went to London last year.</div></div>
+                  </div>
+                  <div class="pane">
+                    <h5>Correção da tutora</h5>
+                    <div class="thread">
+                      <div class="bub">Quase. Com "last year" o certo é o passado simples: <b>I went to London last year</b>. O present perfect fica para experiência sem data: <b>I have been to London</b>.<small>Zoe · tutora de IA</small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption><b>Demonstração.</b> Aula da trilha com a correção explicada em português e a frase para repetir.</figcaption>
+          </figure>
+          <div class="b-body">
+            <span class="label">Z&amp;E English · curso</span>
+            <h3>Curso de inglês com IA</h3>
+            <p>Trilha de aulas em que o aluno pratica conversando e recebe a correção na hora, com o erro explicado em português — em vez de videoaula e exercício corrigido só no fim do módulo.</p>
+            <div class="tags"><span class="chip">Curso</span><span class="chip">Trilha de aulas</span><span class="chip">Correção por IA</span></div>
+            <p class="b-status"><b>Status</b>em construção</p>
+          </div>
+        </article>
+
+        <article class="build">
+          <figure class="shot" style="margin:0">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">vini-store / vitrine e painel · demonstração</span></div>
+            <div class="scr">
+              <div class="ui nosb">
+                <div class="main">
+                  <div class="tb"><h4>Vitrine · Vini Store</h4><div class="acts"><span class="ub">Coleção primavera</span></div></div>
+                  <div class="vgrid">
+                    <div class="vitem"><div class="ph"></div><b>Vestido midi</b><span>R$ 189,90</span></div>
+                    <div class="vitem"><div class="ph"></div><b>Blusa cropped</b><span>R$ 89,90</span></div>
+                    <div class="vitem"><div class="ph"></div><b>Calça wide</b><span>R$ 149,90</span></div>
+                    <div class="vitem"><div class="ph"></div><b>Bolsa tiracolo</b><span>R$ 129,90</span></div>
+                  </div>
+                  <div class="tb"><h4>Painel · produtos</h4><span class="ub p">+ Novo produto</span></div>
+                  <table class="tbl">
+                    <thead><tr><th>Produto</th><th>Categoria</th><th class="num">Preço</th><th class="num">Estoque</th><th>Situação</th></tr></thead>
+                    <tbody>
+                      <tr><td>Vestido midi</td><td>Vestidos</td><td class="num">R$ 189,90</td><td class="num">8</td><td><span class="tag g">PUBLICADO</span></td></tr>
+                      <tr><td>Blusa cropped</td><td>Blusas</td><td class="num">R$ 89,90</td><td class="num">12</td><td><span class="tag g">PUBLICADO</span></td></tr>
+                      <tr><td>Calça wide</td><td>Calças</td><td class="num">R$ 149,90</td><td class="num">3</td><td><span class="tag y">ÚLTIMAS PEÇAS</span></td></tr>
+                      <tr><td>Bolsa tiracolo</td><td>Acessórios</td><td class="num">R$ 129,90</td><td class="num">—</td><td><span class="tag n">RASCUNHO</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <figcaption><b>Demonstração.</b> A vitrine acima e o painel abaixo: o que a loja cadastra é o que o cliente vê.</figcaption>
+          </figure>
+          <div class="b-body">
+            <span class="label">Vini Store · loja</span>
+            <h3>Vitrine virtual com painel da loja</h3>
+            <p>O catálogo que o cliente vê e o painel onde a loja cadastra produto, foto, preço e estoque — sem intermediário entre a loja e quem compra.</p>
+            <div class="tags"><span class="chip">Vitrine</span><span class="chip">Catálogo</span><span class="chip">Painel de administração</span></div>
+            <p class="b-status"><b>Status</b>em construção</p>
+          </div>
         </article>
       </div>
 
@@ -1377,8 +1492,8 @@ Comercial/
 
       <div class="sub-head" id="decisoes">
         <span class="label">Decisões de arquitetura</span>
-        <h3>Dez decisões, cada uma com a alternativa descartada</h3>
-        <p>Decisões reais do Wings System, tomadas por mim com o Claude, da Anthropic, como parceiro de arquitetura. Abra cada uma para ver o contexto, a escolha, o que ficou de fora e o preço aceito.</p>
+        <h3>As dez decisões que mais mudaram o projeto</h3>
+        <p>São 16 decisões registradas no Wings System; estas dez mudaram o rumo. Todas tomadas por mim, com o Claude, da Anthropic, como parceiro de arquitetura. Abra cada uma para ver o contexto, a escolha, o que ficou de fora e o preço aceito.</p>
       </div>
       <div class="adrs">
         <details class="adr">
