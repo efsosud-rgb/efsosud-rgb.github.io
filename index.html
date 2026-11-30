@@ -483,6 +483,24 @@ details.adr > summary::before { position: absolute; right: 20px; top: 22px; font
 details.adr > summary h3 { font-size: 19px; }
 details.adr > summary:hover h3 { color: var(--accent-text); }
 details.adr .spec { padding: 0 22px 20px; }
+.in-progress { display: flex; flex-direction: column; gap: 20px; }
+.build { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+.build .shot { background: var(--bg); }
+.build .ui { min-width: 0; grid-template-columns: 108px minmax(0, 1fr); }
+.build .ui.nosb { grid-template-columns: 1fr; }
+.build .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.build .b-body { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.build h3 { font: 800 21px/1.25 var(--display); letter-spacing: -.015em; }
+.build p { color: var(--muted); font-size: 15.3px; }
+.b-status { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 14.5px; }
+.b-status b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+.vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.vitem { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.vitem .ph { height: 46px; background: linear-gradient(135deg, var(--surface-2), var(--line)); }
+.vitem b { display: block; font-size: 10.5px; padding: 5px 6px 0; }
+.vitem span { display: block; font-size: 10.5px; padding: 0 6px 6px; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .build { grid-template-columns: 1fr; padding: 16px; } }
+
 .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .door { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .door:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
@@ -1186,6 +1204,94 @@ Comercial/
           <p>Documento de arquitetura (v0.1) para coordenar tarefas de engenharia, executores, modelos, permissões e checkpoints numa máquina local. Em vez de instalar doze plataformas concorrentes, compara 12 repositórios de IA e recomenda cinco capacidades: segurança e sandbox, registro de skills, roteamento de modelos, memória de experiência e motor de eventos.</p>
           <div class="dims" aria-label="Tecnologias"><span>Python</span><span>GraphQL</span><span>SQLite FTS5</span><span>llama.cpp</span><span>OpenCode</span></div>
           <p class="role-line"><b>Situação</b>arquitetura proposta, ainda não implementada</p>
+        </article>
+      </div>
+
+      <div class="sub-head" id="em-construcao">
+        <span class="label">Em construção · 2026</span>
+        <h3>Duas coisas que estou construindo agora</h3>
+        <p>Ainda não estão no ar, então não entram na lista de sistemas em uso. As telas abaixo são demonstrações feitas em HTML para este portfólio — não são capturas de sistema rodando.</p>
+      </div>
+
+      <div class="in-progress">
+        <article class="build">
+          <figure class="shot" style="margin:0">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">z-e-english / aula · demonstração</span></div>
+            <div class="scr">
+              <div class="ui">
+                <nav class="side" aria-hidden="true">
+                  <div class="brand">Z&amp;E<span>.</span> English</div>
+                  <span class="grp">Minha trilha</span>
+                  <a class="on">Aulas</a><a>Prática livre</a><a>Revisão</a><a>Progresso</a>
+                  <span class="grp">Semana</span>
+                  <a>4 aulas</a><a>18 min por dia</a>
+                </nav>
+                <div class="main">
+                  <div class="tb"><h4>Aula 12 · Present perfect</h4><span class="tag y">EM ANDAMENTO</span></div>
+                  <div class="kpis">
+                    <div class="kpi"><small>Aulas concluídas</small><b>11</b></div>
+                    <div class="kpi"><small>Sequência</small><b>6 dias</b></div>
+                    <div class="kpi"><small>Precisão</small><b>78%</b></div>
+                  </div>
+                  <div class="pane">
+                    <h5>Sua frase</h5>
+                    <div class="thread"><div class="bub me">I have went to London last year.</div></div>
+                  </div>
+                  <div class="pane">
+                    <h5>Correção da tutora</h5>
+                    <div class="thread">
+                      <div class="bub">Quase. Com "last year" o certo é o passado simples: <b>I went to London last year</b>. O present perfect fica para experiência sem data: <b>I have been to London</b>.<small>Zoe · tutora de IA</small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption><b>Demonstração.</b> Aula da trilha com a correção explicada em português e a frase para repetir.</figcaption>
+          </figure>
+          <div class="b-body">
+            <span class="label">Z&amp;E English · curso</span>
+            <h3>Curso de inglês com IA</h3>
+            <p>Trilha de aulas em que o aluno pratica conversando e recebe a correção na hora, com o erro explicado em português — em vez de videoaula e exercício corrigido só no fim do módulo.</p>
+            <div class="tags"><span class="chip">Curso</span><span class="chip">Trilha de aulas</span><span class="chip">Correção por IA</span></div>
+            <p class="b-status"><b>Status</b>em construção</p>
+          </div>
+        </article>
+
+        <article class="build">
+          <figure class="shot" style="margin:0">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">vini-store / vitrine e painel · demonstração</span></div>
+            <div class="scr">
+              <div class="ui nosb">
+                <div class="main">
+                  <div class="tb"><h4>Vitrine · Vini Store</h4><div class="acts"><span class="ub">Coleção primavera</span></div></div>
+                  <div class="vgrid">
+                    <div class="vitem"><div class="ph"></div><b>Vestido midi</b><span>R$ 189,90</span></div>
+                    <div class="vitem"><div class="ph"></div><b>Blusa cropped</b><span>R$ 89,90</span></div>
+                    <div class="vitem"><div class="ph"></div><b>Calça wide</b><span>R$ 149,90</span></div>
+                    <div class="vitem"><div class="ph"></div><b>Bolsa tiracolo</b><span>R$ 129,90</span></div>
+                  </div>
+                  <div class="tb"><h4>Painel · produtos</h4><span class="ub p">+ Novo produto</span></div>
+                  <table class="tbl">
+                    <thead><tr><th>Produto</th><th>Categoria</th><th class="num">Preço</th><th class="num">Estoque</th><th>Situação</th></tr></thead>
+                    <tbody>
+                      <tr><td>Vestido midi</td><td>Vestidos</td><td class="num">R$ 189,90</td><td class="num">8</td><td><span class="tag g">PUBLICADO</span></td></tr>
+                      <tr><td>Blusa cropped</td><td>Blusas</td><td class="num">R$ 89,90</td><td class="num">12</td><td><span class="tag g">PUBLICADO</span></td></tr>
+                      <tr><td>Calça wide</td><td>Calças</td><td class="num">R$ 149,90</td><td class="num">3</td><td><span class="tag y">ÚLTIMAS PEÇAS</span></td></tr>
+                      <tr><td>Bolsa tiracolo</td><td>Acessórios</td><td class="num">R$ 129,90</td><td class="num">—</td><td><span class="tag n">RASCUNHO</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <figcaption><b>Demonstração.</b> A vitrine acima e o painel abaixo: o que a loja cadastra é o que o cliente vê.</figcaption>
+          </figure>
+          <div class="b-body">
+            <span class="label">Vini Store · loja</span>
+            <h3>Vitrine virtual com painel da loja</h3>
+            <p>O catálogo que o cliente vê e o painel onde a loja cadastra produto, foto, preço e estoque — sem intermediário entre a loja e quem compra.</p>
+            <div class="tags"><span class="chip">Vitrine</span><span class="chip">Catálogo</span><span class="chip">Painel de administração</span></div>
+            <p class="b-status"><b>Status</b>em construção</p>
+          </div>
         </article>
       </div>
 
