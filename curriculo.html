@@ -52,6 +52,8 @@ header.cv .find { font-size: 14.5px; line-height: 1.9; text-align: right; }
 header.cv .find b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 4px; }
 header.cv .find a { color: var(--ink); text-decoration: none; }
 header.cv .find a:hover { color: var(--accent-text); }
+header.cv .who { display: flex; align-items: flex-start; gap: 16px; min-width: 0; }
+header.cv .cv-photo { width: 78px; height: 78px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); flex: none; }
 
 section { padding-top: 22px; }
 h2 {
@@ -108,6 +110,8 @@ footer.cv { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--lin
   header.cv h1 { font-size: 22pt; }
   header.cv .role { font-size: 11pt; color: #B93F1C; }
   header.cv .find { font-size: 9.4pt; line-height: 1.6; }
+  header.cv .cv-photo { width: 58px; height: 58px; }
+  header.cv .who { gap: 12px; }
   section { padding-top: 11px; page-break-inside: avoid; }
   h2 { margin-bottom: 7px; padding-bottom: 4px; font-size: 8pt; }
   .lead { font-size: 10pt; }
@@ -136,13 +140,17 @@ footer.cv { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--lin
 <main class="page">
 
   <header class="cv">
-    <div>
-      <h1>Eric Fabiano da Silva Oliveira</h1>
-      <p class="role">Desenvolvedor Full Stack Sênior · Engenharia de Software e de IA</p>
-      <p class="where">Rio de Janeiro, RJ · CLT ou PJ · disponível para mudança de cidade</p>
+    <div class="who">
+      <img class="cv-photo" src="imagens/eric-oliveira.jpg" alt="Eric Oliveira" width="480" height="480">
+      <div>
+        <h1>Eric Fabiano da Silva Oliveira</h1>
+        <p class="role">Desenvolvedor Full Stack Sênior e Arquiteto de IA</p>
+        <p class="where">Rio de Janeiro, RJ · CLT ou PJ · disponível para mudança de cidade</p>
+      </div>
     </div>
     <div class="find">
       <b>Contato</b>
+      <a href="tel:+5521999236677">+55 (21) 99923-6677</a><br>
       <a href="mailto:efsosud@hotmail.com">efsosud@hotmail.com</a><br>
       <a href="https://www.linkedin.com/in/eric-oliveira-0602b396/">linkedin.com/in/eric-oliveira-0602b396</a><br>
       <a href="https://github.com/efsosud-rgb">github.com/efsosud-rgb</a><br>
@@ -152,7 +160,7 @@ footer.cv { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--lin
 
   <section>
     <h2>Resumo</h2>
-    <p class="lead">Desenvolvedor full stack sênior na Wings Company, onde construo o ERP/CRM multi-tenant que a empresa
+    <p class="lead">Desenvolvedor full stack sênior e arquiteto de IA na Wings Company, onde construo o ERP/CRM multi-tenant que a empresa
     usa todos os dias. Especifico, arquiteto e valido; a implementação é feita com agentes de IA sob minha direção, com
     testes automatizados, revisão independente e publicação em etapas. Venho de 17 anos de liderança comercial, então
     começo pelo problema do negócio — não pela linguagem.</p>
@@ -292,7 +300,7 @@ footer.cv { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--lin
   </section>
 
   <footer class="cv">
-    <span>Eric Fabiano da Silva Oliveira · Desenvolvedor Full Stack Sênior</span>
+    <span>Eric Fabiano da Silva Oliveira · Desenvolvedor Full Stack Sênior e Arquiteto de IA</span>
     <span>Atualizado em novembro de 2026</span>
   </footer>
 
