@@ -18,4 +18,4 @@ Portfólio de Eric Oliveira, publicado em https://efsosud-rgb.github.io
 
 A maior parte do código fica em repositórios privados; Moleka PDV, TF Pipas, Controle de Despesas e Wings System têm repositório público no GitHub. A tela real do Wings System tem os dados de clientes borrados; as do Moleka PDV, do TF Pipas e do Controle de Despesas são reais, com dados fictícios de demonstração; a imagem da Still Fit é um quadro do render em Blender; as ilustrações 3D de Mário Gás, Amarjon Biojoias e Lion Eletroposto não são telas dos sistemas; as demais são reproduções com dados fictícios.
 
-Acréscimos de 10/12/2026: a imagem `voxtrad-conceito.jpg` é um conceito de interface, não uma captura do app (o VoxTrad roda por linha de comando); `bibi-craft-tela-inicial.jpg` é a tela inicial do jogo BiBi Craft.
+Acréscimos de 10/12/2026: a imagem `voxtrad-conceito.jpg` é um conceito de interface, não uma captura do app (o VoxTrad roda por linha de comando); `bibi-craft-tela-inicial.jpg` é a tela inicial do jogo BiBi Craft. `bibi-craft-3d.webp` e `voxtrad-3d.webp` são ilustrações 3D (Three.js) feitas para este portfólio, não telas dos sistemas.
