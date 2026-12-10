@@ -1199,6 +1199,13 @@ Comercial/
           <p>Mapas de preços e painéis de lances para editais de OSS de saúde em São Paulo e Niterói; busca de equivalentes na base da empresa, em que o preço vem sempre da base e nunca da IA; ERP comercial em Google Sheets/Apps Script com deploy automatizado e testes, que reduz o tempo de carga de cerca de 25 s para 11 s.</p>
           <div class="dims" aria-label="Tecnologias"><span>Google Apps Script</span><span>Google Sheets</span><span>Python</span><span>Supabase</span><span>GitHub Actions</span></div><p class="role-line"><b>Meu papel</b>regras de negócio, especificação e validação</p>
         </article>
+        <article class="card" id="bibi-craft">
+          <img class="pic" style="aspect-ratio:1091 / 882;object-fit:cover" src="imagens/bibi-craft-tela-inicial.jpg" alt="Tela inicial do BiBi Craft: logotipo em blocos, a personagem BiBi, botões do jogo e o mundo de blocos ao fundo" width="1091" height="882" loading="lazy">
+          <span class="label">Projeto próprio · 2026</span>
+          <h3>BiBi Craft, jogo de mundo de blocos</h3>
+          <p>Jogo no estilo Minecraft em que a BiBi, uma menina aventureira de 5 anos, explora, constrói e quebra blocos num mundo gerado. Anda, voa com duplo toque no espaço, olha com o mouse, quebra e coloca blocos e escolhe o bloco no inventário (teclas 1 a 9 e E). Tem botões de novo mundo, som, visão e tela cheia.</p>
+          <p class="role-line"><b>Meu papel</b>criação do jogo</p>
+        </article>
         <article class="card">
           <span class="label">Projeto próprio · 2026</span>
           <h3>ARES · arquitetura de um control plane local de IA</h3>
@@ -1210,8 +1217,8 @@ Comercial/
 
       <div class="sub-head" id="em-construcao">
         <span class="label">Em construção · 2026</span>
-        <h3>Duas coisas que estou construindo agora</h3>
-        <p>Ainda não estão no ar, então não entram na lista de sistemas em uso. As telas abaixo são demonstrações feitas em HTML para este portfólio — não são capturas de sistema rodando.</p>
+        <h3>Três coisas que estou construindo agora</h3>
+        <p>Ainda não estão no ar, então não entram na lista de sistemas em uso. As duas primeiras telas são demonstrações feitas em HTML para este portfólio; a do VoxTrad é um conceito de interface. Nenhuma é captura de sistema rodando.</p>
       </div>
 
       <div class="in-progress">
@@ -1292,6 +1299,21 @@ Comercial/
             <p>O catálogo que o cliente vê e o painel onde a loja cadastra produto, foto, preço e estoque — sem intermediário entre a loja e quem compra.</p>
             <div class="dims" aria-label="Tecnologias"><span>TypeScript</span><span>React</span><span>Fastify</span><span>PostgreSQL</span><span>Cloudflare R2</span></div>
             <p class="b-status"><b>Status</b>em construção · stack definida com o escopo</p>
+          </div>
+        </article>
+        <article class="build" id="voxtrad">
+          <figure class="shot" style="margin:0">
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">voxtrad / modo conversa · conceito de interface</span></div>
+            <img class="real" src="imagens/voxtrad-conceito.jpg" alt="Conceito da interface do VoxTrad: modo conversa com inglês da reunião em português no fone e português do microfone em inglês no VB-Cable" width="1600" height="1066" loading="lazy">
+            <figcaption><b>Conceito de interface.</b> Ainda não é captura do app: hoje o VoxTrad roda por linha de comando, e a janela está planejada.</figcaption>
+          </figure>
+          <div class="b-body">
+            <span class="label">VoxTrad · projeto próprio</span>
+            <h3>Tradutor simultâneo PT ↔ EN para reuniões</h3>
+            <p>Fica entre o áudio do computador e a reunião: o inglês de quem fala chega em português no fone, e o português do microfone sai em inglês pelo microfone virtual. Funciona em Zoom, Meet, Teams ou WhatsApp, porque não depende do aplicativo da reunião. Tudo roda local, sem chave de API e sem custo por minuto.</p>
+            <p>A regra do projeto: nada sai em português e nada entra em inglês sem tradução; se a tradução falhar, o áudio é silenciado em vez de vazar no idioma original. O README do projeto também traz o aviso ético: em entrevista que avalia o inglês, tradução em tempo real pode ser vista como burla.</p>
+            <div class="dims" aria-label="Tecnologias"><span>Python</span><span>faster-whisper</span><span>Silero VAD</span><span>opus-mt (Helsinki-NLP)</span><span>Piper TTS</span><span>WASAPI</span><span>VB-Cable</span></div>
+            <p class="b-status"><b>Status</b>em construção · pipeline e modo conversa por linha de comando; janela (Tauri) e extensão do Chrome ainda planejadas</p>
           </div>
         </article>
       </div>
