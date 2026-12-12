@@ -37,7 +37,7 @@
   "knowsAbout": ["TypeScript", "React", "Node.js", "Python", "FastAPI", "PostgreSQL", "Docker", "Engenharia de IA", "agentes de IA"]
 }
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Ctext x='14' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23ffffff'%3EE%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23E95228'/%3E%3C/svg%3E">
+<link rel="icon" href="imagens/ze-system-logo.png" type="image/png">
 <style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 /* Correção de conteúdo e arquitetura — dezembro/2026 */
 .section-architecture{background:linear-gradient(135deg,rgba(20,34,49,.96),rgba(9,15,22,.98));border-block:1px solid rgba(155,183,207,.12)}
@@ -45,6 +45,18 @@
 .architecture-layers{display:grid;gap:12px}
 .architecture-layers article{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid rgba(155,183,207,.2);border-radius:14px;background:linear-gradient(110deg,rgba(58,116,255,.13),rgba(20,30,42,.7))}
 .architecture-layers article>span{font:600 12px var(--mono);color:var(--accent-text)}
+/* Z&E System — gradiente da marca, usado só na área de arquitetura e no selo */
+:root{--ze-grad:linear-gradient(90deg,#7c3aed,#2563eb,#06b6d4)}
+.mark{display:inline-flex;align-items:center;gap:10px}
+.mark-logo{height:40px;width:auto;border-radius:8px;display:block}
+.ze-chip{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:5px 12px 5px 5px;border-radius:999px;border:1px solid rgba(124,58,237,.45);background:rgba(37,99,235,.10);font:600 13px/1.2 var(--body);color:var(--ink)}
+.ze-chip img{height:24px;width:auto;border-radius:6px;display:block}
+.ze-map-card{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;border-radius:16px;border:1px solid rgba(6,182,212,.45);background:linear-gradient(120deg,rgba(124,58,237,.16),rgba(37,99,235,.10) 55%,rgba(6,182,212,.14))}
+.ze-map-card b{font:700 17px/1.3 var(--display)}
+.ze-map-card p{margin:4px 0 0;color:#b5c1cc;font-size:15px}
+.btn.ze-btn{background:var(--ze-grad);border-color:transparent;color:#fff}
+.btn.ze-btn:hover{filter:brightness(1.12)}
+.vox-logo{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .architecture-layers b{font-size:18px}.architecture-layers p,.architecture-external p{margin:5px 0 0;color:#aab8c5;line-height:1.55}
 .architecture-external{padding:22px;border:1px solid rgba(255,181,82,.35);border-radius:14px;background:rgba(75,53,25,.18)}
 .architecture-external>b{color:#ffc36a}.architecture-external small{display:block;margin-top:14px;color:#ffc36a}
@@ -760,10 +772,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #ff9a7d!important;outline
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="#inicio" aria-label="Início">Eric Oliveira<span>.</span></a>
+    <a class="mark" href="#inicio" aria-label="Início — Z&E System"><img class="mark-logo" src="imagens/ze-system-logo.png" alt="Z&E System" width="75" height="80">Eric Oliveira<span>.</span></a>
     <nav class="nav" aria-label="Seções">
       <a href="#projetos">Projetos</a>
       <a href="#arquitetura">Arquitetura</a>
+      <a href="arquitetura.html">Arquitetura IA</a>
       <a href="#trajetoria">Trajetória</a>
       <a href="curriculo.html">Currículo</a>
       <a class="cta" href="#contato">Contato</a>
@@ -777,6 +790,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #ff9a7d!important;outline
     <div class="hero">
       <div>
         <p class="hero-kicker"><span class="pulse"></span> PORTFÓLIO · 2026 <span class="hero-kicker-line"></span> RIO DE JANEIRO, BR</p>
+        <p class="ze-chip"><img src="imagens/ze-system-logo.png" alt="" width="75" height="80">Z&E System · Arquitetura de Software</p>
         <h1><span class="full">ENGENHARIA DE SOFTWARE · IA APLICADA</span>Eric <span class="name-accent">Oliveira<span class="name-dot">.</span></span></h1>
         <p class="thesis">Transformo operações reais em <em>software que funciona.</em></p>
         <p class="lede">Desenvolvedor Full Stack Sênior e Arquiteto de IA na Wings Company. Uno visão de negócio, arquitetura e engenharia para construir produtos digitais — de sistemas de gestão e PDVs a automações e agentes de IA. Aqui estão projetos, telas reais e decisões técnicas.</p>
@@ -859,8 +873,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #ff9a7d!important;outline
           </details>
         </div>
         <details class="more">
-          <summary>Ver mais 5 telas do sistema<small>CRM, Sofia, painel de vendas, usuários e studio · reproduções com dados fictícios</small></summary>
-          <div class="shots">            <figure class="shot wide" style="margin:0">
+          <summary>Ver mais telas do sistema<small>Funil Kanban e Sofia (telas reais) · CRM, painel de vendas, usuários e studio (reproduções com dados fictícios)</small></summary>
+          <div class="shots">
+            <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / funil kanban + sofia · telas reais</span></div>
+          <img class="real" src="imagens/wings-kanban-sofia.webp" alt="Funil Kanban de negociações do Wings System e conversa da Sofia, SDR de IA, com fatos do lead" width="777" height="678" loading="lazy">
+          <figcaption><b>Funil Kanban e Sofia (SDR de IA).</b> Negociações e conversa com fatos.</figcaption>
+        </figure>
+            <figure class="shot wide" style="margin:0">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações</span></div>
           <div class="scr">
             <div class="ui">
@@ -1037,12 +1057,27 @@ Comercial/
         </details>
       </article>
   <article class="feature show" id="medbox-erp">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">medbox / busca inteligente + cotações · telas do portfólio</span></div>
+          <img class="real" src="imagens/medbox-telas.webp" alt="MedBox: notebook com a busca inteligente e tablet com o painel de cotações" width="635" height="305" loading="lazy">
+          <figcaption><b>Busca inteligente e cotações.</b> Quatro sistemas para a operação comercial da distribuidora.</figcaption>
+        </figure>
   <div class="project-copy">
     <span class="label">MedBox · 2025–2026</span>
     <h3>MedBox ERP</h3>
     <p>ERP comercial desenvolvido em Google Apps Script, com publicação automatizada. O trabalho também incluiu inteligência de compras em Python e o MedBox Licitações Online, publicado com GitHub Pages e Supabase.</p>
-    <p class="project-status">Projeto desenvolvido durante a atuação como Diretor Comercial. Não há imagem de tela validada disponível nesta versão.</p>
+    <p class="project-status">Projeto desenvolvido durante a atuação como Diretor Comercial.</p>
   </div>
+        <details class="more">
+          <summary>Ver a busca inteligente<small>tela do portfólio</small></summary>
+          <div class="shots">
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">medbox / busca inteligente · tela do portfólio</span></div>
+          <img class="real" src="imagens/medbox-busca.webp" alt="Busca inteligente do MedBox: produto padronizado, confiança da equivalência e menor preço" width="405" height="285" loading="lazy">
+          <figcaption><b>Busca inteligente.</b> Produto padronizado, confiança da equivalência, menor preço e histórico.</figcaption>
+        </figure>
+          </div>
+        </details>
 </article>
   <article class="feature show" id="moleka-pdv">
         <figure class="shot" style="margin:0">
@@ -1075,8 +1110,14 @@ Comercial/
           </details>
         </div>
         <details class="more">
-          <summary>Ver o caixa e o financeiro<small>telas reais, numa loja de demonstração com dados fictícios</small></summary>
-          <div class="shots">            <figure class="shot" style="margin:0">
+          <summary>Ver as 4 telas do sistema<small>telas reais, numa loja de demonstração com dados fictícios</small></summary>
+          <div class="shots">
+            <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / as 4 telas · telas reais, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-telas.webp" alt="As quatro telas do Moleka PDV: Capa, Caixa, Relatórios e Financeiro" width="1165" height="718" loading="lazy">
+          <figcaption><b>As 4 telas.</b> Capa, Caixa, Relatórios e Financeiro.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / caixa · tela real, dados fictícios</span></div>
           <img class="real" src="imagens/moleka-pdv-caixa.jpg" alt="Caixa do Moleka PDV com uma venda de quatro itens" width="1600" height="899" loading="lazy">
           <figcaption><b>Moleka PDV · Caixa.</b> Leitor ou busca, atalhos de F2 a F12 e várias formas de pagamento na mesma venda.</figcaption>
@@ -1163,7 +1204,7 @@ Comercial/
           </details>
         </div>
       </article>
-  <div class="project-pair"><article class="project-card" id="bibi-verse"><div class="project-visual bibi-visual" aria-hidden="true"><span class="project-mark">BibiVerse</span><span class="voxel voxel-a"></span><span class="voxel voxel-b"></span><span class="voxel voxel-c"></span><span class="voxel voxel-d"></span></div><div class="project-copy"><span class="label">Projeto próprio · em finalização</span><h3>Bibi Verse · jogo de blocos</h3><p>Sandbox voxel original para pequenas grandes aventuras: a Bibi, uma menina de 5 anos, explora, constrói e quebra blocos num mundo gerado. Roda no navegador, inclusive no celular. Está em finalização com o agente do Arena.ai.</p><ul><li>Modos Aventura e Criativo; progresso salvo no navegador.</li><li>Recursos em criação ainda não verificados pelo autor.</li><li>Build definitivo ainda não entregue; números não contabilizados.</li></ul><p class="project-status">Em finalização · projeto próprio.</p></div></article><article class="project-card" id="voxtrad"><div class="project-visual vox-visual" aria-hidden="true"><span class="vox-bubble">EN</span><span class="vox-arrows">↔</span><span class="vox-bubble pt">PT</span><span class="vox-wave">▂ ▄ ▆ ▃ ▇ ▅</span></div><div class="project-copy"><span class="label">Projeto próprio · em construção</span><h3>VoxTrad · tradutor simultâneo</h3><p>O VoxTrad fica entre o áudio do computador e a reunião: o inglês chega em português no fone, e o português do microfone sai em inglês por um microfone virtual. Pensado para qualquer aplicativo de reunião, com áudio do sistema e execução local, sem chave de API.</p><ul><li>Se a tradução falha, o áudio é silenciado em vez de vazar no idioma original.</li><li>MVP em Python, modo conversa por linha de comando e três testes automatizados.</li><li>Janela e extensão de Chrome planejadas, ainda não existentes no repositório.</li></ul><p class="project-status">Em construção · latência de 2,5 a 4,5 s por frase é estimativa do README, ainda não medida.</p></div></article></div>
+  <div class="project-pair"><article class="project-card" id="bibi-verse"><div class="project-visual"><img src="imagens/bibiverse-voxel.webp" alt="Ilha voxel do BibiVerse modelada em Three.js" width="415" height="337" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="project-copy"><span class="label">Projeto próprio · em finalização</span><h3>Bibi Verse · jogo de blocos</h3><p>Sandbox voxel original para pequenas grandes aventuras: a Bibi, uma menina de 5 anos, explora, constrói e quebra blocos num mundo gerado. Roda no navegador, inclusive no celular. Está em finalização com o agente do Arena.ai.</p><ul><li>Modos Aventura e Criativo; progresso salvo no navegador.</li><li>Recursos em criação ainda não verificados pelo autor.</li><li>Build definitivo ainda não entregue; números não contabilizados.</li></ul><img class="pic" src="imagens/bibiverse-tela.webp" alt="Tela inicial do BibiVerse, versão 1.1" width="365" height="285" loading="lazy" style="object-fit:cover"><p style="font-size:14px;color:var(--muted)">Tela inicial da versão 1.1.</p><p class="project-status">Em finalização · projeto próprio.</p></div></article><article class="project-card" id="voxtrad"><div class="project-visual"><img src="imagens/voxtrad-3d.webp" alt="Ilustração do caminho do áudio EN↔PT no VoxTrad" width="360" height="275" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><img class="vox-logo" src="imagens/voxtrad-logo.webp" alt="" width="512" height="512" style="position:absolute;left:12px;top:12px;box-shadow:0 4px 14px rgba(0,0,0,.45)"></div><div class="project-copy"><span class="label">Projeto próprio · em construção</span><h3>VoxTrad · tradutor simultâneo</h3><p>O VoxTrad fica entre o áudio do computador e a reunião: o inglês chega em português no fone, e o português do microfone sai em inglês por um microfone virtual. Pensado para qualquer aplicativo de reunião, com áudio do sistema e execução local, sem chave de API.</p><ul><li>Se a tradução falha, o áudio é silenciado em vez de vazar no idioma original.</li><li>MVP em Python, modo conversa por linha de comando e três testes automatizados.</li><li>Janela e extensão de Chrome planejadas, ainda não existentes no repositório.</li></ul><img class="pic" src="imagens/voxtrad-interface.webp" alt="Conceito de interface do VoxTrad: Modo Conversa · Invisível" width="360" height="245" loading="lazy" style="object-fit:cover"><p style="font-size:14px;color:var(--muted)">Conceito de interface — Modo Conversa · Invisível.</p><p class="project-status">Em construção · latência de 2,5 a 4,5 s por frase é estimativa do README, ainda não medida.</p></div></article></div>
  </div>
 </section>
 
@@ -1184,6 +1225,7 @@ Comercial/
         <aside class="architecture-external"><b>Plataformas externas</b><p>Meta · WhatsApp · Ads · Instagram</p><p>Google Ads · Places · YouTube · Workspace</p><p>OpenRouter · Claude · DeepSeek · Gemini</p><small>Acesso somente por API oficial.</small></aside>
       </div>
       <p class="architecture-note">A arquitetura é apresentada conforme o material original. As decisões técnicas detalhadas permanecem no projeto e nos respectivos registros.</p>
+      <div class="ze-map-card"><div><b>Mapa completo da arquitetura com IA</b><p>O organograma animado da Z&E System: cada camada acende em sequência, com luzes percorrendo o caminho de construção da aplicação.</p></div><a class="btn ze-btn" href="arquitetura.html">Ver o mapa completo da arquitetura com IA →</a></div>
     </div>
   </section>\n  \n  
 
