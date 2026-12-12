@@ -38,7 +38,29 @@
 }
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Ctext x='14' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' fill='%23ffffff'%3EE%3C/text%3E%3Ccircle cx='48' cy='42' r='5' fill='%23E95228'/%3E%3C/svg%3E">
-<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Correção de conteúdo e arquitetura — dezembro/2026 */
+.section-architecture{background:linear-gradient(135deg,rgba(20,34,49,.96),rgba(9,15,22,.98));border-block:1px solid rgba(155,183,207,.12)}
+.architecture-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.7fr);gap:24px;align-items:center}
+.architecture-layers{display:grid;gap:12px}
+.architecture-layers article{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid rgba(155,183,207,.2);border-radius:14px;background:linear-gradient(110deg,rgba(58,116,255,.13),rgba(20,30,42,.7))}
+.architecture-layers article>span{font:600 12px var(--mono);color:var(--accent-text)}
+.architecture-layers b{font-size:18px}.architecture-layers p,.architecture-external p{margin:5px 0 0;color:#aab8c5;line-height:1.55}
+.architecture-external{padding:22px;border:1px solid rgba(255,181,82,.35);border-radius:14px;background:rgba(75,53,25,.18)}
+.architecture-external>b{color:#ffc36a}.architecture-external small{display:block;margin-top:14px;color:#ffc36a}
+.architecture-note{color:#8495a5;font-size:13px;margin-top:20px}
+.project-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
+.project-card{overflow:hidden;border:1px solid rgba(155,183,207,.18);border-radius:20px;background:linear-gradient(145deg,rgba(20,31,42,.96),rgba(10,16,23,.98))}
+.project-visual{height:230px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.bibi-visual{background:radial-gradient(circle at 50% 45%,#245d42,#0b211e 70%)}
+.project-mark{font-size:56px;font-weight:900;color:#f4cf63;z-index:2;text-shadow:0 5px 25px #000}
+.voxel{position:absolute;width:58px;height:58px;border-radius:9px;transform:rotate(30deg) skew(-8deg);background:linear-gradient(145deg,#62c56a,#16783c);box-shadow:0 16px 28px #0008}
+.voxel-a{left:20%;top:25%}.voxel-b{right:23%;top:22%;background:linear-gradient(145deg,#72a9ff,#2454a7)}.voxel-c{left:30%;bottom:14%;background:linear-gradient(145deg,#e5c15d,#a8751c)}.voxel-d{right:32%;bottom:12%}
+.vox-visual{background:radial-gradient(circle at 50% 45%,#19244b,#0c0b18 72%);gap:14px}
+.vox-bubble{padding:16px 22px;border-radius:16px;background:#13a98e;color:white;font-weight:800;font-size:24px}.vox-bubble.pt{background:#326bdb}.vox-arrows{color:#f1bb4e;font-size:28px}.vox-wave{position:absolute;bottom:34px;color:#52d9c5;letter-spacing:8px;font-size:22px}
+.project-copy{padding:24px}.project-copy h3{font-size:clamp(23px,2.4vw,32px);margin:8px 0 12px}.project-copy p,.project-copy li{color:#b5c1cc;line-height:1.65}.project-copy ul{padding-left:19px}.project-status{padding:10px 12px;border-left:3px solid var(--accent);background:rgba(58,116,255,.1);font-size:13px}
+@media(max-width:760px){.architecture-grid,.project-pair{grid-template-columns:1fr}.architecture-external{margin-top:2px}.project-visual{height:190px}}
+\n</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
@@ -798,7 +820,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #ff9a7d!important;outline
       <article class="feature show">
         <figure class="shot" style="margin:0">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações · tela real</span></div>
-          <img class="real" src="imagens/wings-system-negociacoes.png" alt="Tela real do funil de negociações do Wings System, com os dados de clientes borrados" width="1916" height="944" loading="lazy">
+          <img class="real" src="imagens/wings-system-overview.webp" alt="Wings System: notebook e tablet exibindo o escritório virtual e o painel de vendas, conforme o portfólio original" width="981" height="456" loading="lazy">
           <figcaption><b>Tela real.</b> O funil de negociações do Wings System em uso, com os dados de clientes borrados.</figcaption>
         </figure>
         <div class="p-body">
@@ -1570,7 +1592,25 @@ Comercial/
     </div>
   </section>
 
-  <section id="stack" class="section-stack">
+  <section id="arquitetura" class="section-architecture">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Arquitetura · Wings System</span>
+        <h2>Quatro camadas, uma origem, nenhum atalho</h2>
+        <p>Web, landing pages e editor de vídeo compartilham a mesma origem da API. O Traefik separa as rotas, a sessão mora no servidor e plataformas externas só são acessadas pelas APIs oficiais.</p>
+      </div>
+      <div class="architecture-grid">
+        <div class="architecture-layers" role="img" aria-label="Arquitetura em quatro camadas: interface, serviços, dados e infraestrutura; plataformas externas conectadas somente por API oficial.">
+          <article><span>04</span><div><b>Interface</b><p>Web · React 19 · Vite · landing pages · Three.js · Studio de vídeo · Pixi.js</p></div></article>
+          <article><span>03</span><div><b>Serviços</b><p>API Fastify · Zod · workers · agentes de IA · tool calling · FFmpeg · faster-whisper</p></div></article>
+          <article><span>02</span><div><b>Dados</b><p>PostgreSQL 17 · Drizzle · Cloudflare R2 · fila de jobs · URLs assinadas</p></div></article>
+          <article><span>01</span><div><b>Infraestrutura</b><p>VPS Linux · Docker · Coolify · Traefik · GitHub Actions · portão de qualidade</p></div></article>
+        </div>
+        <aside class="architecture-external"><b>Plataformas externas</b><p>Meta · WhatsApp · Ads · Instagram</p><p>Google Ads · Places · YouTube · Workspace</p><p>OpenRouter · Claude · DeepSeek · Gemini</p><small>Acesso somente por API oficial.</small></aside>
+      </div>
+      <p class="architecture-note">A arquitetura é apresentada conforme o material original. As decisões técnicas detalhadas permanecem no projeto e nos respectivos registros.</p>
+    </div>
+  </section>\n  <section id="stack" class="section-stack">
     <div class="wrap">
       <div class="sec-head">
         <span class="label">Competências</span>
@@ -1811,11 +1851,11 @@ Comercial/
       <div class="sec-head">
         <span class="label">Trajetória</span>
         <h2>Do comercial ao desenvolvimento</h2>
-        <p>A transição começou em 2025: da direção da Apaixonados por Quatro Patas fui para a MedBox, onde comecei a desenvolver sistemas agênticos. Hoje sou o desenvolvedor full stack sênior da Wings.</p>
+        <p>Da direção comercial à engenharia de software e arquitetura de IA, com entregas em operação e projetos próprios em diferentes estágios.</p>
       </div>
       <ol class="timeline">
-        <li class="now"><span class="when">2026 – atual</span><div><span class="fase fase-dev">Fase 3 · Desenvolvimento</span><h3>Desenvolvedor Full Stack Sênior e Arquiteto de IA</h3><span class="org">Wings Company (franquias) · também Diretor Comercial Executivo</span><p>Wings System em produção, integrações oficiais da Meta e do Google, agentes de IA com travas e o método com revisão independente e segunda opinião. Projetos para clientes: Moleka PDV, TF Pipas, Mário Gás, Amarjon Biojoias, Lion Eletroposto (OCPP) e a maquete 3D e o CGI da Still Fit.</p></div></li>
-        <li><span class="when">2025 – 2026</span><div><span class="fase fase-trans">Fase 2 · Transição</span><h3>Diretor Comercial</h3><span class="org">MedBox Distribuidora de Medicamentos e Produtos Hospitalares</span><p>Primeiros sistemas agênticos: ERP comercial em Apps Script com publicação automatizada, inteligência de compras em Python e o MedBox Licitações Online, em GitHub Pages e Supabase.</p></div></li>
+        <li class="now"><span class="when">2026 – atual</span><div><span class="fase fase-dev">Fase 3 · Desenvolvimento</span><h3>Desenvolvedor Full Stack Sênior e Arquiteto de IA</h3><span class="org">Wings Company (franquias) · também Diretor Comercial Executivo</span><p>Wings System em produção, integrações oficiais da Meta e do Google, agentes de IA com travas e método de revisão independente e segunda opinião. Projetos para clientes: Moleka PDV, TF Pipas, Mário Gás, Amarjon Biojoias, Lion Eletroposto (OCPP) e maquete 3D e CGI da Still Fit.</p></div></li>
+        <li><span class="when">2025 – 2026</span><div><span class="fase fase-trans">Fase 2 · Transição</span><h3>Diretor Comercial</h3><span class="org">MedBox Distribuidora de Medicamentos e Produtos Hospitalares</span><p>Primeiros sistemas agênticos: ERP comercial em Apps Script com publicação automatizada, inteligência de compras em Python e MedBox Licitações Online, em GitHub Pages e Supabase.</p></div></li>
         <li><span class="when">2025</span><div><span class="fase fase-trans">Fase 2 · Transição</span><h3>Diretor Executivo</h3><span class="org">Rede Apaixonados por Quatro Patas</span><p>Reestruturação comercial baseada em dados, com dashboards em tempo real.</p></div></li>
         <li><span class="when">2023 – 2024</span><div><span class="fase fase-com">Fase 1 · Comercial</span><h3>Gerente Comercial</h3><span class="org">Alfavet Distribuidora</span><p>Automação das rotinas comerciais e dos indicadores de vendas.</p></div></li>
         <li><span class="when">2022</span><div><span class="fase fase-com">Fase 1 · Comercial</span><h3>Consultor Empresarial</h3><span class="org">Pet Nobre Distribuidora</span><p>Reestruturação comercial e implantação de CRM.</p></div></li>
