@@ -671,7 +671,9 @@ a:focus-visible,button:focus-visible{outline:2px solid #ff9a7d!important;outline
  .section-projects .sec-head::after,.section-stack .sec-head::after,.section-method .sec-head::after{position:static;margin-top:6px}
 }
 @media(max-width:720px){
- .top .wrap{min-height:64px}
+ .top .wrap{min-height:64px;min-width:0}
+ .mark{flex-shrink:0}
+ .nav{max-width:calc(100% - 120px);flex:0 1 auto}
  .nav{gap:12px;max-width:75%;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
  .nav::-webkit-scrollbar{display:none}
  .nav a:not(.cta){display:inline}
