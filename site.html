@@ -1,0 +1,1348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eric Oliveira · Desenvolvedor Full Stack Sênior e Arquiteto de IA</title>
+<meta name="description" content="Portfólio de Eric Oliveira: Wings System, MedBox ERP, Moleka PDV, TF Pipas System, Controle de Despesas, Bibi Verse e VoxTrad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://efsosud-rgb.github.io/">
+<meta property="og:title" content="Eric Oliveira · Desenvolvedor Full Stack Sênior e Arquiteto de IA">
+<meta property="og:description" content="Sistemas em uso, com telas, resultados e a stack de cada projeto. Engenharia e decisões a um clique.">
+<meta property="og:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eric Oliveira, desenvolvedor full stack sênior — sistemas em uso, com telas do Moleka PDV e do TF Pipas">
+<meta name="twitter:image" content="https://efsosud-rgb.github.io/imagens/og-efsosud.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://efsosud-rgb.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Eric Fabiano da Silva Oliveira",
+  "alternateName": "Eric Oliveira",
+  "jobTitle": "Desenvolvedor Full Stack Sênior e Arquiteto de IA",
+  "description": "Desenvolvedor full stack sênior e arquiteto de IA: ERP/CRM multi-tenant, PDVs, PWA e agentes de IA em produção.",
+  "url": "https://efsosud-rgb.github.io/",
+  "image": "https://efsosud-rgb.github.io/imagens/og-efsosud.jpg",
+  "email": "mailto:efsosud@hotmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+  "worksFor": { "@type": "Organization", "name": "Wings Company" },
+  "sameAs": [
+    "https://www.linkedin.com/in/eric-oliveira-0602b396",
+    "https://github.com/efsosud-rgb"
+  ],
+  "knowsAbout": ["TypeScript", "React", "Node.js", "Python", "FastAPI", "PostgreSQL", "Docker", "Engenharia de IA", "agentes de IA"]
+}
+</script>
+<link rel="icon" href="imagens/ze-system-logo.png" type="image/png">
+<style>*,*::before,*::after{box-sizing:border-box}html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Correção de conteúdo e arquitetura — dezembro/2026 */
+.section-architecture{background:linear-gradient(135deg,rgba(20,34,49,.96),rgba(9,15,22,.98));border-block:1px solid rgba(155,183,207,.12)}
+.architecture-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.7fr);gap:24px;align-items:center}
+.architecture-layers{display:grid;gap:12px}
+.architecture-layers article{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid rgba(155,183,207,.2);border-radius:14px;background:linear-gradient(110deg,rgba(58,116,255,.13),rgba(20,30,42,.7))}
+.architecture-layers article>span{font:600 12px var(--mono);color:var(--accent-text)}
+/* Z&E System — gradiente da marca, usado só na área de arquitetura e no selo */
+:root{--ze-grad:linear-gradient(90deg,#7c3aed,#2563eb,#06b6d4)}
+.mark{display:inline-flex;align-items:center;gap:10px}
+.mark-logo{height:40px;width:auto;border-radius:8px;display:block}
+.ze-chip{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:5px 12px 5px 5px;border-radius:999px;border:1px solid rgba(124,58,237,.45);background:rgba(37,99,235,.10);font:600 13px/1.2 var(--body);color:var(--ink)}
+.ze-chip img{height:24px;width:auto;border-radius:6px;display:block}
+.ze-map-card{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;border-radius:16px;border:1px solid rgba(6,182,212,.45);background:linear-gradient(120deg,rgba(124,58,237,.16),rgba(37,99,235,.10) 55%,rgba(6,182,212,.14))}
+.ze-map-card b{font:700 17px/1.3 var(--display)}
+.ze-map-card p{margin:4px 0 0;color:#b5c1cc;font-size:15px}
+.btn.ze-btn{background:var(--ze-grad);border-color:transparent;color:#fff}
+.btn.ze-btn:hover{filter:brightness(1.12)}
+.vox-logo{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.architecture-layers b{font-size:18px}.architecture-layers p,.architecture-external p{margin:5px 0 0;color:#aab8c5;line-height:1.55}
+.architecture-external{padding:22px;border:1px solid rgba(255,181,82,.35);border-radius:14px;background:rgba(75,53,25,.18)}
+.architecture-external>b{color:#ffc36a}.architecture-external small{display:block;margin-top:14px;color:#ffc36a}
+.architecture-note{color:#8495a5;font-size:13px;margin-top:20px}
+.project-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
+.project-card{overflow:hidden;border:1px solid rgba(155,183,207,.18);border-radius:20px;background:linear-gradient(145deg,rgba(20,31,42,.96),rgba(10,16,23,.98))}
+.project-visual{height:230px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.bibi-visual{background:radial-gradient(circle at 50% 45%,#245d42,#0b211e 70%)}
+.project-mark{font-size:56px;font-weight:900;color:#f4cf63;z-index:2;text-shadow:0 5px 25px #000}
+.voxel{position:absolute;width:58px;height:58px;border-radius:9px;transform:rotate(30deg) skew(-8deg);background:linear-gradient(145deg,#62c56a,#16783c);box-shadow:0 16px 28px #0008}
+.voxel-a{left:20%;top:25%}.voxel-b{right:23%;top:22%;background:linear-gradient(145deg,#72a9ff,#2454a7)}.voxel-c{left:30%;bottom:14%;background:linear-gradient(145deg,#e5c15d,#a8751c)}.voxel-d{right:32%;bottom:12%}
+.vox-visual{background:radial-gradient(circle at 50% 45%,#19244b,#0c0b18 72%);gap:14px}
+.vox-bubble{padding:16px 22px;border-radius:16px;background:#13a98e;color:white;font-weight:800;font-size:24px}.vox-bubble.pt{background:#326bdb}.vox-arrows{color:#f1bb4e;font-size:28px}.vox-wave{position:absolute;bottom:34px;color:#52d9c5;letter-spacing:8px;font-size:22px}
+.project-copy{padding:24px}.project-copy h3{font-size:clamp(23px,2.4vw,32px);margin:8px 0 12px}.project-copy p,.project-copy li{color:#b5c1cc;line-height:1.65}.project-copy ul{padding-left:19px}.project-status{padding:10px 12px;border-left:3px solid var(--accent);background:rgba(58,116,255,.1);font-size:13px}
+@media(max-width:760px){.architecture-grid,.project-pair{grid-template-columns:1fr}.architecture-external{margin-top:2px}.project-visual{height:190px}}
+\n</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: vitrine de projetos. Cada projeto abre com a tela e o resultado; a ficha técnica
+   (problema, construção, qualidade), os diagramas e as telas extras abrem em blocos expansíveis.
+   As telas são reproduções em HTML com dados fictícios, menos a do Wings System
+   (real, borrada) e as do Moleka PDV e do TF Pipas (reais, numa loja de demonstração com dados fictícios). */
+:root {
+  --bg: #F4F5F6;
+  --surface: #FFFFFF;
+  --surface-2: #EDEFF2;
+  --ink: #121417;
+  --muted: #565C65;
+  --line: #D8DCE1;
+  --accent: #E95228;
+  --accent-text: #B53D1A;
+  --accent-soft: #FCE9E2;
+  --on-accent: #FFFFFF;
+  --ok: #1E7F4F;
+  --ok-soft: #DDF3E6;
+  --warn: #9A6700;
+  --warn-soft: #FFF1C9;
+  --display: "Schibsted Grotesk", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Sans 3", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1012; --surface: #16191C; --surface-2: #1E2226; --ink: #ECEEF0; --muted: #A1A8B1;
+    --line: #2B3137; --accent: #FF6B3D; --accent-text: #FF8C66; --accent-soft: #2C1A13; --on-accent: #16191C;
+    --ok: #5FD095; --ok-soft: #10281B; --warn: #F0C050; --warn-soft: #2E2410;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1012; --surface: #16191C; --surface-2: #1E2226; --ink: #ECEEF0; --muted: #A1A8B1;
+  --line: #2B3137; --accent: #FF6B3D; --accent-text: #FF8C66; --accent-soft: #2C1A13; --on-accent: #16191C;
+  --ok: #5FD095; --ok-soft: #10281B; --warn: #F0C050; --warn-soft: #2E2410;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.6 var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-inline: 20px; }
+h1, h2, h3, h4 { font-family: var(--display); line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.label { font: 500 12px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+/* topo */
+.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 58px; }
+.mark { font: 800 18px/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
+.mark span { color: var(--accent); }
+.nav { display: flex; gap: 18px; font-size: 15px; }
+.nav a { text-decoration: none; color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.nav .cta { color: var(--accent-text); font-weight: 700; }
+@media (max-width: 760px) { .nav a:not(.cta) { display: none; } }
+
+/* abertura */
+.hero { padding-block: 64px 40px; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 48px; align-items: end; }
+.hero h1 { font-size: clamp(44px, 7vw, 84px); font-weight: 800; letter-spacing: -.03em; }
+.hero h1 .full { display: block; font: 500 15px/1.4 var(--mono); letter-spacing: .06em; color: var(--muted); margin-bottom: 14px; text-transform: uppercase; }
+.thesis { margin-top: 18px; font: 700 clamp(22px, 2.6vw, 30px)/1.25 var(--display); letter-spacing: -.01em; max-width: 22ch; }
+.thesis em { font-style: normal; color: var(--accent-text); }
+.lede { margin-top: 18px; max-width: 60ch; color: var(--muted); font-size: 18px; }
+.role { margin-top: 20px; display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 15px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 14px; white-space: nowrap; }
+.chip.acc { border-color: transparent; background: var(--accent-soft); color: var(--accent-text); font-weight: 600; }
+.contact-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+.contact-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-width: 0; }
+.contact-row .val { font-weight: 600; overflow-wrap: anywhere; min-width: 0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 16px; border-radius: 12px; font: 700 15px/1 var(--body); text-decoration: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.btn.small { padding: 6px 10px; font-size: 13px; border-radius: 9px; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.fact { padding: 18px 20px 18px 0; display: flex; flex-direction: column; gap: 4px; }
+.fact + .fact { padding-left: 20px; border-left: 1px solid var(--line); }
+.fact b { font: 800 26px/1.1 var(--display); letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.fact span { color: var(--muted); font-size: 15px; }
+
+/* seções */
+section { padding-block: 56px; }
+.sec-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; max-width: 720px; }
+.sec-head h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; letter-spacing: -.02em; }
+.sec-head p { color: var(--muted); }
+
+/* método: sequência real de 4 etapas */
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: var(--surface); }
+.step { padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.step + .step { border-left: 1px solid var(--line); }
+.step .n { font: 500 12px/1 var(--mono); color: var(--accent-text); letter-spacing: .08em; }
+.step h3 { font-size: 20px; font-weight: 700; }
+.step p { color: var(--muted); font-size: 15.5px; }
+
+/* fichas de projeto */
+.feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 32px; padding-block: 36px; border-top: 1px solid var(--line); align-items: start; }
+.feature:first-of-type { border-top: 0; padding-top: 0; }
+.p-head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.p-head h3 { font-size: clamp(24px, 2.8vw, 32px); font-weight: 800; letter-spacing: -.015em; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.spec { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 10px 18px; margin: 0; }
+.spec dt { font: 500 12px/1.7 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
+.spec dd { margin: 0; font-size: 16px; }
+.spec dd + dt, .spec dd + dt + dd { border-top: 1px dashed var(--line); padding-top: 10px; }
+
+/* diagramas em HTML (reflowam no celular) */
+.diagram { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.diagram .cap { font: 500 11.5px/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.box { border: 1px solid var(--line); background: var(--surface-2); border-radius: 12px; padding: 10px 12px; font-size: 14.5px; line-height: 1.35; min-width: 0; }
+.box b { display: block; font-family: var(--display); font-size: 15px; }
+.box small { color: var(--muted); font-size: 13px; }
+.box.acc { background: var(--accent-soft); border-color: var(--accent); }
+.box.acc b { color: var(--accent-text); }
+.down { align-self: center; width: 2px; height: 14px; background: var(--line); position: relative; }
+.down::after { content: ""; position: absolute; left: -4px; bottom: -2px; border: 5px solid transparent; border-top-color: var(--line); border-bottom: 0; }
+.row { display: grid; gap: 8px; }
+.row.c2 { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.row.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.infra { display: flex; flex-wrap: wrap; gap: 6px; }
+.infra span { font: 500 12.5px/1 var(--mono); padding: 7px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); }
+
+.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: f; }
+.flow .box { position: relative; }
+.flow .box::before { counter-increment: f; content: counter(f); font: 500 11px/1 var(--mono); color: var(--muted); display: block; margin-bottom: 6px; }
+.guards { display: flex; flex-wrap: wrap; gap: 6px; }
+@keyframes sweep { 0%, 100% { box-shadow: none; } 40% { box-shadow: 0 0 0 2px var(--accent); } }
+.flow .box { animation: sweep 1.2s ease-out both; }
+.flow .box:nth-child(2) { animation-delay: .25s; } .flow .box:nth-child(3) { animation-delay: .5s; }
+.flow .box:nth-child(4) { animation-delay: .75s; } .flow .box:nth-child(5) { animation-delay: 1s; }
+.flow .box:nth-child(6) { animation-delay: 1.25s; } .flow .box:nth-child(7) { animation-delay: 1.5s; }
+.flow .box:nth-child(8) { animation-delay: 1.75s; }
+@media (prefers-reduced-motion: reduce) { .flow .box { animation: none; } }
+
+.hub { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.hub .core { grid-column: 2; grid-row: 2; background: var(--accent); border-color: var(--accent); color: var(--on-accent); display: flex; flex-direction: column; justify-content: center; }
+.hub .core b, .hub .core small { color: var(--on-accent); }
+
+.pipe { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.track { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 14px; color: var(--muted); }
+
+/* grade de projetos menores */
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.card h3 { font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
+.card p { color: var(--muted); font-size: 15.5px; }
+.card .role-line { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 14.5px; color: var(--ink); }
+.card .role-line b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+.dims { display: flex; flex-wrap: wrap; gap: 6px; }
+.dims span { font-size: 13px; padding: 4px 8px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--line); }
+
+/* ===== Telas: reproduções em HTML com dados fictícios ===== */
+.notice { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; background: var(--surface); font-size: 15px; color: var(--muted); margin-bottom: 24px; }
+.notice b { color: var(--ink); }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.shot { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.shot.wide { grid-column: 1 / -1; }
+.shot .bar { display: flex; align-items: center; gap: 8px; padding: 9px 14px; border-bottom: 1px solid var(--line); background: var(--surface-2); font: 500 11.5px/1 var(--mono); color: var(--muted); }
+.shot .bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--line); display: inline-block; }
+.shot .bar i:nth-child(1) { background: #E5484D; } .shot .bar i:nth-child(2) { background: #F5A524; } .shot .bar i:nth-child(3) { background: #30A46C; }
+.shot .bar .url { margin-left: 6px; padding: 4px 10px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.shot .scr { overflow-x: auto; }
+.shot figcaption { padding: 12px 16px 14px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); }
+.shot figcaption b { color: var(--ink); font-weight: 700; }
+.ui { min-width: 540px; display: grid; grid-template-columns: 140px minmax(0, 1fr); font-size: 12px; line-height: 1.35; color: var(--ink); }
+.ui.nosb { grid-template-columns: 1fr; }
+.side { border-right: 1px solid var(--line); background: var(--surface-2); padding: 12px 10px; display: flex; flex-direction: column; gap: 3px; }
+.side .brand { font: 800 13px/1 var(--display); padding: 4px 8px 10px; }
+.side .brand span { color: var(--accent); }
+.side a { display: block; padding: 6px 8px; border-radius: 7px; text-decoration: none; color: var(--muted); font-size: 11.5px; }
+.side a.on { background: var(--accent-soft); color: var(--accent-text); font-weight: 700; }
+.side .grp { font: 500 9.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 10px 8px 4px; }
+.main { padding: 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.tb { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.tb h4 { font-size: 14px; font-weight: 800; }
+.tb .acts { display: flex; gap: 6px; }
+.ub { font: 700 11px/1 var(--body); padding: 6px 9px; border-radius: 7px; border: 1px solid var(--line); background: var(--surface); }
+.ub.p { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.kpi { border: 1px solid var(--line); border-radius: 9px; padding: 8px 10px; background: var(--surface); }
+.kpi small { display: block; color: var(--muted); font-size: 10.5px; }
+.kpi b { font: 800 17px/1.2 var(--display); font-variant-numeric: tabular-nums; }
+.kpi em { font-style: normal; font-size: 10.5px; color: var(--ok); font-weight: 700; }
+.kan { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.col { background: var(--surface-2); border: 1px solid var(--line); border-radius: 9px; padding: 7px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.col h5 { margin: 0; font: 700 11px/1.3 var(--body); display: flex; justify-content: space-between; color: var(--muted); }
+.kc { background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: 6px 7px; display: flex; flex-direction: column; gap: 3px; }
+.kc b { font-size: 11.5px; }
+.kc span { color: var(--muted); font-size: 10.5px; }
+.kc .v { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--ink); font-size: 11px; }
+.tag { display: inline-block; font: 700 9.5px/1 var(--mono); letter-spacing: .04em; padding: 3px 6px; border-radius: 5px; background: var(--accent-soft); color: var(--accent-text); }
+.tag.g { background: var(--ok-soft); color: var(--ok); }
+.tag.y { background: var(--warn-soft); color: var(--warn); }
+.tag.n { background: var(--surface-2); color: var(--muted); }
+.tbl { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+.tbl th, .tbl td { text-align: left; padding: 6px 7px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.tbl th { font: 500 10px/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.tbl td.num { font-variant-numeric: tabular-nums; text-align: right; }
+.tbl th.num { text-align: right; }
+.bars { display: grid; grid-template-columns: 90px minmax(0, 1fr) 36px; gap: 6px 8px; align-items: center; font-size: 11px; }
+.bars .b { height: 10px; border-radius: 5px; background: var(--surface-2); overflow: hidden; }
+.bars .b i { display: block; height: 100%; background: var(--accent); border-radius: 5px; }
+.bars .n { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.pane { border: 1px solid var(--line); border-radius: 9px; padding: 9px; background: var(--surface); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.pane h5 { margin: 0; font: 700 11.5px/1.3 var(--body); }
+.chatl { display: flex; flex-direction: column; gap: 4px; }
+.ci { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 7px; padding: 6px 7px; border-radius: 7px; align-items: center; }
+.ci.on { background: var(--accent-soft); }
+.ci .av { width: 26px; height: 26px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line); display: grid; place-items: center; font: 700 9.5px/1 var(--mono); color: var(--muted); }
+.ci b { display: block; font-size: 11.5px; }
+.ci span { display: block; color: var(--muted); font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.thread { display: flex; flex-direction: column; gap: 6px; }
+.bub { max-width: 86%; padding: 7px 9px; border-radius: 10px; background: var(--surface-2); font-size: 11.5px; }
+.bub.me { align-self: flex-end; background: var(--accent-soft); }
+.bub small { display: block; color: var(--muted); font-size: 9.5px; margin-top: 2px; }
+.kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 8px; font-size: 11px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 600; }
+.meter { height: 12px; border-radius: 6px; background: var(--surface-2); overflow: hidden; border: 1px solid var(--line); }
+.meter i { display: block; height: 100%; background: linear-gradient(90deg, var(--ok), var(--accent)); width: 68%; }
+.alert { display: flex; gap: 8px; align-items: flex-start; padding: 7px 9px; border-radius: 8px; font-size: 11.5px; border: 1px solid var(--line); }
+.alert.y { background: var(--warn-soft); border-color: transparent; }
+.alert.g { background: var(--ok-soft); border-color: transparent; }
+.alert b { white-space: nowrap; }
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.fld { display: flex; flex-direction: column; gap: 3px; font-size: 10.5px; color: var(--muted); }
+.fld.w { grid-column: 1 / -1; }
+.fld i { display: block; height: 26px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.lp { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 14px; padding: 14px; background: #FBF6F2; color: #1C1917; min-width: 540px; }
+.lp h4 { font: 800 22px/1.05 var(--display); letter-spacing: -.02em; }
+.lp h4 em { font-style: normal; color: #E95228; }
+.lp p { font-size: 11.5px; color: #57534E; margin-top: 8px; }
+.lp .cta { display: inline-block; margin-top: 10px; padding: 7px 11px; border-radius: 999px; background: #E95228; color: #fff; font: 700 11px/1 var(--body); }
+.lp .card2 { background: #fff; border: 1px solid #E7E0DA; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 6px; }
+.lp .card2 b { font: 800 13px/1.2 var(--display); }
+.lp .fld i { background: #fff; border-color: #E7E0DA; }
+.lp .ts { border: 1px solid #E7E0DA; border-radius: 6px; padding: 6px 8px; font-size: 10.5px; color: #57534E; display: flex; justify-content: space-between; }
+.lp .send { background: #E95228; color: #fff; text-align: center; padding: 8px; border-radius: 8px; font: 700 11px/1 var(--body); }
+.tree { font: 500 11px/1.6 var(--mono); color: var(--ink); white-space: pre; }
+.tree span { color: var(--muted); }
+.q { display: flex; flex-direction: column; gap: 6px; }
+.q .row2 { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; align-items: center; font-size: 11.5px; }
+.q .bar2 { height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+.q .bar2 i { display: block; height: 100%; background: var(--accent); }
+.score { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 50%; border: 6px solid var(--accent); font: 800 22px/1 var(--display); }
+.audit { font: 500 10.5px/1.6 var(--mono); color: var(--muted); }
+.audit b { color: var(--ink); font-weight: 500; }
+
+/* ===== Stack e técnicas ===== */
+.stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.sg { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.sg h3 { font-size: 19px; font-weight: 800; }
+.sg p { color: var(--muted); font-size: 15px; }
+.cloud { display: flex; flex-wrap: wrap; gap: 6px; }
+.cloud span { font-size: 13.5px; padding: 5px 9px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); line-height: 1.35; min-width: 0; overflow-wrap: anywhere; }
+.cloud span.hi { background: var(--accent-soft); border-color: transparent; color: var(--accent-text); font-weight: 700; }
+.cloud span.st { border-style: dashed; color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13.5px; color: var(--muted); margin-top: 16px; }
+.legend i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface-2); vertical-align: -2px; margin-right: 6px; }
+.legend i.hi { background: var(--accent-soft); border-color: transparent; }
+.legend i.st { border-style: dashed; }
+.practices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.pr { border-top: 2px solid var(--ink); padding-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+.pr b { font-family: var(--display); font-size: 17px; }
+.pr span { color: var(--muted); font-size: 15px; }
+
+/* ecossistema */
+.eco { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.eco-group { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; min-width: 0; }
+.eco-group h3 { font-size: 19px; font-weight: 800; margin-bottom: 12px; }
+.tools { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.tools li { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 12px; font-size: 15px; padding-bottom: 8px; border-bottom: 1px dashed var(--line); }
+.tools li:last-child { border-bottom: 0; padding-bottom: 0; }
+.tools li b { font-weight: 700; }
+.tools li span { color: var(--muted); }
+
+/* trajetória: ordem cronológica real */
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); display: flex; flex-direction: column; gap: 22px; }
+.timeline li { position: relative; padding-left: 24px; display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 6px 20px; }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--line); }
+.timeline li.now::before { background: var(--accent); border-color: var(--accent); }
+.timeline .when { font: 500 13px/1.6 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.timeline h3 { font-size: 19px; font-weight: 700; }
+.timeline .org { color: var(--muted); font-size: 15px; }
+.timeline p { font-size: 15.5px; margin-top: 4px; }
+
+.edu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.edu div { border-top: 2px solid var(--ink); padding-top: 12px; display: flex; flex-direction: column; gap: 4px; }
+.edu b { font-family: var(--display); font-size: 17px; }
+.edu span { color: var(--muted); font-size: 15px; }
+
+/* contato */
+.contact { background: var(--ink); color: var(--bg); border-radius: 26px; padding: 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+.contact h2 { font-size: clamp(30px, 4vw, 46px); font-weight: 800; letter-spacing: -.02em; }
+.contact p { color: color-mix(in srgb, var(--bg) 78%, transparent); margin-top: 12px; }
+.contact .contact-card { background: color-mix(in srgb, var(--bg) 6%, var(--ink)); border-color: color-mix(in srgb, var(--bg) 18%, transparent); color: var(--bg); }
+.contact .label { color: color-mix(in srgb, var(--bg) 65%, transparent); }
+.contact .btn { background: transparent; color: var(--bg); border-color: color-mix(in srgb, var(--bg) 30%, transparent); }
+.contact .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+footer { padding-block: 28px 44px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+@media (max-width: 960px) {
+  .hero { grid-template-columns: 1fr; align-items: start; gap: 28px; }
+  .feature { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step:nth-child(3) { border-left: 0; }
+  .step:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .shots { grid-template-columns: 1fr; }
+  .practices { grid-template-columns: 1fr; }
+  .contact { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .wrap { padding-inline: 16px; }
+  .hero { padding-block: 36px 28px; }
+  section { padding-block: 40px; }
+  .facts { grid-template-columns: 1fr; }
+  .fact, .fact + .fact { padding: 14px 0; border-left: 0; }
+  .fact + .fact { border-top: 1px solid var(--line); }
+  .steps { grid-template-columns: 1fr; }
+  .step + .step { border-left: 0; border-top: 1px solid var(--line); }
+  .spec { grid-template-columns: 1fr; gap: 4px; }
+  .spec dd + dt { margin-top: 8px; }
+  .spec dd + dt + dd { border-top: 0; padding-top: 0; }
+  .row.c2, .row.c3, .flow, .pipe, .grid, .eco, .edu, .stack { grid-template-columns: 1fr; }
+  .hub { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hub .core { grid-column: 1 / -1; grid-row: 1; }
+  .tools li { grid-template-columns: 1fr; gap: 2px; }
+  .timeline li { grid-template-columns: 1fr; gap: 2px; }
+  .contact { padding: 26px 20px; border-radius: 20px; }
+  .contact-row { flex-wrap: wrap; }
+  .btn { white-space: normal; text-align: center; }
+}
+</style>
+<style>
+/* Decisões de arquitetura, método em portas e fases da trajetória (versão GitHub Pages, 31/10/2026) */
+:root { --dev-bg: #e3f2ef; --dev-fg: #0e5d57; --trans-bg: #fbf0e2; --trans-fg: #9a5210; --com-bg: #eef1f4; --com-fg: #55606c; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --dev-bg: #10302c; --dev-fg: #7fd6c9; --trans-bg: #33230f; --trans-fg: #f2b26b; --com-bg: #23282e; --com-fg: #b4bdc7; }
+}
+:root[data-theme="dark"] { --dev-bg: #10302c; --dev-fg: #7fd6c9; --trans-bg: #33230f; --trans-fg: #f2b26b; --com-bg: #23282e; --com-fg: #b4bdc7; }
+.adrs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.adr { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.adr h3 { font-size: 21px; font-weight: 800; letter-spacing: -.01em; }
+.adr .spec { grid-template-columns: 100px minmax(0, 1fr); }
+.adr .spec dd { font-size: 15.5px; }
+.fluxo { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.fluxo li { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.fluxo .n { font: 500 12px/1 var(--mono); color: var(--accent-text); letter-spacing: .08em; }
+.fluxo h3 { font-size: 19px; font-weight: 700; }
+.fluxo p { color: var(--muted); font-size: 15.5px; }
+.shot img.real { display: block; width: 100%; height: auto; }
+.timeline .fase { display: inline-block; font: 500 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 5px 8px; border-radius: 6px; margin-bottom: 8px; }
+.fase-dev { background: var(--dev-bg); color: var(--dev-fg); }
+.fase-trans { background: var(--trans-bg); color: var(--trans-fg); }
+.fase-com { background: var(--com-bg); color: var(--com-fg); }
+.edu { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* Projetos para clientes: fichas do Controle de Despesas e da Still Fit e os três sistemas sem tela (18/11/2026) */
+.shot .canvas { padding: 18px 14px 8px; background: radial-gradient(120% 90% at 50% 0%, var(--surface-2), var(--surface)); }
+.shot .canvas img { display: block; width: 100%; height: auto; }
+.spec dd a { color: var(--accent-text); font-weight: 700; text-underline-offset: 3px; }
+.sub-head { display: flex; flex-direction: column; gap: 10px; margin: 20px 0 22px; padding-top: 36px; border-top: 1px solid var(--line); }
+.sub-head > * { max-width: 720px; }
+.sub-head h3 { font-size: clamp(22px, 2.6vw, 28px); font-weight: 800; letter-spacing: -.015em; }
+.sub-head p { color: var(--muted); }
+.card .pic { display: block; width: 100%; height: auto; aspect-ratio: 996 / 696; border-radius: 12px; background: var(--surface-2); }
+.grid.cli { margin-top: 0; }
+@media (max-width: 960px) {
+  .adrs { grid-template-columns: 1fr; }
+  .fluxo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .edu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .fluxo, .edu { grid-template-columns: 1fr; }
+  .adr .spec { grid-template-columns: 1fr; gap: 4px; }
+}
+</style>
+<style>
+/* Vitrine: projetos primeiro, profundidade técnica sob demanda (30/11/2026) */
+.contact-card .avatar { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; display: block; border: 2px solid var(--line); }
+.hero-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.hero-cta .hint { font-size: 14px; color: var(--muted); }
+.feature.show { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); }
+.feature.show > .shot { order: 1; }
+.feature.show > .p-body { order: 2; }
+.feature.show > details.more { order: 3; }
+.feature.show:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr); }
+.feature.show:nth-of-type(even) > .shot { order: 2; }
+.feature.show:nth-of-type(even) > .p-body { order: 1; }
+.p-body { display: flex; flex-direction: column; min-width: 0; }
+.p-lede { font-size: 17.5px; margin-bottom: 12px; }
+.wins { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.wins li { position: relative; padding-left: 19px; color: var(--muted); font-size: 15.5px; }
+.wins li::before { content: ""; position: absolute; left: 0; top: 7px; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+.p-body .dims { margin-bottom: 12px; }
+.p-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.p-actions .hint { font-size: 13.5px; color: var(--muted); }
+.p-role { font-size: 14.5px; padding-top: 10px; border-top: 1px dashed var(--line); margin-bottom: 14px; }
+.p-role b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+details > summary { cursor: pointer; list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details > summary::before { content: "+"; font: 700 14px/1 var(--mono); color: var(--accent-text); flex: none; }
+details[open] > summary::before { content: "−"; }
+summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+details.tech, details.more { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); min-width: 0; }
+details.tech > summary, details.more > summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 9px; padding: 12px 15px; font: 700 14.5px/1.35 var(--body); color: var(--accent-text); }
+details.tech > summary small, details.more > summary small { font: 400 13px/1.35 var(--body); color: var(--muted); }
+details.tech > summary:hover, details.more > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+details.tech .tech-body { padding: 12px 15px 15px; border-top: 1px dashed var(--line); display: flex; flex-direction: column; gap: 14px; }
+.feature > details.more { grid-column: 1 / -1; }
+details.more[open] > summary { border-bottom: 1px dashed var(--line); }
+details.more .shots { padding: 14px; gap: 16px; }
+details.fold > summary { display: inline-flex; align-items: center; gap: 8px; padding: 4px 0; font: 600 14px/1.4 var(--body); color: var(--accent-text); }
+details.fold > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+details.fold .cloud { margin-top: 10px; }
+details.ecofold { border: 1px solid var(--line); border-radius: 18px; background: var(--surface); margin-top: 20px; }
+details.ecofold > summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; padding: 18px 22px; font: 800 19px/1.3 var(--display); }
+details.ecofold > summary small { font: 400 14.5px/1.4 var(--body); color: var(--muted); }
+details.ecofold .eco { padding: 0 16px 16px; }
+details.adr { display: block; padding: 0; gap: 0; }
+details.adr > summary { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 20px 48px 20px 22px; }
+details.adr > summary::before { position: absolute; right: 20px; top: 22px; font-size: 16px; }
+details.adr > summary h3 { font-size: 19px; }
+details.adr > summary:hover h3 { color: var(--accent-text); }
+details.adr .spec { padding: 0 22px 20px; }
+.in-progress { display: flex; flex-direction: column; gap: 20px; }
+.build { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+.build .shot { background: var(--bg); }
+.build .ui { min-width: 0; grid-template-columns: 108px minmax(0, 1fr); }
+.build .ui.nosb { grid-template-columns: 1fr; }
+.build .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.build .b-body { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.build h3 { font: 800 21px/1.25 var(--display); letter-spacing: -.015em; }
+.build p { color: var(--muted); font-size: 15.3px; }
+.b-status { margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 14.5px; }
+.b-status b { font: 500 11.5px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-right: 6px; }
+.vgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.vitem { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.vitem .ph { height: 46px; background: linear-gradient(135deg, var(--surface-2), var(--line)); }
+.vitem b { display: block; font-size: 10.5px; padding: 5px 6px 0; }
+.vitem span { display: block; font-size: 10.5px; padding: 0 6px 6px; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .build { grid-template-columns: 1fr; padding: 16px; } }
+
+.doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.door { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.door:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.door h3 { font: 800 23px/1.25 var(--display); letter-spacing: -.015em; }
+.door p { color: var(--muted); font-size: 15.5px; }
+.door ul { list-style: none; margin: 2px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.door ul li { position: relative; padding-left: 17px; font-size: 14.8px; color: var(--ink); }
+.door ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent-text); font-weight: 700; }
+.door .btn { margin-top: auto; align-self: flex-start; }
+.doors-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.doors-note a { color: var(--accent-text); font-weight: 600; }
+footer a { color: var(--accent-text); font-weight: 600; text-underline-offset: 3px; }
+@media (max-width: 760px) { .doors { grid-template-columns: 1fr; } }
+
+@media (max-width: 960px) {
+  .feature.show, .feature.show:nth-of-type(even) { grid-template-columns: 1fr; }
+  .feature.show > .shot, .feature.show:nth-of-type(even) > .shot,
+  .feature.show > .p-body, .feature.show:nth-of-type(even) > .p-body { order: 0; }
+}
+</style>
+
+<style>
+
+/* PORTFOLIO REDESIGN — editorial tech / dark graphite */
+:root{
+ color-scheme:dark;
+ --bg:#080b10;--surface:#101720;--surface-2:#151f2b;--ink:#f1f5f9;
+ --muted:#a0adbb;--line:rgba(153,180,204,.17);
+ --accent:#ff754f;--accent-text:#ff9a7d;--accent-soft:rgba(255,117,79,.12);
+ --on-accent:#160d09;--display:"Schibsted Grotesk","Arial Narrow",sans-serif;
+ --body:"Source Sans 3","Segoe UI",sans-serif;--mono:"JetBrains Mono",monospace;
+}
+html{background:var(--bg);color-scheme:dark;scroll-padding-top:88px}
+body{
+ background:
+ radial-gradient(ellipse 70% 42% at 85% 0%,rgba(24,103,143,.18),transparent 70%),
+ radial-gradient(ellipse 50% 38% at 0% 24%,rgba(255,117,79,.075),transparent 70%),
+ linear-gradient(180deg,#080b10 0%,#0b1118 55%,#080b10 100%);
+ color:var(--ink);font-size:17px;line-height:1.65;overflow-x:hidden;
+}
+body::before{
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.17;
+ background-image:linear-gradient(rgba(139,174,201,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(139,174,201,.075) 1px,transparent 1px);
+ background-size:64px 64px;mask-image:linear-gradient(#000,transparent 78%);
+}
+.wrap{max-width:1280px;padding-inline:clamp(20px,4vw,64px)}
+.skip-link{position:fixed;top:10px;left:10px;z-index:1000;padding:10px 14px;background:var(--accent);color:#160d09;border-radius:8px;transform:translateY(-150%)}
+.skip-link:focus{transform:translateY(0)}
+.sr-anchor{position:absolute;top:0}
+.top{position:sticky;top:0;z-index:50;background:rgba(7,11,16,.82);border-bottom:1px solid rgba(160,190,215,.13);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%)}
+.top .wrap{min-height:76px;gap:24px}
+.mark{font-size:21px;letter-spacing:-.065em;font-weight:800}
+.mark span{color:var(--accent);text-shadow:0 0 24px rgba(255,117,79,.5)}
+.nav{align-items:center;gap:clamp(12px,2vw,26px);font:500 13px/1 var(--mono);letter-spacing:-.025em}
+.nav a{color:#aab8c5;transition:color .2s ease}
+.nav a:hover,.nav .cta{color:#ff9a7d}
+.nav .cta{padding:12px 17px;border:1px solid rgba(255,117,79,.38);border-radius:999px;background:rgba(255,117,79,.08)}
+.hero{position:relative;isolation:isolate;min-height:640px;padding-block:clamp(76px,10vw,142px) 70px;grid-template-columns:minmax(0,1.4fr) minmax(280px,.72fr);gap:clamp(36px,7vw,100px);align-items:center}
+.hero::before{content:"";position:absolute;z-index:-1;width:min(58vw,720px);aspect-ratio:1;border:1px solid rgba(88,157,194,.12);border-radius:50%;right:-20%;top:2%;box-shadow:0 0 0 52px rgba(80,142,178,.025),0 0 0 104px rgba(80,142,178,.018),inset 0 0 100px rgba(42,120,160,.035);pointer-events:none}
+.hero-kicker{display:flex;align-items:center;gap:12px;margin:0 0 25px;color:#9aabba;font:500 11px/1.4 var(--mono);letter-spacing:.14em}
+.pulse{width:7px;height:7px;border-radius:50%;background:#6bd7a3;box-shadow:0 0 0 5px rgba(107,215,163,.1),0 0 18px rgba(107,215,163,.5)}
+.hero-kicker-line{width:42px;height:1px;background:linear-gradient(90deg,var(--accent),transparent)}
+.hero h1{font-size:clamp(64px,9.2vw,126px);line-height:.88;letter-spacing:-.095em;font-weight:800;max-width:9ch}
+.hero h1 .full{display:block;margin:0 0 24px;font:500 11px/1.5 var(--mono);letter-spacing:.16em;color:#9aabba}
+.name-accent{color:#f1f5f9}
+.name-dot{color:var(--accent);text-shadow:0 0 35px rgba(255,117,79,.6)}
+.thesis{max-width:20ch;margin-top:32px;font-size:clamp(25px,3.2vw,40px);line-height:1.12;letter-spacing:-.055em}
+.thesis em{color:var(--accent-text);font-style:normal}
+.lede{max-width:58ch;margin-top:22px;color:#aab8c5;font-size:18px;line-height:1.7}
+.role{margin-top:25px;gap:8px}
+.chip{padding:7px 12px;border-radius:999px;background:rgba(17,27,37,.8);border:1px solid rgba(151,180,204,.2);color:#c4d0da;font:500 12px/1.2 var(--mono)}
+.chip.acc{background:rgba(255,117,79,.1);border-color:rgba(255,117,79,.25);color:#ffab91}
+.hero-cta{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-cta .hint{flex-basis:100%;margin-top:3px;color:#718395;font:500 10px/1.5 var(--mono);letter-spacing:.11em}
+.btn{min-height:44px;padding:12px 18px;border-radius:10px;background:#141e28;border:1px solid rgba(155,183,207,.24);color:#eaf1f6;font-weight:700;transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.btn.primary{background:linear-gradient(120deg,#ff936f,#f66b48);border-color:transparent;color:#1a0e09;box-shadow:0 10px 32px rgba(255,117,79,.19)}
+.contact-card{position:relative;overflow:hidden;gap:15px;padding:clamp(22px,3vw,34px);border-radius:26px;border:1px solid rgba(155,183,207,.2);background:linear-gradient(145deg,rgba(23,35,47,.96),rgba(10,16,23,.98));box-shadow:0 32px 90px rgba(0,0,0,.4),inset 0 1px rgba(255,255,255,.06)}
+.contact-card::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),#3e9bc2,transparent)}
+.contact-card::after{content:"AVAILABLE FOR THE NEXT CHALLENGE";font:500 9px/1 var(--mono);letter-spacing:.12em;color:#8da0b1;order:9;margin-top:4px}
+.contact-card .avatar{width:clamp(112px,13vw,164px);height:clamp(112px,13vw,164px);object-fit:cover;border-radius:22px;border:1px solid rgba(255,154,125,.6);box-shadow:0 0 0 8px rgba(255,117,79,.07),0 20px 44px rgba(0,0,0,.3)}
+.contact-card .label{margin-top:7px;color:var(--accent-text);font:500 10px/1.3 var(--mono);letter-spacing:.16em}
+.contact-row{justify-content:flex-start;flex-wrap:wrap}
+.contact-row .val{font-size:15px}
+.contact-card .btn{width:100%}
+.facts{margin-bottom:12px;padding:14px 18px;border:1px solid rgba(155,183,207,.16);border-radius:18px;background:linear-gradient(100deg,rgba(17,28,39,.85),rgba(12,19,27,.62));}
+.fact{padding:18px 22px 18px 4px}
+.fact + .fact{padding-left:24px}
+.fact b{font-size:clamp(26px,3.4vw,42px);letter-spacing:-.055em;color:#f5f8fb}
+.fact span{max-width:32ch;color:#93a3b2;font-size:13px;line-height:1.45}
+section{position:relative;padding-block:clamp(76px,9vw,118px)}
+section:nth-of-type(even){background:linear-gradient(90deg,rgba(16,26,36,.2),rgba(12,20,28,.42),rgba(16,26,36,.2));border-block:1px solid rgba(155,183,207,.07)}
+.sec-head{position:relative;max-width:790px;margin-bottom:42px;gap:13px}
+.sec-head .label{color:var(--accent-text);font:500 10px/1.4 var(--mono);letter-spacing:.18em}
+.sec-head h2{font-size:clamp(38px,5.2vw,66px);letter-spacing:-.075em;line-height:.98}
+.sec-head p{max-width:66ch;color:#9eacb9;font-size:17px;line-height:1.65}
+.section-projects .sec-head::after{content:"01 / SELECTED WORK";position:absolute;right:0;bottom:4px;color:#66798a;font:500 10px/1 var(--mono);letter-spacing:.12em}
+.section-stack .sec-head::after{content:"02 / CAPABILITIES";position:absolute;right:0;bottom:4px;color:#66798a;font:500 10px/1 var(--mono);letter-spacing:.12em}
+.section-method .sec-head::after{content:"03 / PROCESS";position:absolute;right:0;bottom:4px;color:#66798a;font:500 10px/1 var(--mono);letter-spacing:.12em}
+.notice{padding:16px 18px;border:1px solid rgba(107,215,163,.2);border-left:3px solid #6bd7a3;border-radius:12px;background:rgba(16,47,39,.3);color:#a9b9c5}
+.notice b{color:#e7f2ed}
+.feature.show{position:relative;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(22px,3.6vw,52px);align-items:center;margin:26px 0;padding:clamp(20px,3vw,38px);border:1px solid rgba(155,183,207,.17);border-radius:24px;background:linear-gradient(145deg,rgba(20,31,42,.96),rgba(10,16,23,.98));box-shadow:0 24px 75px rgba(0,0,0,.23)}
+.feature.show:nth-of-type(odd){grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+.feature.show:nth-of-type(odd)>.shot{order:2}
+.feature.show>.shot{width:100%;min-width:0;border:1px solid rgba(155,183,207,.22);border-radius:17px;background:#070b10;box-shadow:0 24px 58px rgba(0,0,0,.35)}
+.feature.show>.shot .bar{background:#111c27;color:#9aabba}
+.feature.show>.shot img.real,.feature.show>.shot .canvas img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain}
+.feature.show .p-body{padding:8px 0}
+.feature.show .p-head{gap:12px;margin-bottom:20px}
+.feature.show .p-head h3{font-size:clamp(27px,3.3vw,43px);line-height:1.02;letter-spacing:-.065em}
+.feature.show .p-lede{color:#c2cdd6;font-size:17px;line-height:1.65}
+.feature.show .wins{padding-left:20px;color:#aab8c5}
+.feature.show .wins li{padding:4px 0}
+.feature.show .wins li::marker{color:var(--accent)}
+.feature.show .dims{gap:7px;margin-top:18px}
+.feature.show .dims span{padding:6px 9px;border:1px solid rgba(155,183,207,.16);border-radius:7px;background:rgba(7,13,19,.6);color:#aebdca;font:500 10px/1.2 var(--mono)}
+.feature.show .p-role{padding-top:14px;border-top:1px solid var(--line);color:#a9b8c5;font-size:14px}
+.feature.show .p-role b{display:block;margin-bottom:5px;color:var(--accent-text);font:500 10px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.feature.show details{margin-top:15px;border-top:1px solid var(--line)}
+.feature.show details summary{padding:14px 0;color:#f1f5f9;font-weight:700}
+.feature.show details summary small{display:block;color:#8597a8;font-weight:400}
+.feature.show .tech-body{padding-bottom:12px}
+.more{margin-top:16px}
+.more>summary{padding:17px 20px;border:1px solid rgba(155,183,207,.17);border-radius:12px;background:rgba(17,27,37,.78);color:#e9f0f5;font-weight:700}
+.more>summary small{display:block;color:#8799a9;font-weight:400}
+.shots{gap:18px;margin-top:18px}
+.shot{border:1px solid rgba(155,183,207,.18);border-radius:16px;background:#101720}
+.shot figcaption{background:#0c131b;color:#9eacb9}
+.grid{gap:18px}
+.card{padding:0;overflow:hidden;border:1px solid rgba(155,183,207,.17);border-radius:18px;background:linear-gradient(150deg,#15212c,#0e151d);box-shadow:0 16px 44px rgba(0,0,0,.17);transition:transform .22s,border-color .22s,box-shadow .22s}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,117,79,.4);box-shadow:0 24px 54px rgba(0,0,0,.28)}
+.card>*:not(.pic){margin-inline:22px}
+.card h3{margin-top:18px;font-size:22px;letter-spacing:-.04em}
+.card p{color:#a4b2bf}
+.card .pic{width:100%;height:190px;object-fit:cover;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none}
+.card .role-line{margin-top:auto;padding:14px 0 20px;border-top:1px solid var(--line);color:#d3dce4}
+.dims span,.infra span{border-color:rgba(155,183,207,.18);background:#101923;color:#b4c2ce}
+.steps{border:1px solid rgba(155,183,207,.18);border-radius:20px;background:#101821;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.step{padding:clamp(18px,2.5vw,30px)}
+.step .n{color:var(--accent-text)}
+.step h3{font-size:21px;color:#f1f5f9}
+.step p{color:#9eacb9}
+.diagram,.contact,.door{border:1px solid rgba(155,183,207,.17);border-radius:18px;background:linear-gradient(145deg,#15212c,#0e151d)}
+.box{background:#172330;border-color:rgba(155,183,207,.17);color:#e5edf3}
+.box small{color:#9eacb9}
+.box.acc{background:rgba(255,117,79,.1);border-color:rgba(255,117,79,.45)}
+.timeline li{border-color:rgba(155,183,207,.19)}
+.timeline h3,.edu b{color:#f0f4f7}
+.timeline p,.org,.edu span{color:#9eacb9}
+.doors{gap:18px}
+.door{padding:clamp(22px,3vw,36px);box-shadow:0 20px 55px rgba(0,0,0,.18)}
+.door h3{font-size:clamp(25px,3vw,36px);letter-spacing:-.05em}
+.door p,.door li{color:#aab8c5}
+.door .label{color:var(--accent-text)}
+.contact{padding:clamp(26px,4vw,48px);border-radius:24px;background:radial-gradient(ellipse at 100% 0%,rgba(44,119,154,.17),transparent 55%),linear-gradient(145deg,#172431,#0c131b)}
+.contact h2{font-size:clamp(36px,5vw,58px);letter-spacing:-.07em;line-height:1}
+.contact p{color:#a5b4c1}
+footer{padding-block:26px;color:#7f91a1;font:500 10px/1.6 var(--mono);letter-spacing:.025em}
+a{ text-underline-offset:4px }
+a:focus-visible,button:focus-visible{outline:2px solid #ff9a7d!important;outline-offset:4px}
+::selection{background:rgba(255,117,79,.32);color:white}
+@media(max-width:980px){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(250px,.7fr);gap:28px;min-height:auto}
+ .hero h1{font-size:clamp(60px,9vw,92px)}
+ .feature.show,.feature.show:nth-of-type(odd){grid-template-columns:1fr}
+ .feature.show:nth-of-type(odd)>.shot{order:0}
+ .feature.show>.shot{max-width:760px}
+ .section-projects .sec-head::after,.section-stack .sec-head::after,.section-method .sec-head::after{position:static;margin-top:6px}
+}
+@media(max-width:720px){
+ .top .wrap{min-height:64px;min-width:0}
+ .mark{flex-shrink:0}
+ .nav{max-width:calc(100% - 120px);flex:0 1 auto}
+ .nav{gap:12px;max-width:75%;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a:not(.cta){display:inline}
+ .nav a{font-size:10px}
+ .nav .cta{padding:10px 12px}
+ .hero{grid-template-columns:1fr;padding-block:64px 44px;gap:34px}
+ .hero h1{font-size:clamp(64px,14vw,94px)}
+ .hero::before{width:100vw;right:-55%;top:0}
+ .contact-card{max-width:100%;display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;gap:10px 16px}
+ .contact-card .avatar{grid-row:span 4;width:88px;height:88px;border-radius:16px}
+ .contact-card .label{margin:0}
+ .contact-card .contact-row{grid-column:2}
+ .contact-card>a{grid-column:1/-1}
+ .contact-card::after{grid-column:1/-1}
+ .facts{grid-template-columns:1fr;margin-top:8px;padding:8px 16px}
+ .fact,.fact+.fact{padding:14px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .fact:last-child{border-bottom:0}
+ .fact b{font-size:30px}
+ .fact span{max-width:none;font-size:12px}
+ section{padding-block:64px}
+ .sec-head{margin-bottom:28px}
+ .sec-head h2{font-size:clamp(38px,10vw,52px)}
+ .feature.show{margin:16px 0;padding:14px;border-radius:18px}
+ .feature.show .p-head h3{font-size:30px}
+ .grid{grid-template-columns:1fr}
+ .card .pic{height:220px}
+ .steps{grid-template-columns:1fr 1fr}
+ .step+.step{border-left:0}
+ .step:nth-child(even){border-left:1px solid var(--line)}
+ .step:nth-child(n+3){border-top:1px solid var(--line)}
+ .shots{grid-template-columns:1fr}
+ .door{padding:22px}
+}
+@media(max-width:420px){
+ .wrap{padding-inline:16px}
+ .mark{font-size:17px}
+ .nav{gap:9px}
+ .nav a{font-size:9px}
+ .hero h1{font-size:62px}
+ .hero-kicker{font-size:9px;letter-spacing:.1em}
+ .contact-card{grid-template-columns:72px minmax(0,1fr);padding:16px}
+ .contact-card .avatar{width:72px;height:72px}
+ .steps{grid-template-columns:1fr}
+ .step:nth-child(even){border-left:0}
+ .step:nth-child(n+2){border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+ :root{color-scheme:light;--bg:#fff;--surface:#fff;--surface-2:#f2f4f6;--ink:#111;--muted:#555;--line:#ddd}
+ body{background:#fff!important;color:#111!important}
+ body::before,.hero::before{display:none}
+ .top{position:static;background:#fff}
+ .nav{display:none}
+}
+
+</style>
+
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#inicio" aria-label="Início — Z&E System"><img class="mark-logo" src="imagens/ze-system-logo.png" alt="Z&E System" width="75" height="80">Eric Oliveira<span>.</span></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#arquitetura">Arquitetura</a>
+      <a href="arquitetura.html">Arquitetura IA</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="curriculo.html">Currículo</a>
+      <a href="portfolio.html">PDF</a>
+      <a class="cta" href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio" tabindex="-1">
+  <span id="conteudo" class="sr-anchor" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="hero-kicker"><span class="pulse"></span> PORTFÓLIO · 2026 <span class="hero-kicker-line"></span> RIO DE JANEIRO, BR</p>
+        <p class="ze-chip"><img src="imagens/ze-system-logo.png" alt="" width="75" height="80">Z&E System · Arquitetura de Software</p>
+        <h1><span class="full">ENGENHARIA DE SOFTWARE · IA APLICADA</span>Eric <span class="name-accent">Oliveira<span class="name-dot">.</span></span></h1>
+        <p class="thesis">Transformo operações reais em <em>software que funciona.</em></p>
+        <p class="lede">Desenvolvedor Full Stack Sênior e Arquiteto de IA na Wings Company. Uno visão de negócio, arquitetura e engenharia para construir produtos digitais — de sistemas de gestão e PDVs a automações e agentes de IA. Aqui estão projetos, telas reais e decisões técnicas.</p>
+        <div class="role">
+          <span class="chip acc">Desenvolvedor Full Stack Sênior</span>
+          <span class="chip acc">Arquiteto de IA</span>
+          <span class="chip">CLT ou PJ</span>
+        </div>
+        <p class="hero-cta"><a class="btn primary" href="#projetos">Ver os projetos</a><a class="btn ze-btn" href="portfolio.html">Portfólio em PDF</a><a class="btn" href="curriculo.html">Currículo</a><span class="hint">PROJETOS REAIS · ARQUITETURA · ENGENHARIA</span></p>
+      </div>
+      <aside class="contact-card" aria-label="Contato rápido">
+        <img class="avatar" src="imagens/eric-oliveira.jpg" alt="Retrato de Eric Oliveira" width="480" height="480" loading="eager">
+        <span class="label">Contato</span>
+        <div class="contact-row">
+          <span class="val" id="mail-a">efsosud@hotmail.com</span>
+          <button class="btn small" type="button" data-copy="efsosud@hotmail.com" data-target="mail-a">Copiar</button>
+        </div>
+        <a class="btn primary" href="https://www.linkedin.com/in/eric-oliveira-0602b396/" target="_blank" rel="noopener">Perfil no LinkedIn</a>
+        <a class="btn" href="https://github.com/efsosud-rgb" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="curriculo.html">Currículo</a>
+      </aside>
+    </div>
+
+    <div class="facts" role="list">
+      <div class="fact" role="listitem"><b>6.770 testes</b><span>automatizados somando os projetos, contados em nov/2026; cada versão passa por eles antes de chegar ao usuário</span></div>
+      <div class="fact" role="listitem"><b>16 decisões</b><span>de arquitetura registradas no Wings System, cada uma com a alternativa descartada</span></div>
+      <div class="fact" role="listitem"><b>17+ anos</b><span>de liderança comercial antes da tecnologia: o negócio vem primeiro</span></div>
+    </div>
+  </div>
+
+  <section id="projetos" class="section-projects">
+ <div class="wrap">
+  <div class="sec-head"><span class="label">Projetos</span><h2>Projetos em ordem de apresentação</h2><p>Sete projetos que demonstram a aplicação de engenharia de software, gestão e IA em contextos reais. Imagens identificadas como telas reais ou material ilustrativo.</p></div>
+  <div class="notice"><span aria-hidden="true">●</span><span><b>Privacidade e precisão.</b> Dados de clientes não são expostos. Quando não há captura de tela validada, o projeto é apresentado por descrição, sem simular uma interface como se fosse real.</span></div>
+  <article class="feature show">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações · tela real</span></div>
+          <img class="real" src="imagens/wings-system-overview.webp" alt="Wings System: notebook e tablet exibindo o escritório virtual e o painel de vendas, conforme o portfólio original" width="981" height="456" loading="lazy">
+          <figcaption><b>Tela real.</b> Composição original do Wings System em notebook e tablet.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">Wings Company · 2026</span>
+            <h3>Wings System, o ERP/CRM próprio</h3>
+            <div class="tags"><span class="chip acc">Em produção desde set/2026</span></div>
+          </div>
+          <p class="p-lede">A plataforma de gestão da Wings Company, no ar e desenhada para virar SaaS para franqueadoras. Substituiu a plataforma e a equipe externa de software que a empresa usava.</p>
+          <ul class="wins"><li>Um sistema só: CRM de vendas, atendimento com IA, tráfego, mídia e arquivos</li><li>Cada franqueadora entra com área isolada, usuários e permissões por perfil</li><li>Dados de cliente protegidos: CPF criptografado e trilha de auditoria que não se apaga</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>TypeScript</span><span>Node.js</span><span>React</span><span>PostgreSQL 17</span><span>Docker</span><span>Coolify</span><span>Cloudflare R2</span><span>GitHub Actions</span><span>Claude Code</span></div>
+          <p class="p-role"><b>Meu papel</b>Requisitos, arquitetura, módulos e níveis de acesso; direção da construção com Claude Code; validação com dados reais.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, construção e arquitetura em camadas</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>Problema</dt><dd>A operação dependia de plataformas de terceiros e de uma equipe externa de software.</dd>
+            <dt>O que faz</dt><dd>Plataforma de gestão multi-tenant, desenhada para virar SaaS para franqueadoras: usuários e permissões por perfil, CPF criptografado, trilha de auditoria imutável, CRM de vendas com SDR de IA no WhatsApp, agente de tráfego, estúdio de mídia e Drive. A base está no ar desde 19/09/2026.</dd>
+            <dt>Resultado</dt><dd>Substitui a plataforma e a equipe externa de software que a empresa usava.</dd>
+          </dl>
+              <figure class="diagram" style="margin:0" aria-label="Arquitetura do Wings System">
+          <span class="cap">Arquitetura em camadas</span>
+          <div class="box acc"><b>Franqueadora (tenant)</b><small>cada cliente com sua área isolada</small></div>
+          <div class="down" aria-hidden="true"></div>
+          <div class="row c2">
+            <div class="box"><b>Contas e usuários</b><small>RBAC com sete níveis de acesso, login seguro, convite por e-mail</small></div>
+            <div class="box"><b>Auditoria</b><small>registro imutável (append-only)</small></div>
+          </div>
+          <div class="down" aria-hidden="true"></div>
+          <div class="row c3">
+            <div class="box"><b>CRM de vendas + Sofia</b></div>
+            <div class="box"><b>Agente de tráfego</b></div>
+            <div class="box"><b>Studio e Drive</b></div>
+            <div class="box"><b>Landing pages</b></div>
+            <div class="box"><b>Formatação</b></div>
+            <div class="box"><b>Portal ClickFranquia</b></div>
+          </div>
+          <div class="down" aria-hidden="true"></div>
+          <div class="infra"><span>VPS Linux</span><span>Docker</span><span>Coolify</span><span>PostgreSQL</span><span>Cloudflare R2</span><span>GitHub CI</span><span>backups diários</span></div>
+        </figure>
+            </div>
+          </details>
+        </div>
+        <details class="more">
+          <summary>Ver mais telas do sistema<small>Funil Kanban e Sofia (telas reais) · CRM, painel de vendas, usuários e studio (reproduções com dados fictícios)</small></summary>
+          <div class="shots">
+            <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / funil kanban + sofia · telas reais</span></div>
+          <img class="real" src="imagens/wings-kanban-sofia.webp" alt="Funil Kanban de negociações do Wings System e conversa da Sofia, SDR de IA, com fatos do lead" width="777" height="678" loading="lazy">
+          <figcaption><b>Funil Kanban e Sofia (SDR de IA).</b> Negociações e conversa com fatos.</figcaption>
+        </figure>
+            <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / negociações</span></div>
+          <div class="scr">
+            <div class="ui">
+              <nav class="side" aria-hidden="true">
+                <div class="brand">Wings<span>.</span> System</div>
+                <span class="grp">CRM Vendas</span>
+                <a class="on">Negociações</a><a>Sofia · SDR IA</a><a>Caixa de WhatsApp</a><a>Painel de Vendas</a><a>Leads das Campanhas</a>
+                <span class="grp">Marketing</span>
+                <a>Agente de Tráfego</a><a>Studio de Edição</a><a>Landing pages</a>
+                <span class="grp">Gestão</span>
+                <a>Projetos</a><a>Agenda</a><a>Drive</a>
+              </nav>
+              <div class="main">
+                <div class="tb"><h4>Funil Formatação · Ana R.</h4><div class="acts"><span class="ub">Filtro: Instagram confere</span><span class="ub">Mês atual</span><span class="ub p">+ Nova negociação</span></div></div>
+                <div class="kpis">
+                  <div class="kpi"><small>Leads no mês</small><b>128</b> <em>+18%</em></div>
+                  <div class="kpi"><small>Qualificados pela Sofia</small><b>61</b> <em>48%</em></div>
+                  <div class="kpi"><small>1º contato em até 1 h</small><b>92%</b></div>
+                  <div class="kpi"><small>Reuniões marcadas</small><b>23</b></div>
+                </div>
+                <div class="kan">
+                  <div class="col"><h5>Novo contato <span>4</span></h5>
+                    <div class="kc"><b>Padaria Girassol</b><span>Niterói · 2 unidades</span><span class="v">R$ 18.000</span><span class="tag">FALE COM A WINGS</span></div>
+                    <div class="kc"><b>Pet Mania</b><span>Rio · 1 unidade</span><span class="v">R$ 15.500</span><span class="tag n">META · FORMULÁRIO</span></div>
+                    <div class="kc"><b>Café do Largo</b><span>Petrópolis</span><span class="v">R$ 12.000</span><span class="tag n">GOOGLE</span></div>
+                  </div>
+                  <div class="col"><h5>Tentando contato <span>3</span></h5>
+                    <div class="kc"><b>Lavanderia Azul</b><span>2ª tentativa · hoje 14:00</span><span class="v">R$ 14.200</span><span class="tag y">INSTAGRAM SUSPEITO</span></div>
+                    <div class="kc"><b>Ótica Horizonte</b><span>retorno pedido por áudio</span><span class="v">R$ 16.800</span></div>
+                  </div>
+                  <div class="col"><h5>Reunião agendada <span>2</span></h5>
+                    <div class="kc"><b>Escola Criar</b><span>ter 10h · Meet</span><span class="v">R$ 22.000</span><span class="tag g">INSTAGRAM CONFERE</span></div>
+                    <div class="kc"><b>Burger da Praça</b><span>qui 15h · presencial</span><span class="v">R$ 19.500</span></div>
+                  </div>
+                  <div class="col"><h5>Proposta enviada <span>1</span></h5>
+                    <div class="kc"><b>Clínica Bem Viver</b><span>proposta v2 · aguardando</span><span class="v">R$ 42.000</span><span class="tag g">70% PROBABILIDADE</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>CRM Vendas.</b> Funil por setor (Formatação e Expansão), cada vendedor vê só os próprios leads, origem e código de rastreio em cada card, e o resultado da conferência de Instagram feita pela IA.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / sofia</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Sofia · SDR IA no WhatsApp</h4><span class="tag g">● ONLINE</span></div>
+                <div class="two">
+                  <div class="pane">
+                    <div class="chatl">
+                      <div class="ci on"><span class="av">MA</span><div><b>Mariana · Padaria Girassol</b><span>Quero abrir a terceira como franquia</span></div></div>
+                      <div class="ci"><span class="av">CA</span><div><b>Carlos · Burger da Praça</b><span>Pode ser quinta à tarde?</span></div></div>
+                      <div class="ci"><span class="av">JU</span><div><b>Juliana · Escola Criar</b><span>Mandei o site, dá uma olhada</span></div></div>
+                      <div class="ci"><span class="av">RO</span><div><b>Rodrigo · fornecedor</b><span>encaminhado para pessoa</span></div></div>
+                    </div>
+                  </div>
+                  <div class="pane">
+                    <div class="thread">
+                      <div class="bub me">Oi, Mariana! Sou a Sofia, atendente virtual da Wings. Vi que você veio pela página Fale com a Wings. Hoje a padaria tem quantas unidades?<small>Sofia · 09:41</small></div>
+                      <div class="bub">Duas, em Niterói. Quero abrir a terceira como franquia.<small>Mariana · 09:42</small></div>
+                      <div class="bub me">Perfeito. Isso é Formatação de franquia. Vou te conectar com a consultora Ana. Pode ser amanhã às 10h?<small>Sofia · 09:42</small></div>
+                      <div class="bub">Pode sim!<small>Mariana · 09:43</small></div>
+                    </div>
+                    <dl class="kv">
+                      <dt>Setor</dt><dd>Formatação</dd>
+                      <dt>Origem</dt><dd>Fale com a Wings · ref J9K8WF</dd>
+                      <dt>Instagram</dt><dd>confere ✓ · 3,2 mil seguidores</dd>
+                      <dt>Dono</dt><dd>Ana R. (rodízio)</dd>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Sofia, a SDR de IA.</b> Recebe toda mensagem do WhatsApp comercial, pré-qualifica, identifica o setor e entrega ao vendedor da vez. Não atende sozinha: transfere.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / crm-vendas / painel-de-vendas</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Painel de Vendas · outubro</h4><div class="acts"><span class="ub">Setor: todos</span><span class="ub">Exportar</span></div></div>
+                <div class="kpis">
+                  <div class="kpi"><small>Custo por lead</small><b>R$ 14,20</b> <em>−9%</em></div>
+                  <div class="kpi"><small>Lead → reunião</small><b>18%</b></div>
+                  <div class="kpi"><small>Suspeitos</small><b>7</b></div>
+                  <div class="kpi"><small>Falsos</small><b>2</b></div>
+                </div>
+                <div class="pane">
+                  <h5>Leads por origem</h5>
+                  <div class="bars">
+                    <span>Meta Ads</span><div class="b"><i style="width:100%"></i></div><span class="n">54</span>
+                    <span>Google Ads</span><div class="b"><i style="width:57%"></i></div><span class="n">31</span>
+                    <span>Landing page</span><div class="b"><i style="width:50%"></i></div><span class="n">27</span>
+                    <span>Instagram</span><div class="b"><i style="width:30%"></i></div><span class="n">16</span>
+                  </div>
+                </div>
+                <table class="tbl">
+                  <thead><tr><th>Instagram por página</th><th class="num">Leads</th><th class="num">Conferem</th><th class="num">Suspeitos</th><th class="num">Falsos</th></tr></thead>
+                  <tbody>
+                    <tr><td>Fale com a Wings</td><td class="num">27</td><td class="num">23</td><td class="num">3</td><td class="num">1</td></tr>
+                    <tr><td>LP Expansão · marca A</td><td class="num">19</td><td class="num">15</td><td class="num">3</td><td class="num">1</td></tr>
+                    <tr><td>LP Expansão · marca B</td><td class="num">11</td><td class="num">10</td><td class="num">1</td><td class="num">—</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Painel de Vendas.</b> Fatos e dimensões em modelagem dimensional: origem, campanha, página, vendedor e etapa. Só números vindos da base; sem dado, aparece "—".</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / administração / usuários</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Usuários e níveis de acesso</h4><span class="ub p">+ Convidar</span></div>
+                <table class="tbl">
+                  <thead><tr><th>Nome</th><th>Nível</th><th>Setor</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>Ana Ribeiro</td><td>Vendedora</td><td>Formatação</td><td><span class="tag g">ATIVA</span></td></tr>
+                    <tr><td>Bruno Santos</td><td>Vendedor</td><td>Expansão</td><td><span class="tag g">ATIVO</span></td></tr>
+                    <tr><td>Carla Mendes</td><td>Diretoria</td><td>—</td><td><span class="tag g">ATIVA</span></td></tr>
+                    <tr><td>Diego Lima</td><td>Marketing</td><td>Marketing</td><td><span class="tag y">CONVITE ENVIADO</span></td></tr>
+                    <tr><td>Fernanda Costa</td><td>Consultora</td><td>Formatação · Jurídico</td><td><span class="tag g">ATIVA</span></td></tr>
+                  </tbody>
+                </table>
+                <div class="pane">
+                  <h5>Níveis (RBAC)</h5>
+                  <div class="cloud"><span class="hi">Admin Master</span><span>Diretoria</span><span>Gerente Comercial</span><span>Vendedor</span><span>Marketing</span><span>Formatação · 6 subníveis</span><span>RH/DP</span></div>
+                </div>
+                <div class="audit"><b>14:02</b> carla.m alterou nível de diego.l → Marketing<br><b>13:40</b> convite enviado a diego.l<br><b>11:15</b> ana.r revelou CPF de cliente (motivo: contrato)</div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Cadastro de usuários.</b> Sete níveis de acesso, CPF criptografado com revelação auditada, convite por e-mail, lockout e trilha de auditoria que não pode ser apagada.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">wings-system / marketing / studio-de-edição</span></div>
+          <div class="scr">
+            <div class="ui nosb">
+              <div class="main">
+                <div class="tb"><h4>Studio de Edição e Drive</h4><span class="tag n">R2 · 3 PASTAS NOVAS HOJE</span></div>
+                <div class="two">
+                  <div class="pane">
+                    <h5>Drive por cliente</h5>
+<pre class="tree" style="margin:0">Formatação/
+├─ Padaria Girassol/
+│  ├─ Marketing/  <span>14 arquivos</span>
+│  ├─ Jurídico/   <span>3 arquivos</span>
+│  └─ Financeiro/ <span>vazio</span>
+├─ Clínica Bem Viver/
+└─ Escola Criar/
+Comercial/
+└─ Propostas/</pre>
+                  </div>
+                  <div class="pane">
+                    <h5>Fila de renderização</h5>
+                    <div class="q">
+                      <div class="row2"><span>Legendas automáticas · reel_01.mp4 · Whisper</span><span class="tag g">CONCLUÍDO</span></div>
+                      <div class="row2"><span>Corte 9:16 · podcast_ep3 · FFmpeg</span><span>62%</span></div>
+                      <div class="bar2"><i style="width:62%"></i></div>
+                      <div class="row2"><span>Imagem · campanha outono · Kairogen</span><span class="tag n">NA FILA</span></div>
+                      <div class="row2"><span>Narração · vídeo onboarding · ElevenLabs</span><span class="tag n">NA FILA</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption><b>Studio e Drive.</b> Catálogo de provedores de mídia (a IA escolhe qual usar e troca quando os créditos acabam), fila de jobs no worker, Drive em Cloudflare R2 com pasta criada a cada cliente novo.</figcaption>
+        </figure></div>
+        </details>
+      </article>
+  <article class="feature show" id="medbox-erp">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">medbox / busca inteligente + cotações · telas do portfólio</span></div>
+          <img class="real" src="imagens/medbox-telas.webp" alt="MedBox: notebook com a busca inteligente e tablet com o painel de cotações" width="635" height="305" loading="lazy">
+          <figcaption><b>Busca inteligente e cotações.</b> Quatro sistemas para a operação comercial da distribuidora.</figcaption>
+        </figure>
+  <div class="project-copy">
+    <span class="label">MedBox · 2025–2026</span>
+    <h3>MedBox ERP</h3>
+    <p>ERP comercial desenvolvido em Google Apps Script, com publicação automatizada. O trabalho também incluiu inteligência de compras em Python e o MedBox Licitações Online, publicado com GitHub Pages e Supabase.</p>
+    <p class="project-status">Projeto desenvolvido durante a atuação como Diretor Comercial.</p>
+  </div>
+        <details class="more">
+          <summary>Ver a busca inteligente<small>tela do portfólio</small></summary>
+          <div class="shots">
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">medbox / busca inteligente · tela do portfólio</span></div>
+          <img class="real" src="imagens/medbox-busca.webp" alt="Busca inteligente do MedBox: produto padronizado, confiança da equivalência e menor preço" width="405" height="285" loading="lazy">
+          <figcaption><b>Busca inteligente.</b> Produto padronizado, confiança da equivalência, menor preço e histórico.</figcaption>
+        </figure>
+          </div>
+        </details>
+</article>
+  <article class="feature show" id="moleka-pdv">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / capa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-capa.jpg" alt="Capa do Moleka PDV com a mascote da sorveteria e a entrada do operador" width="1600" height="899" loading="lazy">
+          <figcaption><b>A capa.</b> Entrada do operador com a arte da marca, numa loja de demonstração com dados fictícios.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">Sorveteria Moleka · 2026</span>
+            <h3>Moleka PDV, a frente de loja da sorveteria</h3>
+            <div class="tags"><span class="chip acc">Em uso na loja</span></div>
+          </div>
+          <p class="p-lede">O sistema de frente de loja da sorveteria, em uso no balcão: venda, cupom na impressora térmica e gestão completa, instalável com um clique no computador da loja.</p>
+          <ul class="wins"><li>Venda com várias formas de pagamento na mesma venda e troco</li><li>Nota fiscal de compra entra por XML e refaz o custo do estoque</li><li>Fluxo de caixa, DRE e rentabilidade sem planilha</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>SQLite</span><span>pywebview / WebView2</span><span>GitHub Actions</span></div>
+          <p class="p-actions"><a class="btn small" href="https://github.com/efsosud-rgb/moleka-pdv" target="_blank" rel="noopener">Ver o código ↗</a><span class="hint">repositório público · Python + FastAPI</span></p>
+          <p class="p-role"><b>Meu papel</b>Requisitos com o dono da loja, arquitetura, direção da construção com Claude Code e validação de cada versão.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, construção e qualidade · 238 testes automatizados</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>Problema</dt><dd>A sorveteria precisava de um sistema próprio de frente de loja, com cupom na impressora e instalação de um clique no computador da loja.</dd>
+            <dt>O que faz</dt><dd>Caixa com várias formas de pagamento na mesma venda e troco; produtos com preço por tabela, por quantidade e por forma de pagamento; estoque; entrada da nota fiscal de compra pelo XML, que refaz o custo; financeiro com fluxo de caixa, DRE e rentabilidade; relatórios em Excel; cupom na impressora térmica. A capa traz a mascote da marca, animada.</dd>
+            <dt>Como é feito</dt><dd>Servidor local em Python (FastAPI, SQLAlchemy e SQLite) e interface numa janela própria do Windows (pywebview e WebView2), com instalador de um clique.</dd>
+            <dt>Qualidade</dt><dd>238 testes automatizados. A cada versão, o GitHub Actions monta o instalador e o testa num Windows de verdade antes de publicar.</dd>
+            <dt>Situação</dt><dd>Em uso na loja. Próximo passo: emissão de NFC-e.</dd>
+          </dl>
+            </div>
+          </details>
+        </div>
+        <details class="more">
+          <summary>Ver as 4 telas do sistema<small>telas reais, numa loja de demonstração com dados fictícios</small></summary>
+          <div class="shots">
+            <figure class="shot wide" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / as 4 telas · telas reais, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-telas.webp" alt="As quatro telas do Moleka PDV: Capa, Caixa, Relatórios e Financeiro" width="1165" height="718" loading="lazy">
+          <figcaption><b>As 4 telas.</b> Capa, Caixa, Relatórios e Financeiro.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / caixa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-caixa.jpg" alt="Caixa do Moleka PDV com uma venda de quatro itens" width="1600" height="899" loading="lazy">
+          <figcaption><b>Moleka PDV · Caixa.</b> Leitor ou busca, atalhos de F2 a F12 e várias formas de pagamento na mesma venda.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">moleka-pdv / financeiro · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/moleka-pdv-financeiro.jpg" alt="Financeiro do Moleka PDV com contas a pagar e a receber" width="1600" height="899" loading="lazy">
+          <figcaption><b>Moleka PDV · Financeiro.</b> Contas a pagar e a receber, fluxo de caixa, DRE e rentabilidade.</figcaption>
+        </figure></div>
+        </details>
+      </article>
+  <article class="feature show" id="tf-pipas">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / capa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/tf-pipas-capa.jpg" alt="Capa do TF Pipas: foto da praia com a pipa da marca e a entrada dos usuários" width="1600" height="1000" loading="lazy">
+          <figcaption><b>A capa.</b> A pipa e o mar se mexem com o vento e com o cursor. Usuários de demonstração, com dados fictícios.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">TF Pipas · 2026</span>
+            <h3>TF Pipas System</h3>
+            <div class="tags"><span class="chip acc">Em uso na loja</span><span class="chip">IA local</span></div>
+          </div>
+          <p class="p-lede">O ERP da loja de pipas num computador só: frente de caixa com cupom fiscal, produção com lista de materiais e financeiro com DRE — mais um agente de IA que responde sobre a própria loja sem mandar dado para fora.</p>
+          <ul class="wins"><li>Caixa com atacado, desconto e cupom térmico de 80&nbsp;mm com QR Code</li><li>Ordem de produção com baixa de insumo e bloqueio quando falta material</li><li>IA local (Qwen via Ollama) que consulta estoque, produção e KPIs por MCP</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Laravel 13</span><span>PHP 8.3</span><span>SQLite</span><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>FastAPI</span><span>Ollama</span><span>Three.js</span></div>
+          <p class="p-actions"><a class="btn small" href="https://github.com/efsosud-rgb/tf-pipas-system" target="_blank" rel="noopener">Ver o código ↗</a><span class="hint">repositório público · Laravel + React + FastAPI</span></p>
+          <p class="p-role"><b>Meu papel</b>Requisitos com a loja, arquitetura, direção da construção com Claude Code e validação.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>problema, construção em três camadas e qualidade</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>Problema</dt><dd>A loja precisava de um sistema que rodasse no próprio computador, sem depender de internet, do caixa ao financeiro.</dd>
+            <dt>O que faz</dt><dd>Frente de caixa com atacado, desconto e cupom térmico de 80 mm com QR Code (emissão simulada da NFC-e); chão de fábrica com lista de materiais (BOM), baixa de insumo e bloqueio da ordem quando falta material; contas a pagar e a receber, fluxo de caixa e DRE gerencial; agentes de IA locais que consultam estoque, simulam capacidade e leem os KPIs financeiros. A capa anima a pipa em três dimensões sobre a foto da praia.</dd>
+            <dt>Como é feito</dt><dd>Três camadas: API em Laravel 13 (PHP 8.3) sobre SQLite, interface em React 19 + TypeScript + Vite + Tailwind com a pipa em Three.js, e um microsserviço em Python/FastAPI com Ollama (Qwen 3.5) e pgvector para busca semântica, expondo as ferramentas por MCP.</dd>
+            <dt>Qualidade</dt><dd>Testes automatizados no backend (PHPUnit) e no microsserviço de IA (pytest). A interface ainda não tem suíte própria — é o próximo item da fila.</dd>
+            <dt>Situação</dt><dd>Em uso na loja.</dd>
+          </dl>
+            </div>
+          </details>
+        </div>
+        <details class="more">
+          <summary>Ver a frente de caixa e a produção<small>telas reais, numa loja de demonstração com dados fictícios</small></summary>
+          <div class="shots">            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / frente de caixa · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/tf-pipas-pdv.jpg" alt="Frente de caixa do TF Pipas com quatro itens no carrinho" width="1600" height="1000" loading="lazy">
+          <figcaption><b>TF Pipas · Frente de caixa.</b> Venda com aviso do preço de atacado e o total vendido no dia.</figcaption>
+        </figure>
+            <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">tf-pipas / produção · tela real, dados fictícios</span></div>
+          <img class="real" src="imagens/tf-pipas-producao.jpg" alt="Tela de produção do TF Pipas com a sugestão do que produzir" width="1600" height="1000" loading="lazy">
+          <figcaption><b>TF Pipas · Produção.</b> Sugere o que produzir e o que comprar pelo ritmo de venda e pelo estoque de cada produto.</figcaption>
+        </figure></div>
+        </details>
+      </article>
+  <article class="feature show" id="controle-despesas">
+        <figure class="shot" style="margin:0">
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">controle-despesas · telas reais, dados fictícios</span></div>
+          <div class="canvas"><img src="imagens/controle-despesas-telas.webp" alt="Três celulares com o Controle de Despesas: boas-vindas, saldo previsto do mês e lista de despesas" width="1600" height="892" loading="lazy"></div>
+          <figcaption><b>No celular.</b> Boas-vindas, saldo previsto do mês e despesas atrasadas, a vencer e pagas. Dados fictícios.</figcaption>
+        </figure>
+        <div class="p-body">
+          <div class="p-head">
+            <span class="label">App mobile · PWA · 2026</span>
+            <h3>Controle de Despesas, a conta da família no celular</h3>
+            <div class="tags"><span class="chip acc">Instalável</span><span class="chip">PWA</span><span class="chip">Sem internet</span></div>
+          </div>
+          <p class="p-lede">App de contas da família que instala na tela inicial do celular e funciona sem internet. Sem login: os dados ficam só no aparelho, com backup e restauração por arquivo.</p>
+          <ul class="wins"><li>Despesas únicas, recorrentes e parceladas, com o que está pago e o que atrasou</li><li>Renda de cada pessoa da família e saldo previsto do mês</li><li>Dinheiro em centavos inteiros: nenhuma conta de centavo errada</li></ul>
+          <div class="dims" aria-label="Stack do projeto"><span>Preact</span><span>htm</span><span>Service Worker</span><span>localStorage</span><span>GitHub Pages</span></div>
+          <p class="p-actions"><a class="btn small primary" href="https://efsosud-rgb.github.io/controle-despesas/" target="_blank" rel="noopener">Abrir o app ↗</a><a class="btn small" href="https://github.com/efsosud-rgb/controle-despesas" target="_blank" rel="noopener">Ver o código</a><span class="hint">no celular, escolha "Instalar app"</span></p>
+          <p class="p-role"><b>Meu papel</b>Requisitos e decisões de produto (instalável, sem login, dados só no aparelho), direção da construção com IA e validação.</p>
+          <details class="tech">
+            <summary>Ficha técnica<small>construção, dados e qualidade · 47 testes automatizados</small></summary>
+            <div class="tech-body">
+              <dl class="spec">
+            <dt>O que faz</dt><dd>Despesas únicas, futuras e recorrentes (semanal, mensal, anual ou parcelada), a renda de cada pessoa da família, o que está pago, o que atrasou e o saldo previsto do mês. Instala na tela inicial do celular e funciona sem internet.</dd>
+            <dt>Como é feito</dt><dd>PWA sem etapa de build: Preact e htm, service worker e manifest. Dinheiro em centavos inteiros, datas sem fuso e recorrência calculada na hora. A logomarca do app é em 3D.</dd>
+            <dt>Dados</dt><dd>Sem login: ficam só no aparelho, num formato versionado no localStorage, com backup e restauração por arquivo.</dd>
+            <dt>Qualidade</dt><dd>47 testes automatizados. Cada envio à branch principal roda os testes e publica no GitHub Pages.</dd>
+            <dt>Situação</dt><dd>Publicado no GitHub Pages. <a href="https://efsosud-rgb.github.io/controle-despesas/">Abrir o app</a> e, no celular, escolher "Instalar app".</dd>
+          </dl>
+            </div>
+          </details>
+        </div>
+      </article>
+  <div class="project-pair"><article class="project-card" id="bibi-verse"><div class="project-visual"><img src="imagens/bibiverse-voxel.webp" alt="Ilha voxel do BibiVerse modelada em Three.js" width="415" height="337" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div><div class="project-copy"><span class="label">Projeto próprio · em finalização</span><h3>Bibi Verse · jogo de blocos</h3><p>Sandbox voxel original para pequenas grandes aventuras: a Bibi, uma menina de 5 anos, explora, constrói e quebra blocos num mundo gerado. Roda no navegador, inclusive no celular. Está em finalização com o agente do Arena.ai.</p><ul><li>Modos Aventura e Criativo; progresso salvo no navegador.</li><li>Recursos em criação ainda não verificados pelo autor.</li><li>Build definitivo ainda não entregue; números não contabilizados.</li></ul><img class="pic" src="imagens/bibiverse-tela.webp" alt="Tela inicial do BibiVerse, versão 1.1" width="365" height="285" loading="lazy" style="object-fit:cover"><p style="font-size:14px;color:var(--muted)">Tela inicial da versão 1.1.</p><p class="project-status">Em finalização · projeto próprio.</p></div></article><article class="project-card" id="voxtrad"><div class="project-visual"><img src="imagens/voxtrad-3d.webp" alt="Ilustração do caminho do áudio EN↔PT no VoxTrad" width="360" height="275" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><img class="vox-logo" src="imagens/voxtrad-logo.webp" alt="" width="512" height="512" style="position:absolute;left:12px;top:12px;box-shadow:0 4px 14px rgba(0,0,0,.45)"></div><div class="project-copy"><span class="label">Projeto próprio · em construção</span><h3>VoxTrad · tradutor simultâneo</h3><p>O VoxTrad fica entre o áudio do computador e a reunião: o inglês chega em português no fone, e o português do microfone sai em inglês por um microfone virtual. Pensado para qualquer aplicativo de reunião, com áudio do sistema e execução local, sem chave de API.</p><ul><li>Se a tradução falha, o áudio é silenciado em vez de vazar no idioma original.</li><li>MVP em Python, modo conversa por linha de comando e três testes automatizados.</li><li>Janela e extensão de Chrome planejadas, ainda não existentes no repositório.</li></ul><img class="pic" src="imagens/voxtrad-interface.webp" alt="Conceito de interface do VoxTrad: Modo Conversa · Invisível" width="360" height="245" loading="lazy" style="object-fit:cover"><p style="font-size:14px;color:var(--muted)">Conceito de interface — Modo Conversa · Invisível.</p><p class="project-status">Em construção · latência de 2,5 a 4,5 s por frase é estimativa do README, ainda não medida.</p></div></article></div>
+ </div>
+</section>
+
+  <section id="arquitetura" class="section-architecture">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Arquitetura · Wings System</span>
+        <h2>Quatro camadas, uma origem, nenhum atalho</h2>
+        <p>Web, landing pages e editor de vídeo compartilham a mesma origem da API. O Traefik separa as rotas, a sessão mora no servidor e plataformas externas só são acessadas pelas APIs oficiais.</p>
+      </div>
+      <div class="architecture-grid">
+        <div class="architecture-layers" role="img" aria-label="Arquitetura em quatro camadas: interface, serviços, dados e infraestrutura; plataformas externas conectadas somente por API oficial.">
+          <article><span>04</span><div><b>Interface</b><p>Web · React 19 · Vite · landing pages · Three.js · Studio de vídeo · Pixi.js</p></div></article>
+          <article><span>03</span><div><b>Serviços</b><p>API Fastify · Zod · workers · agentes de IA · tool calling · FFmpeg · faster-whisper</p></div></article>
+          <article><span>02</span><div><b>Dados</b><p>PostgreSQL 17 · Drizzle · Cloudflare R2 · fila de jobs · URLs assinadas</p></div></article>
+          <article><span>01</span><div><b>Infraestrutura</b><p>VPS Linux · Docker · Coolify · Traefik · GitHub Actions · portão de qualidade</p></div></article>
+        </div>
+        <aside class="architecture-external"><b>Plataformas externas</b><p>Meta · WhatsApp · Ads · Instagram</p><p>Google Ads · Places · YouTube · Workspace</p><p>OpenRouter · Claude · DeepSeek · Gemini</p><small>Acesso somente por API oficial.</small></aside>
+      </div>
+      <p class="architecture-note">A arquitetura é apresentada conforme o material original. As decisões técnicas detalhadas permanecem no projeto e nos respectivos registros.</p>
+      <div class="ze-map-card"><div><b>Mapa completo da arquitetura com IA</b><p>O organograma animado da Z&E System: cada camada acende em sequência, com luzes percorrendo o caminho de construção da aplicação.</p></div><a class="btn ze-btn" href="arquitetura.html">Ver o mapa completo da arquitetura com IA →</a></div>
+    </div>
+  </section>\n  \n  
+
+  
+
+  <section id="trajetoria" class="section-career">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Trajetória</span>
+        <h2>Do comercial ao desenvolvimento</h2>
+        <p>Da direção comercial à engenharia de software e arquitetura de IA, com entregas em operação e projetos próprios em diferentes estágios.</p>
+      </div>
+      <ol class="timeline">
+        <li class="now"><span class="when">2026 – atual</span><div><span class="fase fase-dev">Fase 3 · Desenvolvimento</span><h3>Desenvolvedor Full Stack Sênior e Arquiteto de IA</h3><span class="org">Wings Company (franquias) · também Diretor Comercial Executivo</span><p>Wings System em produção, integrações oficiais da Meta e do Google, agentes de IA com travas e método de revisão independente e segunda opinião. Projetos para clientes: Moleka PDV, TF Pipas, Mário Gás, Amarjon Biojoias, Lion Eletroposto (OCPP) e maquete 3D e CGI da Still Fit.</p></div></li>
+        <li><span class="when">2025 – 2026</span><div><span class="fase fase-trans">Fase 2 · Transição</span><h3>Diretor Comercial</h3><span class="org">MedBox Distribuidora de Medicamentos e Produtos Hospitalares</span><p>Primeiros sistemas agênticos: ERP comercial em Apps Script com publicação automatizada, inteligência de compras em Python e MedBox Licitações Online, em GitHub Pages e Supabase.</p></div></li>
+        <li><span class="when">2025</span><div><span class="fase fase-trans">Fase 2 · Transição</span><h3>Diretor Executivo</h3><span class="org">Rede Apaixonados por Quatro Patas</span><p>Reestruturação comercial baseada em dados, com dashboards em tempo real.</p></div></li>
+        <li><span class="when">2023 – 2024</span><div><span class="fase fase-com">Fase 1 · Comercial</span><h3>Gerente Comercial</h3><span class="org">Alfavet Distribuidora</span><p>Automação das rotinas comerciais e dos indicadores de vendas.</p></div></li>
+        <li><span class="when">2022</span><div><span class="fase fase-com">Fase 1 · Comercial</span><h3>Consultor Empresarial</h3><span class="org">Pet Nobre Distribuidora</span><p>Reestruturação comercial e implantação de CRM.</p></div></li>
+        <li><span class="when">2008 – 2022</span><div><span class="fase fase-com">Fase 1 · Comercial</span><h3>Gerente Comercial</h3><span class="org">Seropec Distribuidora</span><p>Liderança de equipes de vendas, com faturamento de R$&nbsp;18&nbsp;milhões por mês.</p></div></li>
+      </ol>
+      <div class="edu">
+        <div><b>Pós-graduação em Engenharia de Software</b><span>Anhanguera · previsão 10/2027</span></div>
+        <div><b>Pós-graduação em Gestão Comercial e Vendas</b><span>Anhanguera · previsão 05/2027</span></div>
+        <div><b>Marketing Digital</b><span>UNOPAR · previsão 12/2026</span></div>
+        <div><b>Gestão Comercial</b><span>Estácio de Sá · concluído em 01/2021</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabalhar" class="section-work">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Como trabalhar comigo</span>
+        <h2>Duas portas, o mesmo rigor</h2>
+        <p>Os dois caminhos terminam na mesma conversa. Escolha por onde entrar.</p>
+      </div>
+      <div class="doors">
+        <article class="door">
+          <span class="label">Para times · CLT</span>
+          <h3>Quero você no meu time</h3>
+          <p>Desenvolvedor full stack sênior para produto que já existe ou está nascendo, com quem define a arquitetura e entrega.</p>
+          <ul>
+            <li>TypeScript, React e Node — ou o que o time já usa</li>
+            <li>IA aplicada onde ela resolve, com travas e revisão</li>
+            <li>Do requisito ao deploy, com teste e publicação em etapas</li>
+          </ul>
+          <a class="btn primary" href="mailto:efsosud@hotmail.com?subject=Vaga%20%E2%80%94%20Desenvolvedor%20Full%20Stack&amp;body=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20falar%20sobre%20uma%20vaga.">Falar sobre uma vaga</a>
+        </article>
+        <article class="door">
+          <span class="label">Para empresas · PJ</span>
+          <h3>Preciso de um sistema</h3>
+          <p>PDV, ERP, CRM ou automação com IA, do primeiro requisito ao treinamento de quem vai usar todos os dias.</p>
+          <ul>
+            <li>Já em uso no balcão de uma sorveteria e de uma loja de pipas</li>
+            <li>ERP/CRM multi-tenant rodando desde setembro de 2026</li>
+            <li>Projeto fechado ou acompanhamento por mês</li>
+          </ul>
+          <a class="btn primary" href="mailto:efsosud@hotmail.com?subject=Projeto%20%E2%80%94%20sistema%20sob%20medida&amp;body=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre%20um%20sistema.">Falar sobre um projeto</a>
+        </article>
+      </div>
+      <p class="doors-note">Rio de Janeiro · remoto, híbrido ou presencial · português nativo, inglês básico · currículo completo em <a href="curriculo.html">curriculo.html</a>.</p>
+    </div>
+  </section>
+
+  <section id="contato" class="section-contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <span class="label">Contato</span>
+          <h2>Vamos conversar sobre o seu próximo sistema.</h2>
+          <p>Rio de Janeiro · CLT ou PJ · disponível para mudança de cidade · português nativo, inglês básico.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="val" id="mail-b">efsosud@hotmail.com</span>
+            <button class="btn small" type="button" data-copy="efsosud@hotmail.com" data-target="mail-b">Copiar</button>
+          </div>
+          <a class="btn primary" href="https://www.linkedin.com/in/eric-oliveira-0602b396/" target="_blank" rel="noopener">Perfil no LinkedIn</a>
+          <a class="btn" href="https://github.com/efsosud-rgb" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap">
+  <footer>
+    <span>Eric Fabiano da Silva Oliveira · <a href="curriculo.html">Currículo</a> · <a href="portfolio.html">Portfólio em PDF</a> · Atualizado em novembro de 2026</span>
+    <span>Telas reais com dados de clientes borrados e reproduções com dados fictícios.</span>
+  </footer>
+</div>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.getAttribute('data-copy');
+    var done = function () {
+      var old = btn.textContent;
+      btn.textContent = 'Copiado';
+      setTimeout(function () { btn.textContent = old; }, 1600);
+    };
+    var selectFallback = function () {
+      var el = document.getElementById(btn.getAttribute('data-target'));
+      if (!el) return;
+      var r = document.createRange(); r.selectNodeContents(el);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selecionado';
+      setTimeout(function () { btn.textContent = 'Copiar'; }, 1600);
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, selectFallback);
+      } else { selectFallback(); }
+    } catch (e) { selectFallback(); }
+  });
+});
+</script>
+</body>
+</html>
