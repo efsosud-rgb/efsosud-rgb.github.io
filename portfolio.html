@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio em PDF — Eric Oliveira · Z&E System</title>
+<meta name="description" content="Portfólio completo de Eric Oliveira em PDF: 12 páginas com os projetos Wings System, MedBox, Moleka PDV, TF Pipas, Controle de Despesas, BibiVerse e VoxTrad.">
+<link rel="icon" href="imagens/ze-system-logo.png" type="image/png">
+<style>
+  :root{--bg:#0b0f14;--surface:#141e28;--ink:#eaf1f6;--muted:#9aabba;--accent:#3e9bc2;--line:rgba(155,183,207,.24);--ze-grad:linear-gradient(120deg,#7c3aed,#2563eb,#06b6d4)}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line);background:#0d1319}
+  header img{width:34px;height:36px}
+  header .t{font-weight:800;font-size:16px;letter-spacing:-.01em}
+  header .t span{color:var(--muted);font-weight:500;font-size:13px}
+  header .sp{flex:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:10px 16px;border-radius:10px;background:var(--surface);border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+  .btn:hover{border-color:var(--accent)}
+  .btn.ze{background:var(--ze-grad);border-color:transparent;color:#fff}
+  main{flex:1;min-height:0}
+  object,embed{display:block;width:100%;height:100%;border:0}
+  .fallback{max-width:560px;margin:12vh auto;padding:0 20px;text-align:center;color:var(--muted);line-height:1.6}
+  .fallback a{color:var(--ink)}
+</style>
+</head>
+<body>
+<header>
+  <img src="imagens/ze-system-logo.png" alt="Z&E System" width="34" height="36">
+  <div class="t">Portfólio em PDF <span>· Eric Oliveira · 12 páginas</span></div>
+  <div class="sp"></div>
+  <a class="btn" href="index.html">← Voltar ao site</a>
+  <a class="btn ze" href="Portfolio_Eric_Oliveira_2026.pdf" download>Baixar PDF</a>
+</header>
+<main>
+  <object data="Portfolio_Eric_Oliveira_2026.pdf" type="application/pdf">
+    <div class="fallback">
+      <p>Seu navegador não exibe PDFs embutidos.</p>
+      <p><a class="btn ze" href="Portfolio_Eric_Oliveira_2026.pdf" download>Baixar o portfólio em PDF</a></p>
+    </div>
+  </object>
+</main>
+</body>
+</html>
